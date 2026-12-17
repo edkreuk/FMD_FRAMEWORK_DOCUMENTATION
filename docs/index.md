@@ -88,6 +88,10 @@ Read that diagram as three statements:
 
 - [From an empty capacity to a loaded Silver table](01-tutorial/01-getting-started.md): the full deployment, executed against a live Fabric tenant on `1ba7974`. It records seven things the code alone does not show, from the deployment order to a successful-looking run that loads nothing. The maintainer merged a fix for all seven on 2026-07-14, none of which is in a release yet, so the page reads as both a working walkthrough for `2026.07` and a record of what `main` has since put right.
 
+**Validate your data**
+
+- [Data Quality Framework](05-data-quality-framework/01-overview.md): metadata-driven Silver validation with Warn, Quarantine, and Fail severities, an audit trail, and a Power BI report.
+
 **Do something**
 
 The how-to pages are in the order an operator meets them: deploy it, make it load something of yours, make it load on its own, harden it, fix it when it breaks, publish it, keep it current.
@@ -100,6 +104,7 @@ The how-to pages are in the order an operator meets them: deploy it, make it loa
 - [Create OneLake shortcuts in Gold](02-how-to/06-create-onelake-shortcuts-in-gold.md): expose Silver tables to a Business Domain without copying them.
 - [Create materialized lake views](02-how-to/07-create-materialized-lake-views.md): when a shortcut is not enough.
 - [Upgrade the framework](02-how-to/08-upgrade-the-framework.md): re-running the setup is the upgrade. What it replaces, and the one notebook it does not.
+- [Configure Silver data quality rules](02-how-to/10-configure-silver-data-quality.md): add rules to a Silver entity through metadata and read the results.
 - [Operator cheat sheet](02-how-to/09-operator-cheat-sheet.md): the three queries and the handful of rules you reach for when a load looks wrong, on one page.
 
 **Look something up**
@@ -110,6 +115,7 @@ The how-to pages are in the order an operator meets them: deploy it, make it loa
 - [Data cleansing](03-reference/05-data-cleansing.md): the rules you can attach to a Bronze or Silver entity.
 - [Variable libraries](03-reference/06-variable-libraries.md): the environment-specific values.
 - [Supported sources](03-reference/07-supported-sources.md): which connection types the framework can load from.
+- [Silver data quality](03-reference/09-silver-data-quality.md): rule types, parameters, severities, logging and reporting views.
 - [Version differences](03-reference/08-version-differences.md): every behaviour that differs between the `2026.07` release and `main`, in one matrix, with the pull request that changed each.
 
 **Decide whether to use it**

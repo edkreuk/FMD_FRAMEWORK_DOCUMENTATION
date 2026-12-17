@@ -206,7 +206,7 @@ The pipeline's notebook activity has a **3600-second timeout and no retries**; t
 
 Reading `NB_FMD_LOAD_LANDING_BRONZE`, you will find it building a call to `[execution].[sp_GetBronzeDQRule]`, a stored procedure that does not exist in the SQL project. The call is assembled as a string and never passed to `execute_with_outputs`, and the `dq_rules` list it would populate is initialised and never read. The statement is never executed, so it cannot fail.
 
-Data quality today is handled by two mechanisms that *are* wired up: the primary-key and duplicate checks the Bronze notebook performs unconditionally, and the `CleansingRules` column on the Bronze and Silver entities, fetched through `sp_GetBronzeCleansingRule` and `sp_GetSilverCleansingRule`. See [data cleansing](../03-reference/05-data-cleansing.md).
+Silver validation is covered by the [Data Quality Framework](../05-data-quality-framework/01-overview.md). Bronze data quality today is handled by two mechanisms that *are* wired up: the primary-key and duplicate checks the Bronze notebook performs unconditionally, and the `CleansingRules` column on the Bronze and Silver entities, fetched through `sp_GetBronzeCleansingRule` and `sp_GetSilverCleansingRule`. See [data cleansing](../03-reference/05-data-cleansing.md).
 
 ---
 

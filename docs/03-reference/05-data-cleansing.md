@@ -6,6 +6,8 @@ title: "Data cleansing"
 
 Cleansing in FMD is a metadata-driven transformation step applied to a DataFrame in flight, between reading the source and writing the target. A rule is a JSON object stored in the configuration database against an entity; a function is a Python callable registered by name in a Spark-session-wide registry. The rule names the function, and the framework looks it up.
 
+To validate rather than change data (null checks, ranges, quarantine), see [Data Quality Framework](../05-data-quality-framework/01-overview.md).
+
 The engine is `NB_FMD_DQ_CLEANSING`. It is included with `%run` by both loader notebooks, so its symbols live in the same Spark session as the caller.
 
 ## Where cleansing runs
