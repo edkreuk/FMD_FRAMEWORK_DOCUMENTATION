@@ -4,11 +4,43 @@ title: "Data cleansing"
 
 # Data cleansing
 
-Cleansing in FMD is a metadata-driven transformation step applied to a DataFrame in flight, between reading the source and writing the target. A rule is a JSON object stored in the configuration database against an entity; a function is a Python callable registered by name in a Spark-session-wide registry. The rule names the function, and the framework looks it up.
+The **Data Cleansing Framework in FMD** helps teams make their Bronze and Silver transformations visible: it records which cleansing rules ran and, when explicitly configured, measures the record-level outcomes. Cleansing itself is a metadata-driven transformation applied to a DataFrame between reading the source and writing the target. A rule is a JSON object stored in the configuration database against an entity; a function is a Python callable registered by name in a Spark-session-wide registry. The rule names the function, and the framework looks it up.
 
 To validate rather than change data (null checks, ranges, quarantine), see [Data Quality Framework](../05-data-quality-framework/01-overview.md).
 
+For the end-to-end overview, audit/measurement guide and report explanation, see the [Data Cleansing Framework](../06-data-cleansing-framework/01-overview.md).
+
 The engine is `NB_FMD_DQ_CLEANSING`. It is included with `%run` by both loader notebooks, so its symbols live in the same Spark session as the caller.
+
+## Cleansing execution observability
+
+### What it records
+
+FMD writes a central audit of cleansing rule executions to `logging.CleansingExecution`. This makes rule activity reportable without treating a transformation as a validation result. Exact record-level measurement is opt-in through `integration.CleansingObservability`; executions without that measurement do not produce guessed counts.
+
+### How it works
+
+1. The Bronze and Silver loaders retrieve the rules configured for an entity and apply them in order, as described in [Where cleansing runs](#where-cleansing-runs).
+2. Each rule attempt is written to `logging.CleansingExecution`, including its execution context and outcome. An `Applied` result means the function returned a DataFrame; it does not certify that a later table write or pipeline succeeded.
+3. For an entity with opt-in measurement configured, FMD compares rows before and after cleansing using stable, unique, non-null primary keys and evaluates associated validation rules against the same population. Measurement requires row-preserving transformations. Without an associated validation, FMD can measure changed records, but correction and unresolved-validation outcomes remain unknown.
+4. The `SM_FMD_DATA_CLEANSING` semantic model queries the audit data using DirectQuery, and the `RPT_FMD_DATA_CLEANSING` report presents execution activity and measured outcomes.
+
+The report's four pages serve different questions:
+
+1. **Cleansing Overview** summarizes execution activity and measurement coverage.
+2. **Cleansing Rule Analysis** compares execution and outcome trends by rule.
+3. **Data Quality and Stewardship** relates measured cleansing outcomes to their associated validations and stewardship context.
+4. **Cleansing Execution Details** supports investigation of individual rule attempts and their recorded outcomes.
+
+### How to interpret the measures
+
+- **Affected** counts records where at least one configured column actually changed; it does not count every row that passed through a cleansing function.
+- **Corrected** counts changed records that pass their associated validations after cleansing.
+- **Unresolved** counts records that still fail their associated validations after cleansing.
+- An unmeasured value is **blank**, not zero. Blank means the exact measure was not collected.
+- Rejected-record counts, severity, SLA tracking, and open-issue lifecycle are not supported measures in this report.
+
+Data cleansing changes values; Silver Data Quality evaluates whether values meet rules and may warn, quarantine, or stop a load. Use the [Silver Data Quality reference](./09-silver-data-quality.md) for those validation results.
 
 ## Where cleansing runs
 
@@ -256,6 +288,7 @@ The `%run NB_FMD_CUSTOM_DQ_CLEANSING` cell sits *before* the cells that define a
 
 ---
 
+Source: [FMD_FRAMEWORK PR #294](https://github.com/edkreuk/FMD_FRAMEWORK/pull/294)
 Source: `src/NB_FMD_DQ_CLEANSING.Notebook/notebook-content.py` @ `1ba7974`
 Source: `src/NB_FMD_CUSTOM_DQ_CLEANSING.Notebook/notebook-content.py` @ `1ba7974`
 Source: `src/NB_FMD_LOAD_LANDING_BRONZE.Notebook/notebook-content.py` @ `1ba7974`

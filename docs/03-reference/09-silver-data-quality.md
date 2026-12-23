@@ -4,7 +4,9 @@ title: "Silver data quality"
 
 # Silver data quality
 
-Silver data quality (DQ) is a metadata-driven check applied to the rows `NB_FMD_LOAD_BRONZE_SILVER` is about to merge into a Silver table. Rules are rows in `integration.SilverLayerDataQualityRule`, one set per Silver entity. The engine is `NB_FMD_DQ_SILVER`, which the Silver loader includes with `%run`.
+The **Data Quality Framework in FMD** helps teams evaluate and handle quality issues in Silver-bound data. It checks each entity's incoming rows against metadata-defined rules before the Silver merge, records each rule result, and applies the configured `Warn`, `Quarantine`, or `Fail` behavior.
+
+Rules are stored in `integration.SilverLayerDataQualityRule`, one set per Silver entity. `NB_FMD_DQ_SILVER` evaluates the active rules after cleansing and before the Silver merge. It measures the cleansed values; it does not transform them.
 
 It is separate from [data cleansing](./05-data-cleansing.md). Cleansing **changes** data; DQ **measures** it and, depending on severity, logs, quarantines or stops the load.
 
@@ -56,11 +58,13 @@ Register or change a rule with `integration.sp_UpsertSilverDataQualityRule`.
 | `Quarantine` | Failing rows are removed from the load and appended to `<silver table>_DQ_Quarantine` with `DQ_FailedRules` and `DQ_QuarantinedDate`. | `Quarantined` |
 | `Fail` | The notebook raises `Data quality check failed: ...` and the entity is not merged. | `Failed` |
 
-A rule with no failing rows is logged as `Passed`. A rule that cannot be evaluated (a missing parameter, an unknown column, invalid JSON) raises an error and stops the entity's load before anything is logged. `row_count` is table level, so `Quarantine` behaves as `Fail`, and a breach is logged with `FailedRows = 1`.
+A rule with no failing rows is logged as `Passed`. A rule that cannot be evaluated (a missing parameter, an unknown column, invalid JSON) raises an error and stops the entity's load before per-rule DQ result rows are written. `row_count` is table level, so `Quarantine` behaves as `Fail`, and a breach is logged with `FailedRows = 1`.
 
-## Logging and reporting
+## Audit logging and reporting
 
-`logging.DataQualityExecution` holds one row per rule per run: `WorkspaceGuid`, `PipelineRunGuid`, `NotebookGuid`, `SilverLayerEntityId`, `DataQualityRuleId`, `RuleName`, `RuleType`, `Severity`, `TotalRows`, `FailedRows`, `Status`, `Details` and `LogDateTime`.
+`logging.DataQualityExecution` records each evaluated rule: `WorkspaceGuid`, `PipelineRunGuid`, `NotebookGuid`, `SilverLayerEntityId`, `DataQualityRuleId`, `RuleName`, `RuleType`, `Severity`, `TotalRows`, `FailedRows`, `Status`, `Details` and `LogDateTime`. All rules are evaluated before the notebook decides whether a `Fail` result should stop the entity, so the audit can show every rule result from that evaluation. Writes through `logging.sp_AuditDataQuality` are best effort per rule; an audit-write failure is reported but does not itself fail the load.
+
+When a `Fail` result stops the load, `NB_FMD_DQ_SILVER` writes an error `EndNotebookActivity` row to `logging.NotebookExecution` before raising. If rule evaluation itself raises, the per-rule result-writing step is not reached, so there are no `DataQualityExecution` result rows for that evaluation.
 
 The `reporting` schema exposes it to the **FMD Data Quality** Power BI report (semantic model `SM_FMD_DATA_QUALITY`):
 
@@ -72,11 +76,24 @@ The `reporting` schema exposes it to the **FMD Data Quality** Power BI report (s
 | `reporting.vw_DataQualityEntity` | Entity dimension, including workspace. |
 | `reporting.vw_DataQualityDate` | Date dimension. |
 
-The report has three pages: estate overview, quality trends, and entity and rule detail. The setup notebook deploys it into the configuration workspace.
+The `RPT_FMD_DATA_QUALITY` report has three pages:
+
+1. **Estate overview** shows rule coverage and the latest status per entity and rule.
+2. **Quality trends** shows pass rates and non-passing evaluations over time, by severity and rule type.
+3. **Entity and rule detail** shows the logged status, failed rows, and details for one entity and rule.
+
+The report covers Silver entities registered in FMD, not all data in the tenant. For date-filter behavior, audit-data caveats, deployment, and sharing guidance, see [Data quality reporting](../05-data-quality-framework/04-reporting.md).
 
 ## Related
 
 - [Configure Silver data quality rules](../02-how-to/10-configure-silver-data-quality.md)
+- [Data quality reporting](../05-data-quality-framework/04-reporting.md)
 - [Data model](./01-data-model.md)
 - [Logging and auditing](./02-logging-and-auditing.md)
 - [Notebooks](./04-notebooks.md)
+
+---
+
+Source: `src/NB_FMD_DQ_CLEANSING.Notebook/notebook-content.py`, `src/NB_FMD_DQ_SILVER.Notebook/notebook-content.py`, and `src/NB_FMD_LOAD_BRONZE_SILVER.Notebook/notebook-content.py` @ [FMD_FRAMEWORK `2ac7246`](https://github.com/edkreuk/FMD_FRAMEWORK/commit/2ac724670f8cbb6259c34c1edac586a5c77c67dd)
+Source: `src/Config_Database/logging/Tables/DataQualityExecution.sql`, `src/Config_Database/logging/StoredProcedures/sp_AuditDataQuality.sql`, `src/SM_FMD_DATA_QUALITY.SemanticModel/`, and `src/RPT_FMD_DATA_QUALITY.Report/` @ [FMD_FRAMEWORK `2ac7246`](https://github.com/edkreuk/FMD_FRAMEWORK/commit/2ac724670f8cbb6259c34c1edac586a5c77c67dd)
+Source: [FMD_FRAMEWORK_DEPLOYMENT.md, "Silver data quality reporting"](https://github.com/edkreuk/FMD_FRAMEWORK/blob/2ac724670f8cbb6259c34c1edac586a5c77c67dd/FMD_FRAMEWORK_DEPLOYMENT.md#silver-data-quality-reporting)
