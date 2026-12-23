@@ -91,6 +91,7 @@ Read that diagram as three statements:
 **Validate your data**
 
 - [Data Quality Framework](05-data-quality-framework/01-overview.md): metadata-driven Silver validation with Warn, Quarantine, and Fail severities, an audit trail, and a Power BI report.
+- [Data Cleansing Framework](06-data-cleansing-framework/01-overview.md): Bronze and Silver transformations, custom functions, execution auditing, opt-in measurement, and the Power BI report.
 
 **Do something**
 
@@ -112,10 +113,10 @@ The how-to pages are in the order an operator meets them: deploy it, make it loa
 - [Data model](03-reference/01-data-model.md): every table and column in `integration`, `execution`, and `logging`.
 - [Logging and auditing](03-reference/02-logging-and-auditing.md): the three log tables, and how to find out why a load failed.
 - [Pipelines](03-reference/03-pipelines.md) and [notebooks](03-reference/04-notebooks.md): what each of the 25 pipelines and 11 notebooks does.
-- [Data cleansing](03-reference/05-data-cleansing.md): the rules you can attach to a Bronze or Silver entity.
+- [Data cleansing](03-reference/05-data-cleansing.md): the rules you can attach to a Bronze or Silver entity, execution auditing, measured outcomes, and the Power BI report.
 - [Variable libraries](03-reference/06-variable-libraries.md): the environment-specific values.
 - [Supported sources](03-reference/07-supported-sources.md): which connection types the framework can load from.
-- [Silver data quality](03-reference/09-silver-data-quality.md): rule types, parameters, severities, logging and reporting views.
+- [Silver data quality](03-reference/09-silver-data-quality.md): rule types, execution and severity behavior, audit logging, and the Power BI report.
 - [Version differences](03-reference/08-version-differences.md): every behaviour that differs between the `2026.07` release and `main`, in one matrix, with the pull request that changed each.
 
 **Decide whether to use it**
