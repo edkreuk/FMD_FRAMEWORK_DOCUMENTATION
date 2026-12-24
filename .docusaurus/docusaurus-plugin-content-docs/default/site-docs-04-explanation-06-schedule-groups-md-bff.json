@@ -1,0 +1,27 @@
+{
+  "id": "explanation/schedule-groups",
+  "title": "Schedule groups",
+  "description": "A schedule group is a metadata filter for landing-zone extraction, not a Fabric schedule or an independent end-to-end processing lane. It lets you assign different landing-zone entities to different cadences while keeping the framework's pipelines generic. Fabric schedules are still created and managed in Fabric.",
+  "source": "@site/docs/04-explanation/06-schedule-groups.md",
+  "sourceDirName": "04-explanation",
+  "slug": "/explanation/schedule-groups",
+  "permalink": "/docs/explanation/schedule-groups",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/edkreuk/FMD_FRAMEWORK/tree/main/docs/docs/04-explanation/06-schedule-groups.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 6,
+  "frontMatter": {
+    "title": "Schedule groups"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Business Domains and the Gold layer",
+    "permalink": "/docs/explanation/business-domains"
+  },
+  "next": {
+    "title": "Data Quality Framework",
+    "permalink": "/docs/data-quality-framework/overview"
+  }
+}

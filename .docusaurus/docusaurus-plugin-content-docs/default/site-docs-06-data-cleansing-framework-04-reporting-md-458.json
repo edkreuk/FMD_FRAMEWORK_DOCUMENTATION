@@ -1,0 +1,27 @@
+{
+  "id": "data-cleansing-framework/reporting",
+  "title": "Reporting",
+  "description": "Part of the Data Cleansing Framework. logging.CleansingExecution is exposed through four reporting views, a DirectQuery semantic model and the FMD Data Cleansing Power BI report.",
+  "source": "@site/docs/06-data-cleansing-framework/04-reporting.md",
+  "sourceDirName": "06-data-cleansing-framework",
+  "slug": "/data-cleansing-framework/reporting",
+  "permalink": "/docs/data-cleansing-framework/reporting",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/edkreuk/FMD_FRAMEWORK/tree/main/docs/docs/06-data-cleansing-framework/04-reporting.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 4,
+  "frontMatter": {
+    "title": "Reporting"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Audit logging and worked example",
+    "permalink": "/docs/data-cleansing-framework/audit-and-examples"
+  },
+  "next": {
+    "title": "The Fabric Metadata-Driven Framework (FMD)",
+    "permalink": "/docs/"
+  }
+}

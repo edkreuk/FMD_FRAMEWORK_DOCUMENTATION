@@ -1,0 +1,27 @@
+{
+  "id": "data-quality-framework/rules-and-severity",
+  "title": "Rules, severity, and quarantine",
+  "description": "Part of the Data Quality Framework.",
+  "source": "@site/docs/05-data-quality-framework/02-rules-and-severity.md",
+  "sourceDirName": "05-data-quality-framework",
+  "slug": "/data-quality-framework/rules-and-severity",
+  "permalink": "/docs/data-quality-framework/rules-and-severity",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/edkreuk/FMD_FRAMEWORK/tree/main/docs/docs/05-data-quality-framework/02-rules-and-severity.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "title": "Rules, severity, and quarantine"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Data Quality Framework",
+    "permalink": "/docs/data-quality-framework/overview"
+  },
+  "next": {
+    "title": "Audit logging and worked example",
+    "permalink": "/docs/data-quality-framework/audit-and-examples"
+  }
+}

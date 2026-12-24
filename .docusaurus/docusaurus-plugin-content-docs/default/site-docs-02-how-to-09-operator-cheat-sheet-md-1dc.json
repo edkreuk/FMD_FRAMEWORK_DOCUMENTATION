@@ -21,7 +21,7 @@
     "permalink": "/docs/how-to/upgrade-the-framework"
   },
   "next": {
-    "title": "Data model reference",
-    "permalink": "/docs/reference/data-model"
+    "title": "Configure Silver data quality rules",
+    "permalink": "/docs/how-to/configure-silver-data-quality"
   }
 }

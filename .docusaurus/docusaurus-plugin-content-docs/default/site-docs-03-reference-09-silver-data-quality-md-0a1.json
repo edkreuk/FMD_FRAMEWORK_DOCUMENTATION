@@ -1,0 +1,27 @@
+{
+  "id": "reference/silver-data-quality",
+  "title": "Silver data quality",
+  "description": "The Data Quality Framework in FMD helps teams evaluate and handle quality issues in Silver-bound data. It checks each entity's incoming rows against metadata-defined rules before the Silver merge, records each rule result, and applies the configured Warn, Quarantine, or Fail behavior.",
+  "source": "@site/docs/03-reference/09-silver-data-quality.md",
+  "sourceDirName": "03-reference",
+  "slug": "/reference/silver-data-quality",
+  "permalink": "/docs/reference/silver-data-quality",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/edkreuk/FMD_FRAMEWORK/tree/main/docs/docs/03-reference/09-silver-data-quality.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 9,
+  "frontMatter": {
+    "title": "Silver data quality"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Version differences: 2026.07 and main",
+    "permalink": "/docs/reference/version-differences"
+  },
+  "next": {
+    "title": "Why FMD, and when not to use it",
+    "permalink": "/docs/explanation/why-fmd"
+  }
+}

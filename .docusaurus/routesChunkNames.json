@@ -15,22 +15,54 @@
     },
     "content": "4c678320"
   },
-  "/docs-b85": {
+  "/docs-79c": {
     "__comp": "5e95c892",
     "__context": {
       "plugin": "aba21aa0"
     }
   },
-  "/docs-755": {
+  "/docs-18f": {
     "__comp": "a7bd4aaa",
     "__props": "0058b4c6"
   },
-  "/docs-2e8": {
+  "/docs-914": {
     "__comp": "a94703ab"
   },
   "/docs/-4a8": {
     "__comp": "17896441",
     "content": "c377a04b"
+  },
+  "/docs/data-cleansing-framework/audit-and-examples-a38": {
+    "__comp": "17896441",
+    "content": "36be5f63"
+  },
+  "/docs/data-cleansing-framework/overview-cf0": {
+    "__comp": "17896441",
+    "content": "87f8a91f"
+  },
+  "/docs/data-cleansing-framework/reporting-bfa": {
+    "__comp": "17896441",
+    "content": "4588b418"
+  },
+  "/docs/data-cleansing-framework/rules-and-functions-12d": {
+    "__comp": "17896441",
+    "content": "c31686e2"
+  },
+  "/docs/data-quality-framework/audit-and-examples-d4e": {
+    "__comp": "17896441",
+    "content": "ff6eef4e"
+  },
+  "/docs/data-quality-framework/overview-003": {
+    "__comp": "17896441",
+    "content": "2f5addd4"
+  },
+  "/docs/data-quality-framework/reporting-762": {
+    "__comp": "17896441",
+    "content": "7e8f29aa"
+  },
+  "/docs/data-quality-framework/rules-and-severity-826": {
+    "__comp": "17896441",
+    "content": "596c8176"
   },
   "/docs/explanation/architecture-a5b": {
     "__comp": "17896441",
@@ -48,6 +80,10 @@
     "__comp": "17896441",
     "content": "9efeb73c"
   },
+  "/docs/explanation/schedule-groups-4f7": {
+    "__comp": "17896441",
+    "content": "bff9058e"
+  },
   "/docs/explanation/why-fmd-82a": {
     "__comp": "17896441",
     "content": "1b3db95b"
@@ -55,6 +91,10 @@
   "/docs/how-to/add-an-entity-ce2": {
     "__comp": "17896441",
     "content": "41674f94"
+  },
+  "/docs/how-to/configure-silver-data-quality-aac": {
+    "__comp": "17896441",
+    "content": "bb2dcd0d"
   },
   "/docs/how-to/create-materialized-lake-views-148": {
     "__comp": "17896441",
@@ -111,6 +151,10 @@
   "/docs/reference/pipelines-e55": {
     "__comp": "17896441",
     "content": "20b22ec0"
+  },
+  "/docs/reference/silver-data-quality-88c": {
+    "__comp": "17896441",
+    "content": "0a1d89f9"
   },
   "/docs/reference/supported-sources-477": {
     "__comp": "17896441",

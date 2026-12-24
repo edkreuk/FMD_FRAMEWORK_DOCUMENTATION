@@ -1,7 +1,7 @@
 {
   "id": "reference/data-model",
   "title": "Data model reference",
-  "description": "This database is the framework. Everything else in FMD is generic all of it is reading and writing these 14 tables.",
+  "description": "This database is the framework. Everything else in FMD is generic all of it is reading and writing these 16 tables.",
   "source": "@site/docs/03-reference/01-data-model.md",
   "sourceDirName": "03-reference",
   "slug": "/reference/data-model",
@@ -17,8 +17,8 @@
   },
   "sidebar": "tutorialSidebar",
   "previous": {
-    "title": "Operator cheat sheet",
-    "permalink": "/docs/how-to/operator-cheat-sheet"
+    "title": "Configure Silver data quality rules",
+    "permalink": "/docs/how-to/configure-silver-data-quality"
   },
   "next": {
     "title": "Logging and auditing reference",

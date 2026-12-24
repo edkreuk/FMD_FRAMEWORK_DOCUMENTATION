@@ -1,0 +1,27 @@
+{
+  "id": "data-cleansing-framework/overview",
+  "title": "Data Cleansing Framework",
+  "description": "The Data Cleansing Framework is the part of FMD that transforms configured Bronze and Silver data, records which rules ran, and can measure exact record outcomes when that measurement is explicitly enabled.",
+  "source": "@site/docs/06-data-cleansing-framework/01-overview.md",
+  "sourceDirName": "06-data-cleansing-framework",
+  "slug": "/data-cleansing-framework/overview",
+  "permalink": "/docs/data-cleansing-framework/overview",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/edkreuk/FMD_FRAMEWORK/tree/main/docs/docs/06-data-cleansing-framework/01-overview.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "title": "Data Cleansing Framework"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Data quality reporting",
+    "permalink": "/docs/data-quality-framework/reporting"
+  },
+  "next": {
+    "title": "Rules and functions",
+    "permalink": "/docs/data-cleansing-framework/rules-and-functions"
+  }
+}

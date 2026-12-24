@@ -1,0 +1,27 @@
+{
+  "id": "how-to/configure-silver-data-quality",
+  "title": "Configure Silver data quality rules",
+  "description": "This page shows how to add data quality rules to a Silver entity and read the result. For the rule types, parameters and severities, see the Silver data quality reference.",
+  "source": "@site/docs/02-how-to/10-configure-silver-data-quality.md",
+  "sourceDirName": "02-how-to",
+  "slug": "/how-to/configure-silver-data-quality",
+  "permalink": "/docs/how-to/configure-silver-data-quality",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/edkreuk/FMD_FRAMEWORK/tree/main/docs/docs/02-how-to/10-configure-silver-data-quality.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 10,
+  "frontMatter": {
+    "title": "Configure Silver data quality rules"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Operator cheat sheet",
+    "permalink": "/docs/how-to/operator-cheat-sheet"
+  },
+  "next": {
+    "title": "Data model reference",
+    "permalink": "/docs/reference/data-model"
+  }
+}

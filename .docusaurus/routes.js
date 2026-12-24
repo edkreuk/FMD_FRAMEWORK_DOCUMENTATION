@@ -14,19 +14,67 @@ export default [
   },
   {
     path: '/docs',
-    component: ComponentCreator('/docs', 'b85'),
+    component: ComponentCreator('/docs', '79c'),
     routes: [
       {
         path: '/docs',
-        component: ComponentCreator('/docs', '755'),
+        component: ComponentCreator('/docs', '18f'),
         routes: [
           {
             path: '/docs',
-            component: ComponentCreator('/docs', '2e8'),
+            component: ComponentCreator('/docs', '914'),
             routes: [
               {
                 path: '/docs/',
                 component: ComponentCreator('/docs/', '4a8'),
+                exact: true,
+                sidebar: "tutorialSidebar"
+              },
+              {
+                path: '/docs/data-cleansing-framework/audit-and-examples',
+                component: ComponentCreator('/docs/data-cleansing-framework/audit-and-examples', 'a38'),
+                exact: true,
+                sidebar: "tutorialSidebar"
+              },
+              {
+                path: '/docs/data-cleansing-framework/overview',
+                component: ComponentCreator('/docs/data-cleansing-framework/overview', 'cf0'),
+                exact: true,
+                sidebar: "tutorialSidebar"
+              },
+              {
+                path: '/docs/data-cleansing-framework/reporting',
+                component: ComponentCreator('/docs/data-cleansing-framework/reporting', 'bfa'),
+                exact: true,
+                sidebar: "tutorialSidebar"
+              },
+              {
+                path: '/docs/data-cleansing-framework/rules-and-functions',
+                component: ComponentCreator('/docs/data-cleansing-framework/rules-and-functions', '12d'),
+                exact: true,
+                sidebar: "tutorialSidebar"
+              },
+              {
+                path: '/docs/data-quality-framework/audit-and-examples',
+                component: ComponentCreator('/docs/data-quality-framework/audit-and-examples', 'd4e'),
+                exact: true,
+                sidebar: "tutorialSidebar"
+              },
+              {
+                path: '/docs/data-quality-framework/overview',
+                component: ComponentCreator('/docs/data-quality-framework/overview', '003'),
+                exact: true,
+                sidebar: "tutorialSidebar"
+              },
+              {
+                path: '/docs/data-quality-framework/reporting',
+                component: ComponentCreator('/docs/data-quality-framework/reporting', '762'),
+                exact: true,
+                sidebar: "tutorialSidebar"
+              },
+              {
+                path: '/docs/data-quality-framework/rules-and-severity',
+                component: ComponentCreator('/docs/data-quality-framework/rules-and-severity', '826'),
                 exact: true,
                 sidebar: "tutorialSidebar"
               },
@@ -55,6 +103,12 @@ export default [
                 sidebar: "tutorialSidebar"
               },
               {
+                path: '/docs/explanation/schedule-groups',
+                component: ComponentCreator('/docs/explanation/schedule-groups', '4f7'),
+                exact: true,
+                sidebar: "tutorialSidebar"
+              },
+              {
                 path: '/docs/explanation/why-fmd',
                 component: ComponentCreator('/docs/explanation/why-fmd', '82a'),
                 exact: true,
@@ -63,6 +117,12 @@ export default [
               {
                 path: '/docs/how-to/add-an-entity',
                 component: ComponentCreator('/docs/how-to/add-an-entity', 'ce2'),
+                exact: true,
+                sidebar: "tutorialSidebar"
+              },
+              {
+                path: '/docs/how-to/configure-silver-data-quality',
+                component: ComponentCreator('/docs/how-to/configure-silver-data-quality', 'aac'),
                 exact: true,
                 sidebar: "tutorialSidebar"
               },
@@ -147,6 +207,12 @@ export default [
               {
                 path: '/docs/reference/pipelines',
                 component: ComponentCreator('/docs/reference/pipelines', 'e55'),
+                exact: true,
+                sidebar: "tutorialSidebar"
+              },
+              {
+                path: '/docs/reference/silver-data-quality',
+                component: ComponentCreator('/docs/reference/silver-data-quality', '88c'),
                 exact: true,
                 sidebar: "tutorialSidebar"
               },

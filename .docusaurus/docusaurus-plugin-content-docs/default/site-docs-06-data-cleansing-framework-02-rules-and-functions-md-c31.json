@@ -1,0 +1,27 @@
+{
+  "id": "data-cleansing-framework/rules-and-functions",
+  "title": "Rules and functions",
+  "description": "Part of the Data Cleansing Framework.",
+  "source": "@site/docs/06-data-cleansing-framework/02-rules-and-functions.md",
+  "sourceDirName": "06-data-cleansing-framework",
+  "slug": "/data-cleansing-framework/rules-and-functions",
+  "permalink": "/docs/data-cleansing-framework/rules-and-functions",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/edkreuk/FMD_FRAMEWORK/tree/main/docs/docs/06-data-cleansing-framework/02-rules-and-functions.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "title": "Rules and functions"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Data Cleansing Framework",
+    "permalink": "/docs/data-cleansing-framework/overview"
+  },
+  "next": {
+    "title": "Audit logging and worked example",
+    "permalink": "/docs/data-cleansing-framework/audit-and-examples"
+  }
+}

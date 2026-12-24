@@ -1,0 +1,27 @@
+{
+  "id": "data-cleansing-framework/audit-and-examples",
+  "title": "Audit logging and worked example",
+  "description": "Part of the Data Cleansing Framework.",
+  "source": "@site/docs/06-data-cleansing-framework/03-audit-and-examples.md",
+  "sourceDirName": "06-data-cleansing-framework",
+  "slug": "/data-cleansing-framework/audit-and-examples",
+  "permalink": "/docs/data-cleansing-framework/audit-and-examples",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/edkreuk/FMD_FRAMEWORK/tree/main/docs/docs/06-data-cleansing-framework/03-audit-and-examples.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "title": "Audit logging and worked example"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Rules and functions",
+    "permalink": "/docs/data-cleansing-framework/rules-and-functions"
+  },
+  "next": {
+    "title": "Reporting",
+    "permalink": "/docs/data-cleansing-framework/reporting"
+  }
+}

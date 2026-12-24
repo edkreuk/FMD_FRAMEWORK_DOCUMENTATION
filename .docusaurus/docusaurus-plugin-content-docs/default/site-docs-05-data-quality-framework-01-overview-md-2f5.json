@@ -1,0 +1,27 @@
+{
+  "id": "data-quality-framework/overview",
+  "title": "Data Quality Framework",
+  "description": "The Data Quality Framework is the part of FMD that validates Silver data. Its pages:",
+  "source": "@site/docs/05-data-quality-framework/01-overview.md",
+  "sourceDirName": "05-data-quality-framework",
+  "slug": "/data-quality-framework/overview",
+  "permalink": "/docs/data-quality-framework/overview",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/edkreuk/FMD_FRAMEWORK/tree/main/docs/docs/05-data-quality-framework/01-overview.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "title": "Data Quality Framework"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Schedule groups",
+    "permalink": "/docs/explanation/schedule-groups"
+  },
+  "next": {
+    "title": "Rules, severity, and quarantine",
+    "permalink": "/docs/data-quality-framework/rules-and-severity"
+  }
+}
