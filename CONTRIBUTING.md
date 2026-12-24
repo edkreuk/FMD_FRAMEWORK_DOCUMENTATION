@@ -77,19 +77,30 @@ Place new documentation in the most appropriate section:
 
 ```text
 docs/
-├── 01-tutorial/
-├── 02-how-to/
-├── 03-reference/
-├── 04-explanation/
+├── 01-getting-started/
+├── 02-architecture/
+├── 03-deployment-and-configuration/
+├── 04-metadata-and-onboarding/
+├── 05-pipelines-and-notebooks/
+├── 06-logging-and-operations/
+├── 07-gold-layer/
+├── 08-data-quality-framework/
+├── 09-data-cleansing-framework/
 
 ```
 
 Use:
 
-- `01-tutorial/` for high-level FMD orientation
-- `02-how-to/` for prerequisites, installation, and first-use guidance
-- `03-reference/` for explanations of FMD building blocks
-- `04-explanation/` for design, security, governance, and platform architecture
+- `01-getting-started/` for orientation, the tutorial and the case for FMD
+- `02-architecture/` for design, Business Domains, schedule groups and enterprise integration
+- `03-deployment-and-configuration/` for deployment, variable libraries, upgrades and version differences
+- `04-metadata-and-onboarding/` for the data model, supported sources, entity onboarding and scheduling
+- `05-pipelines-and-notebooks/` for the load flow and pipeline and notebook reference
+- `06-logging-and-operations/` for auditing, production checklist and runbooks
+- `07-gold-layer/` for shortcuts and materialized lake views
+- `08-data-quality-framework/` and `09-data-cleansing-framework/` for the two quality frameworks
+
+Each section starts with an overview page that lists its pages (`00-overview.md`, or `01-overview.md` in the two frameworks).
 
 ## Documentation Standards
 
