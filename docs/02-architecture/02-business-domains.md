@@ -142,7 +142,7 @@ ShortcutNames = ['Sales_BuyingGroups', 'Sales_CustomerCategories', 'Sales_Invoic
                  'Warehouse_PackageTypes', 'Warehouse_StockItems']
 ```
 
-Each name is used both as the source path in Silver and as the shortcut name in Gold. The notebook then calls the Fabric REST endpoint `POST /v1/workspaces/{workspaceId}/items/{lakehouseId}/shortcuts` with a `oneLake` target, authenticating with `notebookutils.credentials.getToken("pbi")`, so no secret is stored anywhere. It passes `shortcutConflictPolicy = "CreateOrOverwrite"`, which makes the notebook idempotent: re-running it replaces existing shortcuts instead of failing. Step-by-step instructions are in [create OneLake shortcuts in Gold](../07-gold-layer/01-onelake-shortcuts.md).
+Each name is used both as the source path in Silver and as the shortcut name in Gold. The notebook then calls the Fabric REST endpoint `POST /v1/workspaces/{workspaceId}/items/{lakehouseId}/shortcuts` with a `oneLake` target, authenticating with `notebookutils.credentials.getToken("pbi")`, so no secret is stored anywhere. It passes `shortcutConflictPolicy = "CreateOrOverwrite"`, which makes the notebook idempotent: re-running it replaces existing shortcuts instead of failing. Step-by-step instructions are in [create OneLake shortcuts in Gold](../09-gold-layer/01-onelake-shortcuts.md).
 
 The consequence worth internalising: **the Gold layer has no ingestion of its own.** There is no `PL_FMD_LOAD_GOLD`, nothing is copied, and the shortcut sees Silver's Delta files **live**: a Silver merge is visible through the shortcut immediately. This also means the Silver technical columns (`IsCurrent`, `IsDeleted`, `RecordStartDate`, `RecordEndDate`, `HashedPKColumn`, `HashedNonKeyColumns`) are visible through the shortcut, and it is the Gold view's job to filter them.
 
@@ -157,7 +157,7 @@ Two notebooks ship with the framework:
 - `NB_MLV_EXAMPLE` is an empty template. It carries the instructions and an empty SparkSQL cell, and is meant to be copied per domain.
 - `NB_MLV_DEMO_GOLD` is a working example against the demo dataset, and defines five views in a `gold` schema: `gold.FactOrderLines`, `gold.DimOrders`, `gold.DimCustomer`, `gold.DimPackageType` and `gold.DimStockItems`. It is the reference for the `Fact*` / `Dim*` naming convention, and it is the one to read when writing your own.
 
-Both must be run with the domain's **Gold lakehouse attached as the default lakehouse**, otherwise unqualified names like `gold.FactOrderLines` do not resolve. See [create materialized lake views](../07-gold-layer/02-materialized-lake-views.md).
+Both must be run with the domain's **Gold lakehouse attached as the default lakehouse**, otherwise unqualified names like `gold.FactOrderLines` do not resolve. See [create materialized lake views](../09-gold-layer/02-materialized-lake-views.md).
 
 The MLV layer is where dimensional modelling happens: a shortcut gives Gold a copy-free view of a Silver table with all its SCD-2 machinery attached, and the MLV turns that into a dimension or fact with only the columns and the rows the business model wants.
 

@@ -1,6 +1,6 @@
 ---
 title: "FMD logging and auditing reference"
-description: "Reference for the FMD logging tables for pipelines, copy activities and notebooks, how to join them with PipelineRunGuid and how to find why a load failed."
+description: "Reference for FMD Data Observability: the pipeline, copy-activity and notebook logging tables, correlation keys and failure diagnosis."
 ---
 
 # Logging and auditing reference
@@ -360,7 +360,7 @@ So:
 - **A pipeline still does not join to the pipeline that invoked it.** `SELECT ... FROM PipelineExecution child JOIN PipelineExecution parent ON child.PipelineParentRunGuid = parent.PipelineRunGuid` returns **zero rows**, because the `PipelineParentRunGuid` on a pipeline row is `NULL`. This did not change on 2026-07-14; only the notebook side did.
 - **`TriggerGuid` does not span the run either.** `PL_FMD_LOAD_ALL`, `PL_FMD_LOAD_LANDINGZONE` and `PL_FMD_LOAD_BRONZE` each carry a different one.
 
-**The layers are therefore reconstructed by time, not by key.** Order `logging.PipelineExecution` by `LogDateTime` and read the sequence. That is what the [runbook](./03-diagnose-a-failed-load.md) does.
+**The layers are therefore reconstructed by time, not by key.** Order `logging.PipelineExecution` by `LogDateTime` and read the sequence. That is what the [runbook](../07-operations/03-diagnose-a-failed-load.md) does.
 
 > **The seam is still here, for pipelines.** The framework passes `@pipeline()?.TriggeredByPipelineRunId`, which Microsoft documents as *"Applicable when the pipeline run is triggered by an **ExecutePipeline** activity. Evaluate to Null when used in other circumstances"* ([Fabric expression language](https://learn.microsoft.com/fabric/data-factory/expression-language)). FMD invokes its children with the **Invoke pipeline** activity (`"type": "InvokePipeline"`, `"operationType": "InvokeFabricPipeline"`), not `ExecutePipeline`, so the variable is `Null` on every pipeline row. A parent that wants to be identifiable to its child would have to pass its `@pipeline().RunId` as an ordinary parameter, which is exactly what the notebook fix below does, and what the pipeline calls still do not.
 

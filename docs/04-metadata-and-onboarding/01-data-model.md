@@ -13,7 +13,7 @@ So this is the page you will keep open. It is a single Fabric SQL Database with 
 
 - **`integration`** is what you declare. The sources you registered and the entities you want loaded. You write here, through the `sp_Upsert*` procedures. 10 tables, including the schedule-group catalogue and membership, and all five foreign keys in the database.
 - **`execution`** is what happens next. The work list each pipeline reads, the `IsProcessed` flags that drive it, and the `LastLoadValue` watermark that makes an incremental load incremental. The framework writes here; you mostly read it. 3 tables and 3 views.
-- **`logging`** is what happened. Every pipeline, notebook and copy activity writes a start, end and failure record. This is your audit trail and your first stop when a load fails. 3 tables. Note before you write a query: pipelines and copy activities correlate on `PipelineRunGuid`, and since [#251](https://github.com/edkreuk/FMD_FRAMEWORK/pull/251) **a notebook joins its layer pipeline on `PipelineRunGuid` too** (`TriggerGuid` correlates it as well). Up to and including `2026.07` a notebook's `PipelineRunGuid` was a synthetic `uuid4()`, so `TriggerGuid` was then the only usable notebook join. See [logging and auditing](../06-logging-and-operations/01-logging-and-auditing.md).
+- **`logging`** is what happened. Every pipeline, notebook and copy activity writes a start, end and failure record. This is your audit trail and your first stop when a load fails. 3 tables. Note before you write a query: pipelines and copy activities correlate on `PipelineRunGuid`, and since [#251](https://github.com/edkreuk/FMD_FRAMEWORK/pull/251) **a notebook joins its layer pipeline on `PipelineRunGuid` too** (`TriggerGuid` correlates it as well). Up to and including `2026.07` a notebook's `PipelineRunGuid` was a synthetic `uuid4()`, so `TriggerGuid` was then the only usable notebook join. See [logging and auditing](../08-data-observability/01-logging-and-auditing.md).
 
 Below: every column of every table, with its type, nullability and keys, then the 30 stored procedures and the 3 views.
 
@@ -27,7 +27,7 @@ Below: every column of every table, with its type, nullability and keys, then th
 
 > **Upstream discrepancy:** the wiki's `Data-Observability.md` tells readers the log tables are `audit.PipelineExecution`, `audit.CopyActivityExecution`, and `audit.NotebookExecution`. There is no `audit` schema in the database. The schema is `logging`. The three table names are otherwise correct.
 
-**All 16 tables are mirrored into OneLake, whether you want it or not.** `SQL_FMD_FRAMEWORK` is a Fabric SQL Database, and mirroring for a Fabric SQL Database is automatic on creation, always on, and cannot be turned off; every supported table is mirrored with no option to skip. So the entire configuration database, the `logging` heaps included, is continuously replicated into OneLake as Delta and is readable from Spark, from the SQL analytics endpoint and from a Direct Lake semantic model with no work on your part. Two consequences worth carrying into any design: the **three `execution` views are not mirrored**, because views never are, so anything built on the OneLake copy must re-implement their joins; and one column, `execution.LandingzoneEntityLastLoadValue.LastLoadDatetime`, is a `DATETIME2(7)` and loses its seventh digit in the replica. See [logging and auditing](../06-logging-and-operations/01-logging-and-auditing.md) for what this buys you when you build monitoring.
+**All 16 tables are mirrored into OneLake, whether you want it or not.** `SQL_FMD_FRAMEWORK` is a Fabric SQL Database, and mirroring for a Fabric SQL Database is automatic on creation, always on, and cannot be turned off; every supported table is mirrored with no option to skip. So the entire configuration database, the `logging` heaps included, is continuously replicated into OneLake as Delta and is readable from Spark, from the SQL analytics endpoint and from a Direct Lake semantic model with no work on your part. Two consequences worth carrying into any design: the **three `execution` views are not mirrored**, because views never are, so anything built on the OneLake copy must re-implement their joins; and one column, `execution.LandingzoneEntityLastLoadValue.LastLoadDatetime`, is a `DATETIME2(7)` and loses its seventh digit in the replica. See [logging and auditing](../08-data-observability/01-logging-and-auditing.md) for what this buys you when you build monitoring.
 
 ## Referential integrity: five foreign keys, all in `integration`
 
@@ -249,7 +249,7 @@ The unique constraint is on (`SourceSchema`, `SourceName`, `DataSourceId`, `Lake
 
 `CustomNotebookName`, by contrast, is fully wired: `vw_LoadSourceToLandingzone` selects it, and `NB_FMD_PROCESSING_LANDINGZONE_MAIN` dispatches to the named notebook, which is how `PL_FMD_LDZ_COPY_FROM_CUSTOM_NB` handles sources the standard copy activity cannot read. Leave it `NULL` for the standard path.
 
-New landing-zone entities are automatically added to the `Default` schedule group. The insert trigger handles direct and multi-row inserts, and the registration procedures maintain the same membership. Existing entities are initialized during deployment; see [Schedule groups](../02-architecture/03-schedule-groups.md).
+New landing-zone entities are automatically added to the `Default` schedule group. The insert trigger handles direct and multi-row inserts, and the registration procedures maintain the same membership. Existing entities are initialized during deployment; see [Schedule groups](../06-schedule-groups/01-schedule-groups.md).
 
 ### `integration.ScheduleGroup`
 
@@ -449,7 +449,7 @@ Every column in all three tables is nullable, and nothing in the schema enforces
 
 > **Up to and including `2026.07`, a notebook's `PipelineRunGuid` was a synthetic `uuid4()` the orchestrator minted, matching no pipeline row, and its `PipelineParentRunGuid` was all-zeros on every row.** On a deployment pinned to `2026.07` or earlier, `TriggerGuid` is then the only usable notebook-to-pipeline join.
 
-[Logging and auditing](../06-logging-and-operations/01-logging-and-auditing.md) sets out the evidence.
+[Logging and auditing](../08-data-observability/01-logging-and-auditing.md) sets out the evidence.
 
 `LogType` is the event marker. The comment in all three `sp_Audit*` procedures reads: "Choice between Start/End/Fail, based on this Type the correct execution will be done." No check constraint enforces the domain.
 

@@ -33,5 +33,5 @@ flowchart LR
 
 1. Check that your source is in [Supported sources](./02-supported-sources.md).
 2. Insert the metadata as described in [Register a new source entity](./03-add-an-entity.md).
-3. Optionally attach [cleansing](../09-data-cleansing-framework/01-overview.md) and [data quality](../08-data-quality-framework/01-overview.md) rules.
-4. Create a schedule, see [Schedule the load](./04-schedule-the-load.md) and [Schedule groups](../02-architecture/03-schedule-groups.md).
+3. Optionally attach [cleansing](../11-data-cleansing-framework/01-overview.md) and [data quality](../10-data-quality-framework/01-overview.md) rules.
+4. Create a schedule, see [Schedule the load](./04-schedule-the-load.md) and [Schedule groups](../06-schedule-groups/01-schedule-groups.md).

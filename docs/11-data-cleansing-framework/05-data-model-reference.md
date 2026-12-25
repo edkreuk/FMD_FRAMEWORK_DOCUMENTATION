@@ -7,7 +7,7 @@ description: "Full reference for FMD data cleansing: rules, functions, audit col
 
 The **Data Cleansing Framework in FMD** helps teams make their Bronze and Silver transformations visible: it records which cleansing rules ran and, when explicitly configured, measures the record-level outcomes. Cleansing itself is a metadata-driven transformation applied to a DataFrame between reading the source and writing the target. A rule is a JSON object stored in the configuration database against an entity; a function is a Python callable registered by name in a Spark-session-wide registry. The rule names the function, and the framework looks it up.
 
-To validate rather than change data (null checks, ranges, quarantine), see [Data Quality Framework](../08-data-quality-framework/01-overview.md).
+To validate rather than change data (null checks, ranges, quarantine), see [Data Quality Framework](../10-data-quality-framework/01-overview.md).
 
 For the end-to-end overview, audit/measurement guide and report explanation, see the [Data Cleansing Framework](./01-overview.md).
 
@@ -41,7 +41,7 @@ The report's four pages serve different questions:
 - An unmeasured value is **blank**, not zero. Blank means the exact measure was not collected.
 - Rejected-record counts, severity, SLA tracking, and open-issue lifecycle are not supported measures in this report.
 
-Data cleansing changes values; Silver Data Quality evaluates whether values meet rules and may warn, quarantine, or stop a load. Use the [Silver Data Quality reference](../08-data-quality-framework/05-data-model-reference.md) for those validation results.
+Data cleansing changes values; Silver Data Quality evaluates whether values meet rules and may warn, quarantine, or stop a load. Use the [Silver Data Quality reference](../10-data-quality-framework/05-data-model-reference.md) for those validation results.
 
 ## Where cleansing runs
 

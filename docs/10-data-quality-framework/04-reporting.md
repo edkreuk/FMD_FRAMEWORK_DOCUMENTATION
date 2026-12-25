@@ -23,6 +23,53 @@ It covers the Silver entities registered in this framework, not all data in the 
 
 The report uses the FMD branding: teal `#0F766E` as primary colour, navy backgrounds, and the FMD logo and cover image on every page. Status colours stay distinct from the brand palette: Passed `#107C41`, Warned `#8A5700`, Quarantined `#6B3FA0`, Failed `#B42318`.
 
+## Demo report
+
+The demo is populated by the `SilverDataQualityRules_PurchaseOrderLines.sql` configuration and the active Silver entities described in [Audit logging and worked example](./03-audit-and-examples.md). The screenshots show synthetic and sample observations; they are not evidence that tenant data is healthy.
+
+### Estate overview
+
+![FMD Data Quality estate overview showing rule coverage and latest outcomes](../img/data-quality-estate-overview.png)
+
+The estate overview combines current configuration with the latest active-rule observations. In the demo state:
+
+- 20 Silver entities are active.
+- Rule coverage is 20%.
+- The latest active-rule pass rate is 74.1%.
+- 20 rules pass at their latest result, 4 are warned and 3 are quarantined.
+- WideWorldImporters, `LH_DATA_LANDINGZONE` and Contoso have active entities without results.
+
+The coverage table is a metadata snapshot. The date slicer does not change active entities or latest status; it affects historical evaluation pages only.
+
+### Quality trends
+
+![FMD Data Quality trends showing pass rate and rule violations](../img/data-quality-trends.png)
+
+The trends page shows daily pass rate and logged evaluation outcomes. In the displayed demo:
+
+- 23 evaluations passed.
+- 7 evaluations were warned.
+- 6 evaluations were quarantined.
+- WideWorldImporters accounts for 2080 row/rule violations.
+- `LH_DATA_LANDINGZONE` accounts for 12.
+
+The pass chart is blank where no evaluation results exist. The violation chart counts row/rule pairs, not unique records, and excludes `row_count` rules.
+
+### Entity and rule detail
+
+![FMD Data Quality entity and rule detail showing configured rules](../img/data-quality-entity-detail.png)
+
+The detail page filters by workspace, entity, rule and evaluation date. It shows the all-history configured-rule snapshot and the latest logged row/rule detail. In the demo screenshot:
+
+| Entity | Configured rules |
+| --- | ---: |
+| `demo_Purchasing.PurchaseOrderLines` | 9 |
+| `demo_Sales.Orders` | 1 |
+| `Purchasing.PurchaseOrderLines` | 9 |
+| `Purchasing.PurchaseOrders` | 8 |
+
+The recorded detail table retains repeated audit rows and their timestamps. It is not a list of source records, and a row/rule pair may represent the same source record in multiple runs.
+
 ## How to read the numbers
 
 - **Coverage is not history.** Coverage and *latest status* describe the current configuration and the latest observation per entity and rule. The date filter does not change them. It applies only to historical evaluations.

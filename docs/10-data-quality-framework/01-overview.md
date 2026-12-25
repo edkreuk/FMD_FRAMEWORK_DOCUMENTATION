@@ -16,7 +16,7 @@ The Data Quality Framework is the part of FMD that validates Silver data. Its pa
 
 Silver data quality (DQ) in FMD is a metadata-driven validation step. Rules are rows in the configuration database, attached to a Silver entity. During the Bronze to Silver load, the framework evaluates every active rule against the incoming DataFrame, logs one result row per rule, and then warns, quarantines the failing rows, or stops the load, depending on the rule's severity.
 
-It is separate from [data cleansing](../09-data-cleansing-framework/05-data-model-reference.md). Cleansing *changes* values (trim, fill nulls, parse dates). Data quality *judges* values and decides what happens to rows that fail.
+It is separate from [data cleansing](../11-data-cleansing-framework/05-data-model-reference.md). Cleansing *changes* values (trim, fill nulls, parse dates). Data quality *judges* values and decides what happens to rows that fail.
 
 The engine is `NB_FMD_DQ_SILVER`. `NB_FMD_LOAD_BRONZE_SILVER` includes it with `%run`.
 

@@ -47,4 +47,4 @@ flowchart LR
 1. Read [Why FMD](./02-why-fmd.md) if you are still evaluating.
 2. Follow the [tutorial](./01-tutorial.md), or [Deploy FMD](../03-deployment-and-configuration/01-deploy.md) for a production-oriented setup.
 3. Onboard your own table with [Register a new source entity](../04-metadata-and-onboarding/03-add-an-entity.md).
-4. Before real load, work through [Run FMD in production](../06-logging-and-operations/02-run-fmd-in-production.md).
+4. Before real load, work through [Run FMD in production](../07-operations/02-run-fmd-in-production.md).

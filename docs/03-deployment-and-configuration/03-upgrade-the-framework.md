@@ -112,7 +112,7 @@ UNION ALL SELECT 'current_rows',  COUNT(*) FROM <your Silver table> WHERE IsCurr
 UNION ALL SELECT 'distinct_keys', COUNT(DISTINCT HashedPKColumn) FROM <your Silver table>;
 ```
 
-Upgrade, run one load, and take the three numbers again. **`distinct_keys` is the one that matters**: if it moved, the hash contract changed under you, and every SCD-2 record was closed and re-inserted. That is the failure mode a framework upgrade can actually produce, and it is silent. (See [the production checklist](../06-logging-and-operations/02-run-fmd-in-production.md#33-a-composite-primary-key-can-be-re-keyed-by-a-source-column-reorder), which explains how a hash can move without anyone touching it.)
+Upgrade, run one load, and take the three numbers again. **`distinct_keys` is the one that matters**: if it moved, the hash contract changed under you, and every SCD-2 record was closed and re-inserted. That is the failure mode a framework upgrade can actually produce, and it is silent. (See [the production checklist](../07-operations/02-run-fmd-in-production.md#33-a-composite-primary-key-can-be-re-keyed-by-a-source-column-reorder), which explains how a hash can move without anyone touching it.)
 
 Do all of this in **development**, whose Silver you can afford to be wrong. That is what the `(D)` and `(P)` workspaces are for, and the configuration database is shared between them, so an upgrade in development tells you the truth about production's metadata.
 

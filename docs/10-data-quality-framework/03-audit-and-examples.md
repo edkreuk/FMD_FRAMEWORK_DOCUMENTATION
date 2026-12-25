@@ -23,7 +23,7 @@ Each evaluated rule writes one row to `logging.DataQualityExecution` through `lo
 
 Audit writes are best effort per rule. A failure to write one audit row is printed and does not fail the load.
 
-When a `Fail` rule stops the load, the notebook also writes an `EndNotebookActivity` row to `logging.NotebookExecution` with `{"Action":"Error", ...}`, so the failure shows up in the usual [failed-load diagnosis](../06-logging-and-operations/03-diagnose-a-failed-load.md) query.
+When a `Fail` rule stops the load, the notebook also writes an `EndNotebookActivity` row to `logging.NotebookExecution` with `{"Action":"Error", ...}`, so the failure shows up in the usual [failed-load diagnosis](../07-operations/03-diagnose-a-failed-load.md) query.
 
 Latest results per entity:
 
@@ -50,6 +50,26 @@ The framework repository contains `demodata/SilverDataQualityRules_PurchaseOrder
 | Finalized lines have receipt date | `custom_expression` | Warn | `IsOrderLineFinalized = false OR LastReceiptDate IS NOT NULL` |
 | ReceivedOuters within tolerance | `custom_expression` | Warn | `ReceivedOuters <= OrderedOuters * 1.1` |
 | Table not empty | `row_count` | Fail | `{"min": 1}` |
+
+## Demo report values
+
+The demo report can show the following synthetic and configured values:
+
+| Area | Example demo value | Meaning |
+| --- | ---: | --- |
+| Active Silver entities | `20` | Registered Silver entities in the selected metadata estate |
+| Rule coverage | `20%` | Entities with at least one active rule divided by active Silver entities |
+| Latest active-rule pass rate | `74.1%` | Passed latest active-rule outcomes divided by all latest active-rule outcomes |
+| Latest passed rules | `20` | Rules currently passing at their latest observation |
+| Latest warned rules | `4` | Rules currently warned at their latest observation |
+| Latest quarantined rules | `3` | Rules currently quarantined at their latest observation |
+| Logged passed evaluations | `23` | Passed evaluation rows in the selected history |
+| Logged warned evaluations | `7` | Warned evaluation rows in the selected history |
+| Logged quarantined evaluations | `6` | Quarantined evaluation rows in the selected history |
+
+WideWorldImporters is shown with 2080 row/rule violations and `LH_DATA_LANDINGZONE` with 12 in the trend screenshot. The detail screenshot shows 9 configured rules for `demo_Purchasing.PurchaseOrderLines`, 1 for `demo_Sales.Orders`, 9 for `Purchasing.PurchaseOrderLines` and 8 for `Purchasing.PurchaseOrders`.
+
+Change the data source, workspace, entity, rule or evaluation-date filter and rerun `PL_FMD_LOAD_ALL` to replace the demo state. Active-rule coverage, latest status and historical evaluation counts are different report concepts and should not be interpreted as an estate-wide quality score.
 
 ## Things to know
 

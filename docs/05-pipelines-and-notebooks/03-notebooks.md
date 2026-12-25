@@ -241,7 +241,7 @@ else:
 
 Bronze is therefore a *current-state* mirror of the source, with hard deletes on a full load. History begins in Silver, not here.
 
-**Cleansing.** **After** hashing and the duplicate check, not before, the notebook fetches its rules with `[execution].[sp_GetBronzeCleansingRule]`, `%run`s `NB_FMD_DQ_CLEANSING`, and calls `handle_cleansing_functions`. The order matters: `HashedPKColumn` is computed at line 421 and cleansing at line 483, so **a cleansing rule on a key column never affects the key**. A `normalize_text` rule that upper-cases an identifier will not merge `abc` and `ABC`; they hash differently and stay two dimension members, with no error. See [Data cleansing](../09-data-cleansing-framework/05-data-model-reference.md).
+**Cleansing.** **After** hashing and the duplicate check, not before, the notebook fetches its rules with `[execution].[sp_GetBronzeCleansingRule]`, `%run`s `NB_FMD_DQ_CLEANSING`, and calls `handle_cleansing_functions`. The order matters: `HashedPKColumn` is computed at line 421 and cleansing at line 483, so **a cleansing rule on a key column never affects the key**. A `normalize_text` rule that upper-cases an identifier will not merge `abc` and `ABC`; they hash differently and stay two dimension members, with no error. See [Data cleansing](../11-data-cleansing-framework/05-data-model-reference.md).
 
 **Dead code: the DQ-rule hook.** The notebook builds a `GetDQRule` statement targeting `[execution].[sp_GetBronzeDQRule]` and declares a `dq_rules = []` parameter. Both are inert. `GetDQRule` is never passed to `execute_with_outputs`, `dq_rules` is never read, and no stored procedure of that name exists in the configuration database. This is a forward declaration for a data-quality-rules feature that has not landed: the procedures (`sp_GetBronzeDQRule`, `sp_GetSilverDQRule`, and their `Upsert` counterparts) and an accompanying `NB_FMD_DQ_GX` notebook exist upstream only on an unmerged branch. Ignore both symbols; they do nothing today. Validation in Bronze is limited to the primary-key and duplicate checks above, and quality transformation is done by the cleansing rules, which are a separate and fully working mechanism.
 
@@ -347,7 +347,7 @@ The two-step delete is deliberate and is documented in the merge's own comments:
 
 ## NB_FMD_DQ_CLEANSING
 
-The cleansing engine: a registry, a dispatcher, a rule normaliser, and three built-in functions. It is `%run` by both loader notebooks and itself `%run`s `NB_FMD_CUSTOM_DQ_CLEANSING`. Fully documented in [Data cleansing](../09-data-cleansing-framework/05-data-model-reference.md).
+The cleansing engine: a registry, a dispatcher, a rule normaliser, and three built-in functions. It is `%run` by both loader notebooks and itself `%run`s `NB_FMD_CUSTOM_DQ_CLEANSING`. Fully documented in [Data cleansing](../11-data-cleansing-framework/05-data-model-reference.md).
 
 ## NB_FMD_CUSTOM_DQ_CLEANSING
 

@@ -15,7 +15,7 @@ Its pages:
 4. [Reporting](./04-reporting.md): the semantic model and Power BI report.
 5. [Reference](./05-data-model-reference.md): the full rule, function, audit and measurement reference.
 
-Cleansing is separate from the [Data Quality Framework](../08-data-quality-framework/01-overview.md). Cleansing **changes** values using functions such as trimming, filling nulls or parsing dates. Data Quality **evaluates** cleansed values against validation rules and, depending on severity, logs, quarantines or stops the Silver load.
+Cleansing is separate from the [Data Quality Framework](../10-data-quality-framework/01-overview.md). Cleansing **changes** values using functions such as trimming, filling nulls or parsing dates. Data Quality **evaluates** cleansed values against validation rules and, depending on severity, logs, quarantines or stops the Silver load.
 
 ## Where cleansing runs
 

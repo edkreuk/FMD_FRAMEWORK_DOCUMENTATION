@@ -9,7 +9,7 @@ The **Data Quality Framework in FMD** helps teams evaluate and handle quality is
 
 Rules are stored in `integration.SilverLayerDataQualityRule`, one set per Silver entity. `NB_FMD_DQ_SILVER` evaluates the active rules after cleansing and before the Silver merge. It measures the cleansed values; it does not transform them.
 
-It is separate from [data cleansing](../09-data-cleansing-framework/05-data-model-reference.md). Cleansing **changes** data; DQ **measures** it and, depending on severity, logs, quarantines or stops the load.
+It is separate from [data cleansing](../11-data-cleansing-framework/05-data-model-reference.md). Cleansing **changes** data; DQ **measures** it and, depending on severity, logs, quarantines or stops the load.
 
 ## Where it runs
 
@@ -90,7 +90,7 @@ The report covers Silver entities registered in FMD, not all data in the tenant.
 - [Configure Silver data quality rules](./06-configure-rules.md)
 - [Data quality reporting](./04-reporting.md)
 - [Data model](../04-metadata-and-onboarding/01-data-model.md)
-- [Logging and auditing](../06-logging-and-operations/01-logging-and-auditing.md)
+- [Logging and auditing](../08-data-observability/01-logging-and-auditing.md)
 - [Notebooks](../05-pipelines-and-notebooks/03-notebooks.md)
 
 ---

@@ -58,7 +58,7 @@ ORDER BY LogDateTime;
 
 ## Query 3: unclosed starts
 
-Some failures write no closing row at all, so Query 2 misses them. This finds a `Start` with no matching `End`. A notebook that dies on a primary-key check, or (on `main`) inside its `try`, shows up only here. ([the two no-row mechanisms](./01-logging-and-auditing.md#step-4-if-there-is-no-error-row-at-all))
+Some failures write no closing row at all, so Query 2 misses them. This finds a `Start` with no matching `End`. A notebook that dies on a primary-key check, or (on `main`) inside its `try`, shows up only here. ([the two no-row mechanisms](../08-data-observability/01-logging-and-auditing.md#step-4-if-there-is-no-error-row-at-all))
 
 ```sql
 SELECT s.PipelineName, s.EntityLayer, s.LogDateTime AS started
@@ -75,7 +75,7 @@ Run the same shape against `NotebookExecution` and `CopyActivityExecution`.
 
 ## Correlating a run
 
-Reconstruct a run in time order, and join a notebook to its layer pipeline on `PipelineRunGuid` (`TriggerGuid` also works); never on `PipelineParentRunGuid`. A pipeline still does not join to the pipeline that invoked it, so the layers of one run are tied together by **timestamp**. ([full detail](./01-logging-and-auditing.md#how-a-run-holds-together-and-where-the-chain-is-broken))
+Reconstruct a run in time order, and join a notebook to its layer pipeline on `PipelineRunGuid` (`TriggerGuid` also works); never on `PipelineParentRunGuid`. A pipeline still does not join to the pipeline that invoked it, so the layers of one run are tied together by **timestamp**. ([full detail](../08-data-observability/01-logging-and-auditing.md#how-a-run-holds-together-and-where-the-chain-is-broken))
 
 ## Before it carries a real load
 

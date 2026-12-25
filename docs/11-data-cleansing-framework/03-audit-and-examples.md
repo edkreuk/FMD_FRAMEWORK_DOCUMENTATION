@@ -68,6 +68,30 @@ To exercise the sample, deploy the revision with `load_demo_data = True` and `de
 
 The optional deliberate-error mode in the demo script appends an unregistered Silver function to demonstrate an audited invocation error. It deliberately fails that run; leave it disabled in shared or production workloads.
 
+## Demo report values
+
+After running the demo, the report can show the following example totals for an unchanged date and layer selection:
+
+| Area | Example demo value | Meaning |
+|---|---:|---|
+| Records Evaluated | `96` | Rule observations with a measurement result |
+| Affected Records | `86` | Observations where at least one configured column changed |
+| Cleansing Rate | `89.6%` | Modified observations divided by evaluated observations |
+| Rule Applications | `11` | Cleansing rule attempts for the selected demo data |
+| Error Applications | `1` | A recorded invocation or measurement error |
+| Average Invocation Duration | `98.5 ms` | Mean duration across the eight measured demo applications |
+| Failed Cleansing Runs | `2` | Distinct notebook runs with a recorded invocation or measurement error |
+
+The demo includes three entities in its report selection:
+
+| Entity | Example totals |
+|---|---|
+| `demo_Sales.Orders` Bronze | 7 rule applications, 71 affected records, 24 corrected records |
+| `demo_Sales.Orders` Silver | 3 rule applications, 15 affected records, 12 corrected records |
+| `Sales.Customers` Silver | 1 rule application |
+
+These values describe the synthetic report state in the screenshots in [Data cleansing reporting](./04-reporting.md). Re-running the demo, changing the date range, changing the layer or enabling the deliberate-error mode can change the totals. The date slicer selects audit rows by database time and the layer slicer filters the entity layer.
+
 ---
 
 Source: `src/Config_Database/integration/Tables/CleansingObservability.sql`, `src/Config_Database/integration/StoredProcedures/sp_UpsertCleansingObservability.sql`, `src/Config_Database/logging/Tables/CleansingExecution.sql`, `src/Config_Database/logging/StoredProcedures/sp_AuditCleansing.sql`, and `demodata/CleansingRules_demo_Sales_Orders.sql` @ [FMD_FRAMEWORK PR #294](https://github.com/edkreuk/FMD_FRAMEWORK/pull/294)
