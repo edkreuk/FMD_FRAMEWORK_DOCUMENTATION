@@ -1,5 +1,7 @@
 ---
 title: "The Fabric Metadata-Driven Framework (FMD)"
+slug: /index
+description: "Introduction to the Fabric Metadata-Driven Framework for Microsoft Fabric: architecture, components, implementation and operations."
 ---
 
 # The Fabric Metadata-Driven Framework (FMD)
