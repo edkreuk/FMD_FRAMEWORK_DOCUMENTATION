@@ -10,8 +10,7 @@ This section explains how FMD is put together: which workspace holds what, how t
 1. **Overview** (this page): the design principles and where each topic is covered.
 2. [Architecture](./01-architecture.md): the workspace split, the medallion layers and how a configuration row becomes a pipeline run.
 3. [Business Domains and the Gold layer](./02-business-domains.md): what sits on top of Silver.
-4. [Schedule groups](./03-schedule-groups.md): metadata filters for landing-zone extraction.
-5. [FMD in an enterprise data landscape](./04-enterprise-integration.md): capacity, governance, security, promotion and operations.
+4. [FMD in an enterprise data landscape](./04-enterprise-integration.md): capacity, governance, security, promotion and operations.
 
 ## Design principles
 

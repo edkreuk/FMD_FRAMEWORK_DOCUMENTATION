@@ -285,7 +285,7 @@ The view derives `WorkspaceGuid` from that lakehouse, so the GUID it returns is 
 
 1. Upload `demodata/customer.csv` to the **Files** section of `LH_DATA_LANDINGZONE` in that data workspace.
 2. Create a table from that file. In the lakehouse explorer, right-click `customer.csv` under **Files** and choose **Load to Tables → New table**. With `lakehouse_schema_enabled = True` the dialog asks for a schema as well as a table name: enter the schema `in` and the table name `customer`, which gives you `in.customer`. Without schemas enabled, the table is `in_customer`.
-3. Run `PL_FMD_LOAD_ALL` in `INTEGRATION CODE (D)`. It takes `Data_WorkspaceGuid` and the optional `ScheduleGroupName` parameter, which defaults to `Default`. The setup has already rewritten the workspace default to this environment's data workspace: the `40e27fdc-…` GUID in the repository is a placeholder registered in `config/item_config.yaml`, and deployment substitutes it. **Check it against the `WorkspaceGuid` the query above returned** before you run. A value matching no workspace gives you a pipeline run that succeeds and loads nothing. The group filters the landing-zone entities; Bronze and Silver continue from shared queues. See [Schedule groups](../02-architecture/03-schedule-groups.md) for how membership works.
+3. Run `PL_FMD_LOAD_ALL` in `INTEGRATION CODE (D)`. It takes `Data_WorkspaceGuid` and the optional `ScheduleGroupName` parameter, which defaults to `Default`. The setup has already rewritten the workspace default to this environment's data workspace: the `40e27fdc-…` GUID in the repository is a placeholder registered in `config/item_config.yaml`, and deployment substitutes it. **Check it against the `WorkspaceGuid` the query above returned** before you run. A value matching no workspace gives you a pipeline run that succeeds and loads nothing. The group filters the landing-zone entities; Bronze and Silver continue from shared queues. See [Schedule groups](../06-schedule-groups/01-schedule-groups.md) for how membership works.
 
 **What you should see:** the six demo rows landing in `LH_DATA_LANDINGZONE` as `in.customer`, then rows for `customer` in `LH_BRONZE_LAYER` and `LH_SILVER_LAYER`, and audit rows in the `logging` schema of the configuration database. The [tutorial](../01-getting-started/01-tutorial.md#step-6-load-the-demo-data) shows each of those states from a real run.
 
@@ -317,7 +317,7 @@ The database name is computed, `'SQL_' + domain_name + '_FRAMEWORK'`, and the no
 
 If the database step fails, fix the cause and re-run **without deleting anything**: resume the capacity, free a slot on a trial capacity, or move to an F-SKU. If you have already deleted it, you have two ways out: change `domain_name` (which renames every workspace with it) or deploy into a fresh workspace.
 
-The upstream wiki's Troubleshooting page is seven lines long and covers only the first two rows of the table above. Its remedy for a failed database creation is to re-run the notebook or create the database by hand to see the real error:
+For database provisioning errors, inspect the capacity state, permissions and the underlying Fabric error before retrying. If necessary, attempt creation through the portal to expose the service error. Microsoft Learn currently confirms the three-database trial-capacity limit; check the linked limitations page when deploying, rather than assuming an old quota remains unchanged. Do not delete a partially provisioned database to make room.
 
 ### Re-running the notebook
 

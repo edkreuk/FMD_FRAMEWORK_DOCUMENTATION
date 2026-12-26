@@ -17,6 +17,8 @@ It writes three rows – one landing-zone entity, one bronze entity, one silver 
 
 This page assumes the framework is already deployed. If it is not, start with [Deploy FMD from nothing](../03-deployment-and-configuration/01-deploy.md).
 
+For a worked example with a source table and verification steps, use [Add a new SQL source](../01-getting-started/06-add-a-sql-source.md) or [Ingest a table through FMD](../01-getting-started/03-ingest-a-table.md).
+
 ---
 
 ## Before you call the procedure

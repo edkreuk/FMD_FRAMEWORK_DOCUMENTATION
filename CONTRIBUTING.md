@@ -82,10 +82,13 @@ docs/
 ├── 03-deployment-and-configuration/
 ├── 04-metadata-and-onboarding/
 ├── 05-pipelines-and-notebooks/
-├── 06-logging-and-operations/
-├── 07-gold-layer/
-├── 08-data-quality-framework/
-├── 09-data-cleansing-framework/
+├── 06-schedule-groups/
+├── 07-operations/
+├── 08-data-observability/
+├── 09-gold-layer/
+├── 10-data-quality-framework/
+├── 11-data-cleansing-framework/
+├── 12-faq/
 
 ```
 
@@ -96,9 +99,11 @@ Use:
 - `03-deployment-and-configuration/` for deployment, variable libraries, upgrades and version differences
 - `04-metadata-and-onboarding/` for the data model, supported sources, entity onboarding and scheduling
 - `05-pipelines-and-notebooks/` for the load flow and pipeline and notebook reference
-- `06-logging-and-operations/` for auditing, production checklist and runbooks
-- `07-gold-layer/` for shortcuts and materialized lake views
-- `08-data-quality-framework/` and `09-data-cleansing-framework/` for the two quality frameworks
+- `06-schedule-groups/` for metadata-based landing-zone extraction groups and cadences
+- `07-operations/` for the production checklist, failure diagnosis and operator queries
+- `08-data-observability/` for logging, auditing, OneLake evidence and future reporting
+- `09-gold-layer/` for shortcuts and materialized lake views
+- `10-data-quality-framework/` and `11-data-cleansing-framework/` for the two quality frameworks
 
 Each section starts with an overview page that lists its pages (`00-overview.md`, or `01-overview.md` in the two frameworks).
 
