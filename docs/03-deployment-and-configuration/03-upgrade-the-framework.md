@@ -5,9 +5,13 @@ description: "Upgrade FMD by re-running the setup notebook: what it replaces, wh
 
 # Upgrade the framework
 
-Re-running the setup notebook **is** the upgrade mechanism. There is no separate upgrade path, and there does not need to be one: the setup upserts every artefact, so running it again against an existing deployment replaces the framework's items and leaves your data and your metadata alone.
+Re-running the setup notebook **is** the upgrade mechanism. It replaces enabled framework-managed items and upserts framework metadata. It does not intentionally clear your lakehouse history or pending work, but database objects and existing framework metadata values can change.
 
 The thing to understand before you do it is **what it replaces**, because the answer is "everything the framework owns, including your edits to it".
+
+:::warning Protect custom code before setup
+Pause schedules and export or Git-version your changes first. Pipeline and notebook deployment uses force import for manifest-listed items. Keep custom extraction notebooks and wrapper pipelines under your own names outside the framework manifest; see [the customization FAQ](../12-faq/01-customizations-and-upgrades.md).
+:::
 
 ---
 
@@ -44,7 +48,7 @@ branch = "2026.07"
 
 ## 2. What a re-run replaces, and what survives
 
-`config/item_deployment.json` is the manifest, and it is the whole answer. Eight notebooks are in it, and they are **overwritten on every run**:
+`config/item_deployment.json` is the manifest. The baseline release cited below lists eight notebooks, which are **overwritten when notebook deployment runs**; newer versions include additional items:
 
 ```
 NB_FMD_LOAD_LANDING_BRONZE          NB_FMD_PROCESSING_PARALLEL_MAIN
@@ -53,7 +57,9 @@ NB_FMD_UTILITY_FUNCTIONS            NB_FMD_DQ_CLEANSING
 NB_FMD_CUSTOM_NOTEBOOK_TEMPLATE     NB_FMD_FABRIC_PURVIEW_LINEAGE_...
 ```
 
-The 25 pipelines, the Spark environment and the variable libraries are overwritten too. The workspace description says so in as many words: *"Each time the setup notebook is executed, all changes will be overwritten."*
+Manifest-listed pipelines and the Spark environment are force-imported too; existing variable libraries are replaced when `overwrite_variable_library = True`. The workspace description warns: *"Each time the setup notebook is executed, all changes will be overwritten."* This applies to framework-managed definitions, not a blanket deletion of user-owned workspace items.
+
+Current setup has `deploy_data_pipelines` and `deploy_notebooks` switches. Setting them to `False` skips those imports, but is a selective setup run, not a complete upgrade. Use `True` on a fresh deployment and review code/database compatibility when skipping either loop.
 
 Because the pipeline items are replaced, **turn off any schedule on `PL_FMD_LOAD_ALL` before you run the setup** ([schedule the load](../04-metadata-and-onboarding/04-schedule-the-load.md)), and check afterwards that it is still attached and still enabled.
 
@@ -63,7 +69,7 @@ Because the pipeline items are replaced, **turn off any schedule on `PL_FMD_LOAD
 NB_FMD_CUSTOM_DQ_CLEANSING          not deployed, and therefore not overwritten
 ```
 
-That is the slot the framework gives you for your own cleansing functions, and it is the only place in the framework where your code is safe from an upgrade. It is a design decision, not an oversight: put your custom cleansing there and it survives every upgrade you will ever do.
+That is the designated slot for your own cleansing functions. It survives the reviewed setup's manifest import because it is not listed there. Separately named user extraction notebooks and pipelines outside the manifest are also not imported by that loop. Review the manifest on every upgrade rather than assuming this boundary can never change.
 
 > **`NB_FMD_CUSTOM_NOTEBOOK_TEMPLATE` is a template, not a slot.** It *is* in the manifest, so it is overwritten. Copy it under your own name and edit the copy; the copy is not in the manifest either, so it survives.
 
@@ -83,15 +89,15 @@ The notebook's own comment tells you this. It is easy to miss on the twentieth c
 
 ---
 
-## 4. What an upgrade cannot touch, and why that is the good news
+## 4. What an upgrade preserves, and what can still change
 
-The setup upserts **items**. It does not touch:
+The reviewed setup replaces **item definitions** instead of clearing lakehouse history and execution state. The preservation boundary is:
 
 - **your data.** Bronze and Silver are Delta tables in the lakehouses; nothing in the deployment path writes to them.
-- **your metadata.** `integration.*` holds your entity registrations. The SQL manifest the setup executes contains `sp_Upsert*` calls for the framework's own rows (connections, workspaces, lakehouses, pipelines), not for yours.
+- **your independently registered entities.** Setup does not clear `integration.*`, but framework rows are upserted and database object definitions can change. Demo registrations are also updated when `load_demo_data` is enabled. Back up metadata and compare the deployed revision's SQL changes.
 - **your watermarks and queues.** `execution.LandingzoneEntityLastLoadValue` and the two queue tables are untouched.
 
-So the blast radius of a bad upgrade is the framework's code, not your history. That is worth knowing before you hesitate: **you can roll an upgrade back by pinning the previous tag and running the setup again.**
+Pinning the previous tag and rerunning setup can restore framework code. It is not a guarantee that database changes, metadata changes or data already written by the new code are reversed. Preserve backups and test the rollback path before relying on it.
 
 Two limits on that reassurance, and both are load-bearing.
 
@@ -112,7 +118,7 @@ UNION ALL SELECT 'current_rows',  COUNT(*) FROM <your Silver table> WHERE IsCurr
 UNION ALL SELECT 'distinct_keys', COUNT(DISTINCT HashedPKColumn) FROM <your Silver table>;
 ```
 
-Upgrade, run one load, and take the three numbers again. **`distinct_keys` is the one that matters**: if it moved, the hash contract changed under you, and every SCD-2 record was closed and re-inserted. That is the failure mode a framework upgrade can actually produce, and it is silent. (See [the production checklist](../06-logging-and-operations/02-run-fmd-in-production.md#33-a-composite-primary-key-can-be-re-keyed-by-a-source-column-reorder), which explains how a hash can move without anyone touching it.)
+Upgrade, run one load, and take the three numbers again. **`distinct_keys` is the one that matters**: if it moved, the hash contract changed under you, and every SCD-2 record was closed and re-inserted. That is the failure mode a framework upgrade can actually produce, and it is silent. (See [the production checklist](../07-operations/02-run-fmd-in-production.md#33-a-composite-primary-key-can-be-re-keyed-by-a-source-column-reorder), which explains how a hash can move without anyone touching it.)
 
 Do all of this in **development**, whose Silver you can afford to be wrong. That is what the `(D)` and `(P)` workspaces are for, and the configuration database is shared between them, so an upgrade in development tells you the truth about production's metadata.
 
@@ -142,5 +148,6 @@ flowchart TD
 
 Source: `setup/NB_SETUP_FMD.ipynb` @ `1ba7974` (the `branch` variable, `zipball/{branch}`, `overwrite_variable_library`, `load_demo_data`)
 Source: `config/item_deployment.json` @ `1ba7974` (the eight deployed notebooks; `NB_FMD_CUSTOM_DQ_CLEANSING` is absent)
+Source: setup, `config/item_deployment.json` and `NB_UTILITIES_SETUP_FMD.deploy_item` @ `2ac7246` (selective deployment flags and force-import boundaries)
 Source: `github.com/edkreuk/FMD_FRAMEWORK/releases` (four tagged releases as of 2026-07-14)
 Source: [Limitations in SQL database in Microsoft Fabric](https://learn.microsoft.com/fabric/database/sql/limitations#database-level-limitations)
