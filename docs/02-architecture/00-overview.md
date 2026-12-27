@@ -1,6 +1,6 @@
 ---
 title: "Architecture overview"
-description: "Design principles of FMD: metadata-driven loading, the workspace boundary, medallion layers, logging and Business Domains, with links to each architecture topic."
+description: "Design principles of the FMD integration core: metadata-driven loading, workspace boundaries, Landing Zone, Bronze, Silver and logging."
 ---
 
 # Architecture
@@ -9,8 +9,9 @@ This section explains how FMD is put together: which workspace holds what, how t
 
 1. **Overview** (this page): the design principles and where each topic is covered.
 2. [Architecture](./01-architecture.md): the workspace split, the medallion layers and how a configuration row becomes a pipeline run.
-3. [Business Domains and the Gold layer](./02-business-domains.md): what sits on top of Silver.
-4. [FMD in an enterprise data landscape](./04-enterprise-integration.md): capacity, governance, security, promotion and operations.
+3. [FMD in an enterprise data landscape](./04-enterprise-integration.md): capacity, governance, security, promotion and operations.
+
+Gold, domain deployment and business-facing consumption are documented separately in [Business Domains](../09-business-domains/00-overview.md).
 
 ## Design principles
 

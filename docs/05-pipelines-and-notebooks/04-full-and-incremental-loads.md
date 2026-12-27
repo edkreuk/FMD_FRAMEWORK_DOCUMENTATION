@@ -53,7 +53,7 @@ WHERE WorkspaceGuid = 'ffffffff-0000-1111-2222-333333333333'
 
 The SQL extraction predicate uses `>` against the stored load value. Without a stored watermark it starts without that predicate. A missing incremental column does not create a valid incremental filter. Connector implementations differ; in particular OneLake table copying does not consume this SQL query.
 
-The watermark is stored in `execution.LandingzoneEntityLastLoadValue`. Current SQL copy pipelines enqueue the file before advancing the watermark. Older revisions could advance it while queue insertion failed; review [version differences](../03-deployment-and-configuration/04-version-differences.md) before recovery.
+The watermark is stored in `execution.LandingzoneEntityLastLoadValue`. Current SQL copy pipelines enqueue the file before advancing the watermark. Older revisions could advance it while queue insertion failed; inspect your deployed pipeline's queue/watermark dependency order before recovery.
 
 ## Full reload and recovery
 

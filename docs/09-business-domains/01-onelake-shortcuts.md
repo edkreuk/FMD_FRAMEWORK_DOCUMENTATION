@@ -9,7 +9,7 @@ A Business Domain's Gold lakehouse gets its data from Silver through **OneLake s
 
 There is no `PL_FMD_LOAD_GOLD` and no Gold ingestion of any kind. That is what a shortcut buys you: no copy, so no storage multiplied by the number of domains, and no per-domain opportunity to drift.
 
-**Be precise about what is live.** The **shortcut** is: a Silver merge is visible through it immediately, because Gold is reading Silver's Delta files directly. The **materialized lake views** you build on top of it are not. An MLV is persisted and must be refreshed, and because Silver is SCD-2 rather than append-only, that refresh is generally a full recompute. That is where Gold's latency comes from, and it does not schedule itself. See [create materialized lake views](./02-materialized-lake-views.md). The reason the Gold layer exists at all, and what a Business Domain is, is explained in [Business Domains and the Gold layer](../02-architecture/02-business-domains.md).
+**Be precise about what is live.** The **shortcut** is: a Silver merge is visible through it immediately, because Gold is reading Silver's Delta files directly. The **materialized lake views** you build on top of it are not. An MLV is persisted and must be refreshed, and because Silver is SCD-2 rather than append-only, that refresh is generally a full recompute. That is where Gold's latency comes from, and it does not schedule itself. See [create materialized lake views](./02-materialized-lake-views.md). The reason the Gold layer exists at all, and what a Business Domain is, is explained in [Business Domains and the Gold layer](./03-domain-architecture.md).
 
 This page creates those shortcuts. You run `NB_CREATE_SHORTCUTS`, in the domain's **Code** workspace, once per domain and again whenever the domain needs another table.
 
@@ -17,7 +17,7 @@ This page creates those shortcuts. You run `NB_CREATE_SHORTCUTS`, in the domain'
 
 ## Before you start
 
-**The Business Domain must exist.** `NB_SETUP_BUSINESS_DOMAINS.ipynb` must have run and provisioned the domain's Data workspace, its Gold lakehouse, its Code workspace and the `VAR_GOLD_*` variable libraries. See [Deploy FMD from nothing](../03-deployment-and-configuration/01-deploy.md).
+**The Business Domain must exist.** `NB_SETUP_BUSINESS_DOMAINS.ipynb` must have run and provisioned the domain's Data workspace, its Gold lakehouse, its Code workspace and the `VAR_GOLD_*` variable libraries. See [Deploy Business Domains](./04-deploy-business-domains.md).
 
 **Both lakehouses must be schema-enabled.** The notebook creates one **table shortcut per table, inside a schema folder**: it posts `path="Tables/" + SourceSchema` with `name=ShortcutName`, pointing at `Tables/<Shortcut_TargetSchema>/<ShortcutName>` in Silver. Only a schema-enabled lakehouse has schema folders under `Tables`, so both lakehouses must be schema-enabled. That is decided at deployment by `lakehouse_schema_enabled` and cannot be changed afterwards without re-creating the lakehouses, so check it before you start. See [Deploy FMD from nothing](../03-deployment-and-configuration/01-deploy.md). Source: [OneLake shortcuts, limitations and considerations](https://learn.microsoft.com/fabric/onelake/onelake-shortcuts#limitations-and-considerations).
 

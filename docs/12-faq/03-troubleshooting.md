@@ -55,7 +55,7 @@ Sources: [edkreuk/FMD_FRAMEWORK#113](https://github.com/edkreuk/FMD_FRAMEWORK/di
 
 No. Silver cleansing and the columns used for change detection can differ. Check the exact hash input columns and ordering for your deployed version; technical audit/hash columns should not accidentally create a business-data change.
 
-The hash discussion identified technical columns in an older Silver calculation. Compare schemas and hashes before and after upgrades, and use [version differences](../03-deployment-and-configuration/04-version-differences.md) rather than assuming an old snippet is still the current implementation.
+The hash discussion identified technical columns in an older Silver calculation. Compare schemas and hashes before and after upgrades, using [the upgrade runbook](../03-deployment-and-configuration/03-upgrade-the-framework.md) rather than assuming an old snippet is still the current implementation.
 
 Source: [edkreuk/FMD_FRAMEWORK#233](https://github.com/edkreuk/FMD_FRAMEWORK/discussions/233).
 

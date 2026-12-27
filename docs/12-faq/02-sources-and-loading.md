@@ -7,7 +7,7 @@ description: "Answers about SQL source registration, APIs, CSV and shortcuts, sc
 
 ## Do I need to rerun setup to add a SQL source?
 
-No. Create and test its Fabric connection, call `sp_UpsertConnection`, then `sp_UpsertDataSource`, and register its tables using `sp_UpsertLandingzoneBronzeSilver` or the bulk metadata pipeline. Use [the complete SQL tutorial](../01-getting-started/06-add-a-sql-source.md).
+No. Create and test its Fabric connection, call `sp_UpsertConnection`, then `sp_UpsertDataSource`, and register its tables using `sp_UpsertLandingzoneBronzeSilver` or the bulk metadata pipeline. Use [the complete SQL tutorial](../13-tutorials/06-add-a-sql-source.md).
 
 Registering a Fabric connection in the portal does not automatically insert FMD metadata. Setup's connection discovery is not a reason to rerun the entire deployment just for a source.
 
@@ -25,13 +25,13 @@ Source: [edkreuk/FMD_FRAMEWORK#136](https://github.com/edkreuk/FMD_FRAMEWORK/dis
 
 Use the `NOTEBOOK` route and a user-owned extraction notebook. Implement authentication, pagination, retries and source-specific incremental boundaries yourself; preserve the FMD template's start/end and output contract. There is no universal native `API` source type in the reviewed switch.
 
-Follow [the custom notebook tutorial](../01-getting-started/05-custom-extraction-notebook.md). Keep credentials in secure Fabric connections/secret mechanisms, not entity SQL, notebook literals or logs.
+Follow [the custom notebook tutorial](../13-tutorials/05-custom-extraction-notebook.md). Keep credentials in secure Fabric connections/secret mechanisms, not entity SQL, notebook literals or logs.
 
 Source: [edkreuk/FMD_FRAMEWORK#226](https://github.com/edkreuk/FMD_FRAMEWORK/discussions/226).
 
 ## Does uploading a CSV start ingestion?
 
-No. The file must have a supported source registration and extraction path. The [CSV tutorial](../01-getting-started/04-load-a-csv.md) converts a synthetic CSV into a OneLake Delta source table; the [ingestion tutorial](../01-getting-started/03-ingest-a-table.md) registers and processes it.
+No. The file must have a supported source registration and extraction path. The [CSV tutorial](../13-tutorials/04-load-a-csv.md) converts a synthetic CSV into a OneLake Delta source table; the [ingestion tutorial](../13-tutorials/03-ingest-a-table.md) registers and processes it.
 
 The deployment's `in.customer` example is version/schema dependent. Use the actual source schema/table and verify the copy activity's binding. Current setup can create the shipped demo tables; it is separate from the tutorial's `tutorial.customers`.
 

@@ -7,7 +7,7 @@ description: "Register OneLake table metadata, verify the source lakehouse bindi
 
 Use `ONELAKE` connections and `ONELAKE_TABLES_01` data sources to read lakehouse Delta tables through `PL_FMD_LDZ_COMMAND_ONELAKE` and `PL_FMD_LDZ_COPY_FROM_ONELAKE_TABLES_01`.
 
-For a worked three-row example, start with [CSV preparation](../01-getting-started/04-load-a-csv.md) and [the ingestion tutorial](../01-getting-started/03-ingest-a-table.md).
+For a worked three-row example, start with [CSV preparation](../13-tutorials/04-load-a-csv.md) and [the ingestion tutorial](../13-tutorials/03-ingest-a-table.md).
 
 ## Workflow
 

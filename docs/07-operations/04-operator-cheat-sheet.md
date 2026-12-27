@@ -11,7 +11,7 @@ You need SQL access to `SQL_FMD_FRAMEWORK`, the configuration database. Not the 
 
 ## The one rule
 
-**Red means a layer broke. Green means nothing about any individual entity.** A copy that fails for one entity is caught inside the `ForEach`, so the run stays green and the only record is a row in `logging.CopyActivityExecution`. Alert on the database, not on the run status. ([why](./02-run-fmd-in-production.md#2-alert-on-the-database-not-on-the-run-status); on a `2026.07` pin the run status is even weaker, see [version differences](../03-deployment-and-configuration/04-version-differences.md).)
+**Red means a layer broke. Green means nothing about any individual entity.** A copy that fails for one entity can be caught inside the `ForEach`, leaving the record in `logging.CopyActivityExecution` even when the overall run stays green. Alert on entity-level audit results, not only on run status. See [the production checklist](./02-run-fmd-in-production.md#2-alert-on-the-database-not-on-the-run-status) and verify your deployed failure dependencies.
 
 ## Query 1: did this run load anything?
 
@@ -89,7 +89,7 @@ Reconstruct a run in time order, and join a notebook to its layer pipeline on `P
 
 ## Which pin am I on?
 
-`ENV_FMD`'s `runtime_version` is the tell: `1.3` is `2026.07`, `2.0` is `main`. Or `SELECT DISTINCT LogType FROM logging.PipelineExecution WHERE LogType LIKE 'Fail%'`: `FailPipeline`/`FailPipelineActivity` is `2026.07`, only `FailedPipeline` is `main`. The full behaviour list is in [version differences](../03-deployment-and-configuration/04-version-differences.md).
+Record the exact framework release/ref used by setup in your deployment record. Runtime versions and log-type names can help diagnose behavior, but they do not uniquely identify a deployed commit. See [pinning an upgrade](../03-deployment-and-configuration/03-upgrade-the-framework.md#1-pin-a-version-or-you-are-not-upgrading-you-are-drifting).
 
 ---
 

@@ -109,7 +109,7 @@ CONFIG copy is still deployed alongside the database.
 
 The core framework stops at Silver. A **Business Domain** is a separate set of workspaces, deployed by `NB_SETUP_BUSINESS_DOMAINS.ipynb`, that sits on top of it: one per business area such as Sales, HR, or Finance, each with its own Code, Data, Semantic, and Reporting workspace. The domain's Gold lakehouse does not copy Silver data. `NB_CREATE_SHORTCUTS` creates OneLake shortcuts from the Silver lakehouse into Gold, and the domain builds its dimensions, facts, and Materialized Lake Views on top of those shortcuts.
 
-The reason is ownership. Silver is a platform asset owned by the central data team and shaped by the source systems. Gold is a domain asset owned by the business and shaped by how that business wants to answer questions, so two domains may model the same Silver table differently and neither is wrong. Separating the workspaces makes that difference structural instead of a naming convention. See [business domains](./02-business-domains.md).
+The reason is ownership. Silver is a platform asset owned by the central data team and shaped by the source systems. Gold is a domain asset owned by the business and shaped by how that business wants to answer questions, so two domains may model the same Silver table differently and neither is wrong. Separating the workspaces makes that difference structural instead of a naming convention. See [business domains](../09-business-domains/03-domain-architecture.md).
 
 ## The medallion layers
 

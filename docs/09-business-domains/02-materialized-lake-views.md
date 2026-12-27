@@ -7,7 +7,7 @@ description: "How-to: build facts and dimensions in a Business Domain Gold lakeh
 
 A **Materialized Lake View (MLV)** is the persisted result of a SparkSQL `SELECT`, stored as a table in the lakehouse and refreshed by Fabric rather than by a query at read time. In FMD it is how a Business Domain turns raw historised Silver tables into the facts and dimensions its reports actually consume.
 
-The Gold layer is built in two steps, and this is the second. First [create OneLake shortcuts in Gold](./01-onelake-shortcuts.md), which gives the Gold lakehouse a copy-free view of the Silver tables. Then define MLVs on top of those shortcuts, which is where the SCD Type 2 columns get filtered away and the business model appears. Why the model lives in the domain rather than in the core is explained in [Business Domains and the Gold layer](../02-architecture/02-business-domains.md).
+The Gold layer is built in two steps, and this is the second. First [create OneLake shortcuts in Gold](./01-onelake-shortcuts.md), which gives the Gold lakehouse a copy-free view of the Silver tables. Then define MLVs on top of those shortcuts, which is where the SCD Type 2 columns get filtered away and the business model appears. Why the model lives in the domain rather than in the core is explained in [Business Domains and the Gold layer](./03-domain-architecture.md).
 
 ## MLV or shortcut: which one
 
