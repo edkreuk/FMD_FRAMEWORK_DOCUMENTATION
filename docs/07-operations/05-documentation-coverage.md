@@ -13,10 +13,10 @@ The wiki snapshot at `e7a897386fb02880cab70b9b7c774d9dcda740d2` contains 24 Mark
 | --- | --- | --- |
 | Home | [Documentation index](../index.md) | Existing entry point; removes the wiki dependency |
 | Adding a new entity | [Register an entity](../04-metadata-and-onboarding/03-add-an-entity.md) | Existing stored-procedure guide |
-| Business Domains | [Business domains](../02-architecture/02-business-domains.md) | Existing implementation guide |
-| FMD Business Domain Framework | [Business domains](../02-architecture/02-business-domains.md) | Existing provisioning and workspace guidance |
-| Create Materialized Lake Views (Template) | [Materialized lake views](../09-gold-layer/02-materialized-lake-views.md) | Existing template and example guide |
-| Create OneLake Shortcuts in Gold | [Gold shortcuts](../09-gold-layer/01-onelake-shortcuts.md) | Existing implementation guide |
+| Business Domains | [Business domains](../09-business-domains/03-domain-architecture.md) | Existing implementation guide |
+| FMD Business Domain Framework | [Business domains](../09-business-domains/03-domain-architecture.md) | Existing provisioning and workspace guidance |
+| Create Materialized Lake Views (Template) | [Materialized lake views](../09-business-domains/02-materialized-lake-views.md) | Existing template and example guide |
+| Create OneLake Shortcuts in Gold | [Gold shortcuts](../09-business-domains/01-onelake-shortcuts.md) | Existing implementation guide |
 | Data Cleansing | [Cleansing overview](../11-data-cleansing-framework/01-overview.md), [reference](../11-data-cleansing-framework/05-data-model-reference.md) | Existing rule lifecycle, metadata and audit coverage |
 | Data Cleansing: Column Split Utility | [Custom column splitting](../11-data-cleansing-framework/06-custom-column-splitting.md) | New self-contained custom recipe; not a built-in |
 | Data Cleansing: Datetime Parsing Utility | [Cleansing reference](../11-data-cleansing-framework/05-data-model-reference.md#parse_datetime) | Existing parameters, examples and runtime caveats |

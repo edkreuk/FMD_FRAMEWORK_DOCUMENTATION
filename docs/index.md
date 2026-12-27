@@ -23,7 +23,7 @@ FMD ships as a set of Fabric items, deployed by a setup notebook into your own w
 | Spark notebooks | 11 | The transformation and orchestration logic: Landing Zone to Bronze, Bronze to Silver, parallel execution, data cleansing, shared utility functions. The eleventh, `NB_FMD_LOAD_DEMO_DATA`, was added on `main` ([#268](https://github.com/edkreuk/FMD_FRAMEWORK/pull/268)); `2026.07` ships 10. |
 | Lakehouses | 3 | `LH_DATA_LANDINGZONE`, `LH_BRONZE_LAYER`, `LH_SILVER_LAYER`. |
 | Variable libraries | 2 | `VAR_FMD` and `VAR_CONFIG_FMD`, which hold the environment-specific values (workspace GUIDs, connection GUIDs) so that no GUID is hard-coded in a notebook. |
-| Setup notebooks | 2 | `NB_SETUP_FMD.ipynb` deploys the framework. `NB_SETUP_BUSINESS_DOMAINS.ipynb` deploys a Business Domain on top of it. |
+| Integration setup notebook | 1 | `NB_SETUP_FMD.ipynb` deploys the shared ingestion foundation. Business Domains use a separate deployment described below. |
 | Taskflow | 1 | `Taskflow/FMD_FABRIC_TASKFLOW.json`, a Fabric Taskflow describing the framework's items and the flow between them. No setup notebook or config file references it, so it is imported by hand or not at all. |
 
 ## How the parts hang together
@@ -84,11 +84,15 @@ Read that diagram as three statements:
 2. **Data moves in one direction.** Landing Zone (raw files, as they came) to Bronze (typed and deduplicated Delta tables) to Silver (validated history). Each layer reads only the layer before it.
 3. **Everything logs.** Pipelines, copy activities, and notebooks each write a start, end, and failure record to the `logging` schema. Pipelines and copy activities correlate on `PipelineRunGuid`; a notebook joins its layer pipeline on `PipelineRunGuid` too, since [#251](https://github.com/edkreuk/FMD_FRAMEWORK/pull/251), and `TriggerGuid` also correlates it. Up to and including `2026.07` a notebook's `PipelineRunGuid` was a synthetic `uuid4()`, so `TriggerGuid` was then the only usable notebook join. The reason is set out in [logging and auditing](./08-data-observability/01-logging-and-auditing.md).
 
+## Separate Business Domain deployment
+
+`NB_SETUP_BUSINESS_DOMAINS.ipynb` provisions domain-owned Gold, Code, Semantic and Reporting workspaces above shared Silver. It does not add another core ingestion layer. Follow [Business Domains](./09-business-domains/00-overview.md) and the [Finance and Sales example](./09-business-domains/05-finance-and-sales.md) for that deployment and its consumption model.
+
 ## Where to go next
 
 **Start here if you have never deployed it**
 
-- [From an empty capacity to a loaded Silver table](./01-getting-started/01-tutorial.md): the full deployment, executed against a live Fabric tenant on `1ba7974`. It records seven things the code alone does not show, from the deployment order to a successful-looking run that loads nothing. The maintainer merged a fix for all seven on 2026-07-14, none of which is in a release yet, so the page reads as both a working walkthrough for `2026.07` and a record of what `main` has since put right.
+- [From an empty capacity to a loaded Silver table](./13-tutorials/01-tutorial.md): the full deployment, executed against a live Fabric tenant on `1ba7974`. It records seven things the code alone does not show, from the deployment order to a successful-looking run that loads nothing. The maintainer merged a fix for all seven on 2026-07-14, none of which is in a release yet, so the page reads as both a working walkthrough for `2026.07` and a record of what `main` has since put right.
 
 **Validate your data**
 
@@ -104,8 +108,8 @@ The how-to pages are in the order an operator meets them: deploy it, make it loa
 - [Schedule the load](./04-metadata-and-onboarding/04-schedule-the-load.md): FMD ships no trigger. The cadence, the identity it runs as, and the end date Fabric makes you pick.
 - [Run FMD in production](./07-operations/02-run-fmd-in-production.md): the checklist before it carries a real load. What to configure, what to alert on, and the four places you have to watch because the framework cannot.
 - [Diagnose a failed load](./07-operations/03-diagnose-a-failed-load.md): Silver is empty and the run says it succeeded. The runbook, for the morning after.
-- [Create OneLake shortcuts in Gold](./09-gold-layer/01-onelake-shortcuts.md): expose Silver tables to a Business Domain without copying them.
-- [Create materialized lake views](./09-gold-layer/02-materialized-lake-views.md): when a shortcut is not enough.
+- [Create OneLake shortcuts in Gold](./09-business-domains/01-onelake-shortcuts.md): expose Silver tables to a Business Domain without copying them.
+- [Create materialized lake views](./09-business-domains/02-materialized-lake-views.md): when a shortcut is not enough.
 - [Upgrade the framework](./03-deployment-and-configuration/03-upgrade-the-framework.md): re-running the setup is the upgrade. What it replaces, and the one notebook it does not.
 - [Configure Silver data quality rules](./10-data-quality-framework/06-configure-rules.md): add rules to a Silver entity through metadata and read the results.
 - [Operator cheat sheet](./07-operations/04-operator-cheat-sheet.md): the three queries and the handful of rules you reach for when a load looks wrong, on one page.
@@ -120,7 +124,6 @@ The how-to pages are in the order an operator meets them: deploy it, make it loa
 - [Variable libraries](./03-deployment-and-configuration/02-variable-libraries.md): the environment-specific values.
 - [Supported sources](./04-metadata-and-onboarding/02-supported-sources.md): which connection types the framework can load from.
 - [Silver data quality](./10-data-quality-framework/05-data-model-reference.md): rule types, execution and severity behavior, audit logging, and the Power BI report.
-- [Version differences](./03-deployment-and-configuration/04-version-differences.md): every behaviour that differs between the `2026.07` release and `main`, in one matrix, with the pull request that changed each.
 
 **Decide whether to use it**
 
@@ -129,10 +132,10 @@ The how-to pages are in the order an operator meets them: deploy it, make it loa
 
 **Understand it**
 
-- [Ingestion tutorials](./01-getting-started/00-overview.md#choose-a-tutorial): CSV, a registered table, a custom extraction notebook and a new SQL source.
+- [Tutorials](./13-tutorials/00-overview.md#choose-a-tutorial): deployment, CSV, a registered table, a custom extraction notebook and a new SQL source.
 - [Architecture](./02-architecture/01-architecture.md): the workspace split, the medallion layers, and how a configuration row becomes a pipeline run.
 - [Load flow](./05-pipelines-and-notebooks/01-load-flow.md): what happens on a single run, activity by activity, including the watermark and the SCD Type 2 merge.
-- [Business domains](./02-architecture/02-business-domains.md): what sits on top of Silver, and what Gold means here.
+- [Business Domains](./09-business-domains/00-overview.md): domain-owned Gold, code, semantic and reporting workspaces above shared Silver, with a [Finance/Sales example](./09-business-domains/05-finance-and-sales.md).
 - [Schedule groups](./06-schedule-groups/01-schedule-groups.md): how group membership filters landing-zone extraction, and how to operate schedules for different cadences.
 
 ## About this documentation

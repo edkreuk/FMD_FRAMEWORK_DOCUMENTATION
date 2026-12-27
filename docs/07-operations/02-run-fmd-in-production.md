@@ -9,7 +9,7 @@ The checklist before FMD carries a real load. What to configure, what to alert o
 
 Everything here is a step you take, a query you schedule, or a thing you check. Where a fix has been offered upstream it is named, because most of this page is designed to get shorter.
 
-Read the [tutorial](../01-getting-started/01-tutorial.md) first if you have not deployed it, and the [runbook](./03-diagnose-a-failed-load.md) before your first bad night.
+Read the [tutorial](../13-tutorials/01-tutorial.md) first if you have not deployed it, and the [runbook](./03-diagnose-a-failed-load.md) before your first bad night.
 
 ---
 

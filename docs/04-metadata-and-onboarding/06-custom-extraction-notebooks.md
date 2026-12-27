@@ -7,7 +7,7 @@ description: "Copy the FMD custom notebook template, register NOTEBOOK metadata 
 
 Use a custom extraction notebook for sources requiring your own Python/Spark logic. This is a **Landing Zone extractor**, not the custom cleansing extension or a replacement for the Bronze/Silver loaders.
 
-Follow [the custom notebook tutorial](../01-getting-started/05-custom-extraction-notebook.md) for a runnable synthetic example; see [the customization FAQ](../12-faq/01-customizations-and-upgrades.md) for existing pipelines and setup overwrites.
+Follow [the custom notebook tutorial](../13-tutorials/05-custom-extraction-notebook.md) for a runnable synthetic example; see [the customization FAQ](../12-faq/01-customizations-and-upgrades.md) for existing pipelines and setup overwrites.
 
 ## Workflow
 

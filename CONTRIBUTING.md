@@ -78,6 +78,7 @@ Place new documentation in the most appropriate section:
 ```text
 docs/
 ├── 01-getting-started/
+├── 13-tutorials/
 ├── 02-architecture/
 ├── 03-deployment-and-configuration/
 ├── 04-metadata-and-onboarding/
@@ -85,7 +86,7 @@ docs/
 ├── 06-schedule-groups/
 ├── 07-operations/
 ├── 08-data-observability/
-├── 09-gold-layer/
+├── 09-business-domains/
 ├── 10-data-quality-framework/
 ├── 11-data-cleansing-framework/
 ├── 12-faq/
@@ -102,7 +103,8 @@ Use:
 - `06-schedule-groups/` for metadata-based landing-zone extraction groups and cadences
 - `07-operations/` for the production checklist, failure diagnosis and operator queries
 - `08-data-observability/` for logging, auditing, OneLake evidence and future reporting
-- `09-gold-layer/` for shortcuts and materialized lake views
+- `09-business-domains/` for domain deployment, Gold, shortcuts, materialized lake views and domain consumption
+- `13-tutorials/` for worked deployment and ingestion tutorials
 - `10-data-quality-framework/` and `11-data-cleansing-framework/` for the two quality frameworks
 
 Each section starts with an overview page that lists its pages (`00-overview.md`, or `01-overview.md` in the two frameworks).

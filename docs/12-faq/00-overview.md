@@ -19,7 +19,7 @@ With pipeline/notebook deployment enabled, rerunning `NB_SETUP_FMD` imports the 
 
 ## Choose a tutorial
 
-- [CSV to a OneLake source table](../01-getting-started/04-load-a-csv.md).
-- [Ingest a table through Landing Zone, Bronze and Silver](../01-getting-started/03-ingest-a-table.md).
-- [Use a custom extraction notebook](../01-getting-started/05-custom-extraction-notebook.md).
-- [Add a new SQL source without rerunning setup](../01-getting-started/06-add-a-sql-source.md).
+- [CSV to a OneLake source table](../13-tutorials/04-load-a-csv.md).
+- [Ingest a table through Landing Zone, Bronze and Silver](../13-tutorials/03-ingest-a-table.md).
+- [Use a custom extraction notebook](../13-tutorials/05-custom-extraction-notebook.md).
+- [Add a new SQL source without rerunning setup](../13-tutorials/06-add-a-sql-source.md).

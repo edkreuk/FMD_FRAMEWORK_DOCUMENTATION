@@ -20,9 +20,8 @@ differs on `main`.
 **On `main` most of these steps are already gone.** Every finding this run surfaced
 was merged upstream after it (the connection creates itself, the demo table is
 created, a failed layer now fails the run), so on `main` the deployment is a single
-pass and the walkthrough is shorter. The full before-and-after is in
-[version differences](../03-deployment-and-configuration/04-version-differences.md); the findings and
-their pull requests are in [what this run established](#what-this-run-established).
+pass and the walkthrough is shorter. The findings and their fixing pull requests
+are recorded inline in [what this run established](#what-this-run-established).
 Follow the steps and you will arrive on either version.
 
 > The screenshots below are from this `2026.07` run. A fresh re-shoot against a
@@ -120,7 +119,7 @@ The workspace description says it plainly: run the setup notebook again and anyt
 | `<DOMAIN> CODE (D)` and `(P)` | 8 notebooks, 2 variable libraries, 25 data pipelines each |
 | `<DOMAIN> DATA (D)` and `(P)` | `LH_DATA_LANDINGZONE`, `LH_BRONZE_LAYER`, `LH_SILVER_LAYER` each |
 
-Note where `ENV_FMD` landed on this run: in **CONFIG**, not in CODE. On the `2026.07` pin this walkthrough uses, that is the only copy, shared by development and production, so re-sizing it for development re-sizes production too. On `main` the setup also deploys an `ENV_FMD` into each CODE workspace and sets it as that workspace's default Spark environment, so the two environments no longer share one ([#278](https://github.com/edkreuk/FMD_FRAMEWORK/pull/278); see [version differences](../03-deployment-and-configuration/04-version-differences.md)).
+Note where `ENV_FMD` landed on this run: in **CONFIG**, not in CODE. On the `2026.07` pin this walkthrough uses, that is the only copy, shared by development and production, so re-sizing it for development re-sizes production too. Later setup code deploys an `ENV_FMD` into each CODE workspace and sets it as that workspace's default Spark environment ([#278](https://github.com/edkreuk/FMD_FRAMEWORK/pull/278)). Verify the environment assigned in your deployed revision.
 
 The job status will say **Completed**. One connection is still missing, and step 4 creates it.
 
@@ -329,7 +328,7 @@ You have a loaded, historised Silver table. That is the whole framework, working
 
 This run was executed against `1ba7974`, which is what release `2026.07` ships. It surfaced seven things the code alone does not show. **On 2026-07-14 the maintainer merged a fix for every one of them**, so the table below is a record of what was, and of how a tutorial full of workarounds becomes a tutorial that needs none.
 
-The fixes are in `main` and **not yet in a release**. So if you follow this tutorial against `2026.07`, the workarounds in the steps above are still what you need; against `main`, most are not. These seven are the ones this run surfaced; [version differences](../03-deployment-and-configuration/04-version-differences.md) is the full matrix of everything that changed between `2026.07` and `main`.
+The table below records the fixes merged after this historical run. If you follow the tutorial against `2026.07`, the workarounds in the steps above still apply; for another revision, inspect its setup and fixing pull requests rather than assuming the same workarounds are needed.
 
 | # | Finding | Fixed upstream |
 |---|---|---|

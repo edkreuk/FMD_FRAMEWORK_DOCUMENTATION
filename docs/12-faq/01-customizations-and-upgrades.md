@@ -9,7 +9,7 @@ description: "How to use custom notebooks and existing pipelines without losing 
 
 Copy `NB_FMD_CUSTOM_NOTEBOOK_TEMPLATE` to your own name in the Code workspace. Preserve the parameters, start/end audit logic, Parquet output and exit payload. Register a `NOTEBOOK` connection/data source and set the entity's `CustomNotebookName` to the copied name. Your custom code must produce Spark `output_dataframe`.
 
-Use [the custom notebook tutorial](../01-getting-started/05-custom-extraction-notebook.md). Store the copy in your own source control; editing the shipped template is not safe because it is in the deployment manifest.
+Use [the custom notebook tutorial](../13-tutorials/05-custom-extraction-notebook.md). Store the copy in your own source control; editing the shipped template is not safe because it is in the deployment manifest.
 
 Sources: [edkreuk/FMD_FRAMEWORK#226](https://github.com/edkreuk/FMD_FRAMEWORK/discussions/226), [edkreuk/FMD_FRAMEWORK#150](https://github.com/edkreuk/FMD_FRAMEWORK/discussions/150).
 
