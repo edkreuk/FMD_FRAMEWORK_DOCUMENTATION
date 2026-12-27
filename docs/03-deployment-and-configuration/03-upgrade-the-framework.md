@@ -10,7 +10,7 @@ Re-running the setup notebook **is** the upgrade mechanism. It replaces enabled 
 The thing to understand before you do it is **what it replaces**, because the answer is "everything the framework owns, including your edits to it".
 
 :::warning Protect custom code before setup
-Pause schedules and export or Git-version your changes first. Pipeline and notebook deployment uses force import for manifest-listed items. Keep custom extraction notebooks and wrapper pipelines under your own names outside the framework manifest; see [the customization FAQ](../12-faq/01-customizations-and-upgrades.md).
+Pause schedules and export or Git-version your changes first. Pipeline and notebook deployment uses force import for manifest-listed items. Keep custom extraction notebooks and wrapper pipelines under your own names outside the framework manifest; see [the customization FAQ](../14-faq/01-customizations-and-upgrades.md).
 :::
 
 ---

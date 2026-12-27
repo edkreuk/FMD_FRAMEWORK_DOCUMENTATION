@@ -11,7 +11,6 @@ This section covers operating FMD: the production checklist, failure diagnosis a
 2. [Run FMD in production](./02-run-fmd-in-production.md): deployment checks, alerting and places that require operator attention.
 3. [Diagnose a failed load](./03-diagnose-a-failed-load.md): trace an empty or stale Silver table to a named entity and reason.
 4. [Operator cheat sheet](./04-operator-cheat-sheet.md): the queries and rules used most often.
-5. [Wiki coverage and retirement](./05-documentation-coverage.md): all source pages and the publication/archive checklist.
 
 ## Pick a starting point
 

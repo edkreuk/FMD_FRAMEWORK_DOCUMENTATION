@@ -116,7 +116,7 @@ The how-to pages are in the order an operator meets them: deploy it, make it loa
 
 **Look something up**
 
-- [FAQ](./12-faq/00-overview.md): custom notebooks, existing pipelines, setup overwrites, source registration and common failures.
+- [FAQ](./14-faq/00-overview.md): custom notebooks, existing pipelines, setup overwrites, source registration and common failures.
 - [Data model](./04-metadata-and-onboarding/01-data-model.md): every table and column in `integration`, `execution`, and `logging`.
 - [Logging and auditing](./08-data-observability/01-logging-and-auditing.md): the three log tables, and how to find out why a load failed.
 - [Pipelines](./05-pipelines-and-notebooks/02-pipelines.md) and [notebooks](./05-pipelines-and-notebooks/03-notebooks.md): what each of the 25 pipelines and 11 notebooks does.
@@ -144,7 +144,7 @@ The how-to pages are in the order an operator meets them: deploy it, make it loa
 
 **Two things to know if you want to contribute to FMD itself.**
 
-The former wiki's implementation guidance is incorporated into these version-controlled pages. See the [wiki coverage and retirement checklist](./07-operations/05-documentation-coverage.md) for all 24 source pages, their destinations and corrected examples. The onboarding, taskflow and load-mode additions were reviewed against framework commit `2ac7246`; older baseline pages retain their own version-specific citations.
+The former wiki's implementation guidance is incorporated into these version-controlled pages. The onboarding, taskflow and load-mode additions were reviewed against framework commit `2ac7246`; older baseline pages retain their own version-specific citations.
 
 And the configuration database deploys from **`src/SQL_FMD_FRAMEWORK.SQLDatabase/SQL_FMD_FRAMEWORK.dacpac`**, which is the only file in that item folder. The `.sql` files under `src/Config_Database/` are the sources of the `.sqlproj` that builds it. **A pull request that changes only a `.sql` file changes nothing in a deployment until the dacpac is rebuilt.** That is worth knowing before you spend an evening on one.
 

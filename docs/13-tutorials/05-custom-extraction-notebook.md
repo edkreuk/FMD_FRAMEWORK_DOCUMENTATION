@@ -81,6 +81,6 @@ Verify the supplied Landing Zone Parquet output, successful notebook audit rows 
 
 `NB_USER_EXTRACT_CUSTOMERS` is outside the upstream item manifest. Store it in Git or export it and promote it with your own CI/CD. The copied template is not automatically refreshed when FMD upgrades; review contract changes before upgrading it.
 
-For custom cleansing rather than extraction, use `NB_FMD_CUSTOM_DQ_CLEANSING` and [cleansing rules](../11-data-cleansing-framework/02-rules-and-functions.md). See [customization FAQ](../12-faq/01-customizations-and-upgrades.md).
+For custom cleansing rather than extraction, use `NB_FMD_CUSTOM_DQ_CLEANSING` and [cleansing rules](../11-data-cleansing-framework/02-rules-and-functions.md). See [customization FAQ](../14-faq/01-customizations-and-upgrades.md).
 
 Sources: framework template/orchestrator at `2ac7246`; [edkreuk/FMD_FRAMEWORK#226](https://github.com/edkreuk/FMD_FRAMEWORK/discussions/226), [edkreuk/FMD_FRAMEWORK#177](https://github.com/edkreuk/FMD_FRAMEWORK/discussions/177).
