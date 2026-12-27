@@ -1,5 +1,5 @@
 ---
-title: "FMD logging and auditing reference"
+title: "Logging and auditing reference"
 description: "Reference for FMD Data Observability: the pipeline, copy-activity and notebook logging tables, correlation keys and failure diagnosis."
 ---
 

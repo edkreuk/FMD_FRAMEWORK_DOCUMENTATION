@@ -1,5 +1,5 @@
 ---
-title: "FMD operator cheat sheet"
+title: "Operator cheat sheet"
 description: "One-page set of queries and rules for operators to check when an FMD load looks wrong."
 ---
 

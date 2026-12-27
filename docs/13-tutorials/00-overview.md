@@ -23,4 +23,4 @@ The deployment walkthrough records an older release and includes its inline cave
 
 Start with a development deployment, then prepare the CSV and follow table ingestion to verify the full flow. Use the custom notebook or SQL tutorial for your actual source. The examples use synthetic data and must not overwrite production tables.
 
-Business-specific Gold work has its own [Business Domains section](../09-business-domains/00-overview.md), including a [Finance and Sales example](../09-business-domains/05-finance-and-sales.md). For existing pipelines, safe customizations and setup overwrites, read the [FAQ](../12-faq/00-overview.md).
+Business-specific Gold work has its own [Business Domains section](../09-business-domains/00-overview.md), including a [Finance and Sales example](../09-business-domains/05-finance-and-sales.md). For existing pipelines, safe customizations and setup overwrites, read the [FAQ](../14-faq/00-overview.md).

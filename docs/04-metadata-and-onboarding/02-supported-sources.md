@@ -1,5 +1,5 @@
 ---
-title: "FMD supported sources"
+title: "Supported sources"
 description: "The nine source families FMD can load from, the connection types behind them and how each maps to a command and copy pipeline."
 ---
 
