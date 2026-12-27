@@ -132,6 +132,7 @@ The how-to pages are in the order an operator meets them: deploy it, make it loa
 
 **Understand it**
 
+- [FMD videos](./01-getting-started/02-videos.md): introductions to the framework and metadata-driven architecture.
 - [Tutorials](./13-tutorials/00-overview.md#choose-a-tutorial): deployment, CSV, a registered table, a custom extraction notebook and a new SQL source.
 - [Architecture](./02-architecture/01-architecture.md): the workspace split, the medallion layers, and how a configuration row becomes a pipeline run.
 - [Load flow](./05-pipelines-and-notebooks/01-load-flow.md): what happens on a single run, activity by activity, including the watermark and the SCD Type 2 merge.
