@@ -15,7 +15,7 @@ keywords:
 This section introduces the shared FMD integration foundation and helps you decide whether it fits. Worked implementation steps live in the separate [Tutorials section](../13-tutorials/00-overview.md).
 
 1. **Overview** (this page): the idea, the building blocks and a suggested reading path.
-2. [Why FMD, and when not to use it](./02-why-fmd.md): what it buys you, what it costs and where it stops.
+2. [Why FMD, and when not to use it](./01-why-fmd.md): what it buys you, what it costs and where it stops.
 
 ## The idea
 
@@ -43,7 +43,7 @@ flowchart LR
 
 ## Suggested path
 
-1. Read [Why FMD](./02-why-fmd.md) if you are still evaluating.
+1. Read [Why FMD](./01-why-fmd.md) if you are still evaluating.
 2. Follow the [tutorial](../13-tutorials/01-tutorial.md), or [Deploy FMD](../03-deployment-and-configuration/01-deploy.md) for a production-oriented setup.
 3. Onboard your own table with [Register a new source entity](../04-metadata-and-onboarding/03-add-an-entity.md).
    Use [Tutorials](../13-tutorials/00-overview.md) when you want a worked example rather than the reference.

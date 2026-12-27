@@ -7,7 +7,7 @@ description: "Where FMD fits in an enterprise platform: upstream and downstream 
 
 FMD is one component in a platform, not a platform. This page places it: what feeds it, what consumes it, what it costs to run, what a governance review will ask of it, how it is secured, how it is promoted from development to production, and who has to get out of bed when it fails.
 
-If you are still deciding whether to adopt it at all, read [why FMD, and when not to use it](../01-getting-started/02-why-fmd.md) first.
+If you are still deciding whether to adopt it at all, read [why FMD, and when not to use it](../01-getting-started/01-why-fmd.md) first.
 
 ## Where it sits
 
@@ -134,7 +134,7 @@ Note the session model: `runMultiple` runs the child notebooks inside the orches
 
 Three are inside the framework:
 
-1. **`IsIncremental = 1` on your relational sources.** A delta is smaller than a reload, in copy volume, in file size, and in Bronze merge work. This is the largest single saving available inside FMD, and it works for both SQL Server and Oracle, each of which reads a real `MAX(IsIncrementalColumn)` from the source. For file sources the watermark is `@utcNow()` rather than a value from the data, so an incremental file load saves copy volume but silently skips late-arriving rows. See [why FMD](../01-getting-started/02-why-fmd.md) for the mechanism per connection type, including the SQL MI case, which you should verify before relying on it.
+1. **`IsIncremental = 1` on your relational sources.** A delta is smaller than a reload, in copy volume, in file size, and in Bronze merge work. This is the largest single saving available inside FMD, and it works for both SQL Server and Oracle, each of which reads a real `MAX(IsIncrementalColumn)` from the source. For file sources the watermark is `@utcNow()` rather than a value from the data, so an incremental file load saves copy volume but silently skips late-arriving rows. See [why FMD](../01-getting-started/01-why-fmd.md) for the mechanism per connection type, including the SQL MI case, which you should verify before relying on it.
 2. **`IsActive = 0`.** An entity nobody queries is an entity you should stop loading. The three views filter on it, so flipping the flag on the entity stops the copy, the Bronze merge and the Silver merge in one statement. Note that `IsActive` on `Connection`, `DataSource` and `Lakehouse` is *not* read by anything: deactivating a connection does not stop its entities loading. See [the data model](../04-metadata-and-onboarding/01-data-model.md).
 3. **The `ENV_FMD` node profile.** See above.
 

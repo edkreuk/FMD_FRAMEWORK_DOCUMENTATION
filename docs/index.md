@@ -127,7 +127,7 @@ The how-to pages are in the order an operator meets them: deploy it, make it loa
 
 **Decide whether to use it**
 
-- [Why FMD, and when not to use it](./01-getting-started/02-why-fmd.md): what it buys you, what it costs you, where it stops, and what to reach for instead when it does not fit. Start here if you are evaluating.
+- [Why FMD, and when not to use it](./01-getting-started/01-why-fmd.md): what it buys you, what it costs you, where it stops, and what to reach for instead when it does not fit. Start here if you are evaluating.
 - [How FMD lands in an enterprise](./02-architecture/04-enterprise-integration.md): capacity and cost, governance and lineage, security, environment promotion, and who operates it.
 
 **Understand it**
