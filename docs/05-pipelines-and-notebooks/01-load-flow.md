@@ -302,7 +302,7 @@ Seven rows, six current, and two of the six are wrong. No error, no warning, and
 
 - **`IsIncremental = 0`** costs you a full extract on every run and gives you deletes, and it gives you rows whose audit column the source forgot to touch.
 - **`IsIncremental = 1`** moves far less data and buys that with a Silver table that is **append-and-update only**. Use it where rows are never deleted (an events or transactions table), or where you can tolerate the drift and reconcile periodically with a full reload.
-- The last row of that table is not FMD's fault at all: **a watermark can only see what the source tells it.** If your application updates a row without maintaining its own `LastEditedWhen`, no watermark-based tool anywhere will catch it. Microsoft says the same of Fabric Copy Job's watermark path, and its answer is CDC, which FMD does not offer. See [why FMD](../01-getting-started/02-why-fmd.md#first-the-alternative-that-ships-in-the-box).
+- The last row of that table is not FMD's fault at all: **a watermark can only see what the source tells it.** If your application updates a row without maintaining its own `LastEditedWhen`, no watermark-based tool anywhere will catch it. Microsoft says the same of Fabric Copy Job's watermark path, and its answer is CDC, which FMD does not offer. See [why FMD](../01-getting-started/01-why-fmd.md#first-the-alternative-that-ships-in-the-box).
 
 If you need deletes *and* you cannot afford a full reload, the framework has no answer for you today, and that is worth knowing before you register two hundred entities.
 

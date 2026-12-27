@@ -1,5 +1,5 @@
 ---
-title: "FMD tutorial: from an empty capacity to a loaded Silver table"
+title: "Tutorial: from an empty capacity to a loaded Silver table"
 description: "Step-by-step walkthrough of a real FMD deployment in Microsoft Fabric, from empty capacity to a loaded Silver table, including the pitfalls found along the way."
 ---
 

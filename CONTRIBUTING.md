@@ -229,7 +229,7 @@ Use descriptive text instead of phrases such as "click here."
 Prefer repository-relative links for other documentation pages:
 
 ```markdown
-[Review the FMD architecture](../architecture/overview.md)
+[Review the FMD architecture](../content/docs/02-architecture/01-architecture.md)
 ```
 
 Check all links before submitting a pull request.
@@ -280,7 +280,7 @@ Images should:
 Always provide meaningful alt text:
 
 ```markdown
-![FMD metadata flow from configuration to pipeline execution](/img/fmd-metadata-flow.png)
+![FMD taskflow overview](../content/docs/img/fmd-taskflow-overview.png)
 ```
 
 When replacing an image, remove obsolete assets if they are no longer referenced.
