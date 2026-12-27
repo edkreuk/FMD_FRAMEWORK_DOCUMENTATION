@@ -11,6 +11,8 @@ This section describes the run-time part of FMD: the pipelines that orchestrate 
 2. [How data moves through FMD](./01-load-flow.md): one run, activity by activity, including the watermark and the SCD Type 2 merge.
 3. [Pipelines](./02-pipelines.md): reference for all 25 pipelines.
 4. [Notebooks](./03-notebooks.md): reference for all 11 notebooks.
+5. [Full and incremental loads](./04-full-and-incremental-loads.md): extraction, merge semantics and replay.
+6. [Import the taskflow](./05-taskflow.md): workspace visualization and item assignment.
 
 ## Execution structure
 
@@ -32,5 +34,6 @@ Each layer pipeline reads its work list from the configuration database, runs th
 | What happens on one run, and in what order? | [Load flow](./01-load-flow.md) |
 | What does a specific pipeline do? | [Pipelines](./02-pipelines.md) |
 | What does a specific notebook do? | [Notebooks](./03-notebooks.md) |
-| Where do cleansing and data quality run? | [Data Cleansing](../09-data-cleansing-framework/01-overview.md), [Data Quality](../08-data-quality-framework/01-overview.md) |
-| How is a run logged? | [Logging and auditing](../06-logging-and-operations/01-logging-and-auditing.md) |
+| How do I configure different extraction cadences? | [Schedule groups](../06-schedule-groups/01-schedule-groups.md) |
+| Where do cleansing and data quality run? | [Data Cleansing](../11-data-cleansing-framework/01-overview.md), [Data Quality](../10-data-quality-framework/01-overview.md) |
+| How is a run logged? | [Logging and auditing](../08-data-observability/01-logging-and-auditing.md) |

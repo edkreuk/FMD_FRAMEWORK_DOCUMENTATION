@@ -12,6 +12,9 @@ Everything FMD loads is described by metadata. This section covers the configura
 3. [Supported sources](./02-supported-sources.md): the nine source families.
 4. [Register a new source entity](./03-add-an-entity.md): onboard one table end to end.
 5. [Schedule the load](./04-schedule-the-load.md): FMD ships no trigger, so you create one.
+6. [Ingest OneLake tables](./05-onelake-tables.md): source binding, metadata and connector limitations.
+7. [Custom extraction notebooks](./06-custom-extraction-notebooks.md): onboarding and the template contract.
+8. [Bulk onboarding and CSV smoke test](./07-bulk-onboarding.md): SQL object discovery and demo loading.
 
 ## The three schemas
 
@@ -33,5 +36,5 @@ flowchart LR
 
 1. Check that your source is in [Supported sources](./02-supported-sources.md).
 2. Insert the metadata as described in [Register a new source entity](./03-add-an-entity.md).
-3. Optionally attach [cleansing](../09-data-cleansing-framework/01-overview.md) and [data quality](../08-data-quality-framework/01-overview.md) rules.
-4. Create a schedule, see [Schedule the load](./04-schedule-the-load.md) and [Schedule groups](../02-architecture/03-schedule-groups.md).
+3. Optionally attach [cleansing](../11-data-cleansing-framework/01-overview.md) and [data quality](../10-data-quality-framework/01-overview.md) rules.
+4. Create a schedule, see [Schedule the load](./04-schedule-the-load.md) and [Schedule groups](../06-schedule-groups/01-schedule-groups.md).

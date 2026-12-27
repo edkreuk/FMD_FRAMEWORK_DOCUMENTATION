@@ -9,7 +9,7 @@ description: "FMD ships no trigger: how to schedule PL_FMD_LOAD_ALL in Fabric, w
 
 That is the right call by the framework: cadence belongs to your data, not to the code that moves it. But it means choosing the cadence is the first thing you do once a deployment loads, and this page is how.
 
-Alerting is a separate job and lives in the [production checklist](../06-logging-and-operations/02-run-fmd-in-production.md#2-alert-on-the-database-not-on-the-run-status). Schedule first, then alert, because a schedule without an alert is a load nobody is watching.
+Alerting is a separate job and lives in the [production checklist](../07-operations/02-run-fmd-in-production.md#2-alert-on-the-database-not-on-the-run-status). Schedule first, then alert, because a schedule without an alert is a load nobody is watching.
 
 ---
 
@@ -17,7 +17,7 @@ Alerting is a separate job and lives in the [production checklist](../06-logging
 
 Open `PL_FMD_LOAD_ALL`, and on the **Home** tab choose **Schedule → Add Schedule**. Fabric asks for a frequency, a time zone, a start date and an end date. It also takes the pipeline's parameter values, either as a direct value or from a variable library, and the parameter names must match the pipeline's exactly: a mismatched name is ignored at run time rather than rejected.
 
-`PL_FMD_LOAD_ALL` takes `Data_WorkspaceGuid` and the optional `ScheduleGroupName` parameter, which defaults to `Default`. The workspace selects the target data environment. The group filters the landing-zone work list; Bronze and Silver use shared pending-work queues and are not isolated by group. See [Schedule groups](../02-architecture/03-schedule-groups.md) for the full behavior and setup.
+`PL_FMD_LOAD_ALL` takes `Data_WorkspaceGuid` and the optional `ScheduleGroupName` parameter, which defaults to `Default`. The workspace selects the target data environment. The group filters the landing-zone work list; Bronze and Silver use shared pending-work queues and are not isolated by group. See [Schedule groups](../06-schedule-groups/01-schedule-groups.md) for the full behavior and setup.
 
 **The deployed default is already yours.** In the repository the parameter carries `40e27fdc-775a-4ee2-84d5-48893c92d7cc`, which is a placeholder: `config/item_config.yaml` registers it as `workspaces.workspace_data`, and the setup rewrites every occurrence to the data workspace of the environment it is deploying into. We read the definition back out of a live deployment to confirm it, and the default was our own `DATA (D)` workspace.
 
@@ -41,7 +41,7 @@ You can attach up to 20 schedules to one pipeline. Use `ScheduleGroupName` to se
 
 **Your interval must exceed your worst-case run duration.** This is a hard constraint, and it comes from a property of the audit trail rather than from capacity.
 
-A run is reconstructable **only by timestamp**: `PipelineParentRunGuid` is `NULL` on every pipeline row and each pipeline carries its own `TriggerGuid`, so no column ties one pipeline row to the pipeline that invoked it (see [logging and auditing](../06-logging-and-operations/01-logging-and-auditing.md#how-a-run-holds-together-and-where-the-chain-is-broken)). A notebook row does correlate to its layer pipeline, on `PipelineRunGuid` since [#251](https://github.com/edkreuk/FMD_FRAMEWORK/pull/251); it is the pipeline-to-pipeline correlation that is missing, and that is what forces the layers to be reconstructed by time. If a schedule fires while the previous run is still going, the two interleave in `LogDateTime` order and neither run can be read apart from the other afterwards. Your alert queries stop being trustworthy, and so does the runbook.
+A run is reconstructable **only by timestamp**: `PipelineParentRunGuid` is `NULL` on every pipeline row and each pipeline carries its own `TriggerGuid`, so no column ties one pipeline row to the pipeline that invoked it (see [logging and auditing](../08-data-observability/01-logging-and-auditing.md#how-a-run-holds-together-and-where-the-chain-is-broken)). A notebook row does correlate to its layer pipeline, on `PipelineRunGuid` since [#251](https://github.com/edkreuk/FMD_FRAMEWORK/pull/251); it is the pipeline-to-pipeline correlation that is missing, and that is what forces the layers to be reconstructed by time. If a schedule fires while the previous run is still going, the two interleave in `LogDateTime` order and neither run can be read apart from the other afterwards. Your alert queries stop being trustworthy, and so does the runbook.
 
 ```mermaid
 gantt
@@ -109,9 +109,9 @@ Alert when `last_run` is older than your interval plus its worst case. **Every o
 
 Fabric's schedule pane offers **Failure notifications**: list some addresses and Fabric emails them when a scheduled run fails. It is the obvious thing to tick, and it is worth knowing what it does and does not reach.
 
-It fires on the **run status**. `PL_FMD_LOAD_ALL` chains its three layers with Try-Catch for the landing zone and Bronze, so a failure in either is caught and the run still reports Succeeded ([why](../06-logging-and-operations/02-run-fmd-in-production.md#2-alert-on-the-database-not-on-the-run-status), and [#250](https://github.com/edkreuk/FMD_FRAMEWORK/pull/250) upstream). Silver is wired as a Do-If-Else and does surface. So the box catches Silver, and the box misses the two layers before it.
+It fires on the **run status**. `PL_FMD_LOAD_ALL` chains its three layers with Try-Catch for the landing zone and Bronze, so a failure in either is caught and the run still reports Succeeded ([why](../07-operations/02-run-fmd-in-production.md#2-alert-on-the-database-not-on-the-run-status), and [#250](https://github.com/edkreuk/FMD_FRAMEWORK/pull/250) upstream). Silver is wired as a Do-If-Else and does surface. So the box catches Silver, and the box misses the two layers before it.
 
-Tick it anyway, since it costs nothing and Silver failures are real. But the alert you actually depend on is the three-table query against `logging`, and it is in the [production checklist](../06-logging-and-operations/02-run-fmd-in-production.md#the-alert-has-to-read-all-three-tables). ([Learn](https://learn.microsoft.com/fabric/data-factory/pipeline-runs#configure-failure-notifications))
+Tick it anyway, since it costs nothing and Silver failures are real. But the alert you actually depend on is the three-table query against `logging`, and it is in the [production checklist](../07-operations/02-run-fmd-in-production.md#the-alert-has-to-read-all-three-tables). ([Learn](https://learn.microsoft.com/fabric/data-factory/pipeline-runs#configure-failure-notifications))
 
 ---
 
@@ -136,7 +136,7 @@ Two checks belong to the schedule and to nothing else:
 1. **Did the run happen at all?** The absence query in section 3.
 2. **How long did it take?** The duration query in section 2, compared against your interval. Compare it again as the entity count grows, because the floor moves with it.
 
-Anything else you find that morning belongs to the [runbook](../06-logging-and-operations/03-diagnose-a-failed-load.md), which starts from the same three log tables and takes it from there.
+Anything else you find that morning belongs to the [runbook](../07-operations/03-diagnose-a-failed-load.md), which starts from the same three log tables and takes it from there.
 
 ---
 

@@ -15,7 +15,7 @@ This section covers installing FMD, configuring it per environment and keeping i
 
 ## Deployment model
 
-`NB_SETUP_FMD` deploys the framework into your own workspaces. It upserts every item, so running it again against an existing deployment replaces the framework's items and leaves your data and metadata alone. That is why there is no separate upgrade path.
+`NB_SETUP_FMD` deploys the framework into your own workspaces. Running it again reuses workspaces/lakehouses, replaces enabled framework-managed definitions and upserts framework metadata. It does not intentionally clear lakehouse history or pending work, but it can change database objects and existing framework metadata. See [the upgrade runbook](./03-upgrade-the-framework.md) and [customization FAQ](../12-faq/01-customizations-and-upgrades.md) before rerunning it.
 
 Environment-specific values (workspace GUIDs, database names, connection strings) are resolved through two Fabric Variable Libraries. No GUID is hard-coded in a notebook, so the same item definitions deploy to Test, Acceptance and Production unchanged.
 

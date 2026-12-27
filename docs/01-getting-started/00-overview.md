@@ -17,6 +17,21 @@ This section helps you decide whether FMD fits, and gets a first table from a so
 1. **Overview** (this page): the idea, the building blocks and a suggested reading path.
 2. [From an empty capacity to a loaded Silver table](./01-tutorial.md): the full deployment, executed against a live Fabric tenant.
 3. [Why FMD, and when not to use it](./02-why-fmd.md): what it buys you, what it costs and where it stops.
+4. [Ingest a table through FMD](./03-ingest-a-table.md): register a source and verify all three layers.
+5. [Load a CSV file](./04-load-a-csv.md): create a source table from downloadable synthetic data.
+6. [Ingest with a custom notebook](./05-custom-extraction-notebook.md): implement and register your own extractor.
+7. [Add a new SQL source](./06-add-a-sql-source.md): register a connection, database and table without rerunning setup.
+
+## Choose a tutorial
+
+| Starting point | Tutorial |
+| --- | --- |
+| No FMD deployment yet | [Deployment walkthrough](./01-tutorial.md), noting its older release baseline |
+| A CSV file | [CSV preparation](./04-load-a-csv.md), then [end-to-end ingestion](./03-ingest-a-table.md) |
+| An API or custom Python extraction | [Custom notebook](./05-custom-extraction-notebook.md) |
+| A SQL database or additional SQL source | [New SQL source](./06-add-a-sql-source.md) |
+
+The new tutorials use synthetic data and explicit verification checkpoints. Use a development environment. For existing pipelines, safe customization and setup overwrites, read the [FAQ](../12-faq/00-overview.md).
 
 ## The idea
 
@@ -47,4 +62,5 @@ flowchart LR
 1. Read [Why FMD](./02-why-fmd.md) if you are still evaluating.
 2. Follow the [tutorial](./01-tutorial.md), or [Deploy FMD](../03-deployment-and-configuration/01-deploy.md) for a production-oriented setup.
 3. Onboard your own table with [Register a new source entity](../04-metadata-and-onboarding/03-add-an-entity.md).
-4. Before real load, work through [Run FMD in production](../06-logging-and-operations/02-run-fmd-in-production.md).
+   Use the tutorials above when you want a worked example rather than the reference.
+4. Before real load, work through [Run FMD in production](../07-operations/02-run-fmd-in-production.md).
