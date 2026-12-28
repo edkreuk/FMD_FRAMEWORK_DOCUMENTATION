@@ -9,18 +9,14 @@ description: "Videos introducing the Fabric Metadata-Driven Framework and metada
 - [Metadata‑Driven Architecture in Fabric | Ep. 39 | MVP](https://www.youtube.com/watch?v=n8Sd_l7XBN4)
 - [Fabric Metadata-Driven Framework (FMD) by Erwin de Kreuk, Explained](https://www.youtube.com/watch?v=l4jvW93DTjw)
 
-## Article-derived context
+## A practical introduction to FMD, from someone else’s perspective
 
-The points below paraphrase a written video guide to FMD by Matthias Falland. They are context for the videos above and are not mapped to individual videos.
+Explaining a framework you build yourself is one thing. Seeing someone else unpack the ideas, follow the data and ask where it fits is something different. Matthias Falland has created a video series about my Fabric Metadata-Driven Framework (FMD), covering the architecture, the loading process, onboarding a table and the decision between FMD and Fabric Copy job.
 
-- **No per-table pipelines.** FMD stores configuration in a metadata database and reuses a fixed set of pipelines and notebooks, instead of building near-duplicate pipelines for every table.
-- **Scope of the data flow.** Data moves from Landing files to Bronze (current state) to Silver (history). The framework flow ends at Silver; business-specific Gold models, metrics and reporting are left to the implementing team.
-- **How execution is driven.** Views turn configuration into execution queries, queues link the processing stages, and the watermark is stored after the queue step.
-- **Onboarding an entity.** Register a connection, a data source and an entity for the Landing, Bronze and Silver layers.
-- **Database schemas.** `integration` holds the configured definitions, `execution` determines the work to do, and `logging` records outcomes. Credentials stay in Fabric and are not stored in configuration rows.
-- **Copy job or FMD.** Consider Fabric Copy job first when its supported sources and change handling are enough. Choose FMD when you need configuration-based table registration and history patterns without source CDC. See [Why FMD, and when not to use it](./01-why-fmd.md).
+A big thank-you to Matthias for putting this material together. If you have been curious about FMD but would rather start with a guided explanation than dive straight into the repository, these videos give you a useful route into the framework.
 
-**Start here: what is FMD?**
+
+### Start here: what is FMD?
 
 The starting point is a familiar data engineering problem: loading another table should not mean creating and maintaining another near-identical pipeline. FMD takes a metadata-driven approach. You describe what needs to be loaded in a configuration database, and reusable pipelines and notebooks carry out the work.
 
@@ -30,7 +26,7 @@ That distinction matters. A reusable loading framework should give you a consist
 
 [Watch the video](https://www.youtube.com/watch?v=pnU7LBywcGQ)
 
-**Follow one table from Landing to Silver**
+### Follow one table from Landing to Silver
 
 Architecture becomes easier to understand when you follow a concrete example. In the second video, Matthias follows an Orders table through the layers, showing how the orchestrator runs Landing, Bronze and Silver in sequence.
 
@@ -40,7 +36,7 @@ For anyone assessing the framework, this is the video to watch when you want to 
 
 [Watch the video](https://www.youtube.com/watch?v=63DfrxXtElQ)
 
-**Add a table through configuration, not another pipeline**
+### Add a table through configuration, not another pipeline
 
 The third video brings the metadata-driven approach into focus. Rather than editing a pipeline for each new source table, you register the table in the configuration database. The example covers a connection, a data source and the entity registrations for Landing, Bronze and Silver.
 
@@ -50,7 +46,7 @@ The practical takeaway is simple: onboarding becomes configuration work. That do
 
 [Watch the video](https://www.youtube.com/watch?v=-HVoZCvUT5g)
 
-**FMD or Fabric Copy job? Start with the requirement**
+### FMD or Fabric Copy job? Start with the requirement
 
 I am glad this series also includes a discussion about when not to use FMD. Choosing an approach should start with your requirements, not with a preference for a particular framework.
 
