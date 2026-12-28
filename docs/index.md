@@ -20,6 +20,25 @@ The problem it solves is duplication. A data platform that hand-builds one pipel
 - **Configurable quality and cleansing.** Validation, cleansing rules and transformations are defined in metadata and reused across entities.
 - **Audit and monitoring.** Centralized audit logging, Power BI operational monitoring and Microsoft Purview lineage support.
 
+### Capability map for engineers
+
+Each capability above, where it runs, what you configure, its modes and limits, and the page that documents it. Behaviour is the code's, so read the caveats on the linked pages before relying on a row. Version labels are explained in [Versions and sources](./15-about-this-documentation/01-versions-and-sources.md).
+
+| Capability | Mechanism / layer | You configure | Modes and constraints | Details |
+|---|---|---|---|---|
+| No pipeline per table | Rows in `integration.*` drive a fixed set of generic pipelines and notebooks | Connection, datasource and entity rows | Onboarding is an insert, not a clone; the config database is the only thing that changes | [Architecture](./02-architecture/01-architecture.md), [Add an entity](./04-metadata-and-onboarding/03-add-an-entity.md), [Data model](./04-metadata-and-onboarding/01-data-model.md) |
+| Sources and registration | A connection type selects the command pipeline, a datasource type selects the copy pipeline | `Connection.Type`, `Datasource.Type`, entity rows | Nine source types, including a custom notebook; a mistyped datasource type loads nothing and fails nothing | [Supported sources](./04-metadata-and-onboarding/02-supported-sources.md), [Metadata and onboarding](./04-metadata-and-onboarding/00-overview.md) |
+| Deployment | `NB_SETUP_FMD` provisions items through the Fabric CLI (`ms-fabric-cli`) and the Fabric REST API | Setup notebook settings, variable libraries | Re-running it is the upgrade and replaces framework-managed items | [Deploy FMD](./03-deployment-and-configuration/01-deploy.md), [Upgrade the framework](./03-deployment-and-configuration/03-upgrade-the-framework.md) |
+| Full and incremental loads | Landing Zone copy, driven by the watermark in `execution` | `IsIncremental`, `IsIncrementalColumn` per entity | Watermark is `MAX(column)` read before the copy, so rows written during an extract are not lost; see the page for the queue ordering and supported column types | [Full and incremental loads](./05-pipelines-and-notebooks/04-full-and-incremental-loads.md), [Load flow](./05-pipelines-and-notebooks/01-load-flow.md) |
+| Change detection and deduplication | Bronze notebook (`NB_FMD_LOAD_LANDING_BRONZE`) | Primary keys on the Bronze entity | Hash of the declared keys; fails on duplicate keys; rewrites a row only when its non-key hash differs. Bronze holds current state | [Load flow](./05-pipelines-and-notebooks/01-load-flow.md), [Notebooks](./05-pipelines-and-notebooks/03-notebooks.md) |
+| Historical tracking | Silver notebook (`NB_FMD_LOAD_BRONZE_SILVER`) | Silver entity | SCD Type 2 history | [Load flow](./05-pipelines-and-notebooks/01-load-flow.md), [Why FMD](./01-getting-started/01-why-fmd.md) |
+| Data quality | Metadata rules on Silver entities | Rule rows and severity | Warn, Quarantine and Fail severities, with an audit trail | [Data Quality Framework](./10-data-quality-framework/01-overview.md), [Configure rules](./10-data-quality-framework/06-configure-rules.md) |
+| Cleansing | Metadata rules on Bronze and Silver entities | Rule rows, custom functions | Reusable across entities; execution is audited | [Data Cleansing Framework](./11-data-cleansing-framework/01-overview.md), [Rules and functions](./11-data-cleansing-framework/02-rules-and-functions.md) |
+| Audit and monitoring | Pipelines, copy activities and notebooks write to the `logging` schema; Power BI reports read it | Report connection | Join pipelines and copy activities on `PipelineRunGuid`; check the page for the notebook join, which depends on version | [Logging and auditing](./08-data-observability/01-logging-and-auditing.md), [Reporting](./08-data-observability/02-reporting.md), [Observability overview](./08-data-observability/00-overview.md) |
+| Purview lineage | Optional separate pipeline (`PL_FMD_TOOLING_LOAD_TO_PURVIEW`) | Service principal and Purview settings | Not part of the load path | [Pipelines](./05-pipelines-and-notebooks/02-pipelines.md), [Enterprise integration](./02-architecture/04-enterprise-integration.md) |
+| Gold and reporting | Not part of the core, which ends at Silver | Business Domain deployment, if used | Gold models, metrics and reports are owned by the implementing team | [Business Domains](./09-business-domains/00-overview.md) |
+| Fit | n/a | n/a | Worth it with many entities and repeatable patterns; native Data Factory or Copy job may be enough for a few simple copies | [Why FMD, and when not to use it](./01-getting-started/01-why-fmd.md) |
+
 ## What it consists of
 
 FMD ships as a set of Fabric items, deployed by a setup notebook into your own workspaces.
@@ -149,13 +168,9 @@ The how-to pages are in the order an operator meets them: deploy it, make it loa
 
 ## About this documentation
 
-**Written from the code.** The baseline documentation is checked against `github.com/edkreuk/FMD_FRAMEWORK` at commit `b5fb08e`; schedule-group behavior and its related data-model and pipeline notes are checked against upstream `main` at [`487e6d1`](https://github.com/edkreuk/FMD_FRAMEWORK/commit/487e6d18e2e6535bb886bc113d723ee5c3a8bd5d). Pages cite their sources. Where the framework and Microsoft Learn disagree about what Fabric does, the page says so and Learn wins. Where a page records a defect, it states the mechanism, gives you the workaround, and links the pull request that fixes it upstream.
+**Written from the code.** The framework code is the source of truth. The newest upstream commit these pages are checked against is [`487e6d1`](https://github.com/edkreuk/FMD_FRAMEWORK/commit/487e6d18e2e6535bb886bc113d723ee5c3a8bd5d); the released behavior they name is `2026.07`, and later upstream releases have not been reviewed. Pages cite their sources. Where a page records a defect, it states the mechanism, gives you the workaround, and links the pull request that fixes it upstream.
 
-**Two things to know if you want to contribute to FMD itself.**
-
-The former wiki's implementation guidance is incorporated into these version-controlled pages. The onboarding, taskflow and load-mode additions were reviewed against framework commit `2ac7246`; older baseline pages retain their own version-specific citations.
-
-And the configuration database deploys from **`src/SQL_FMD_FRAMEWORK.SQLDatabase/SQL_FMD_FRAMEWORK.dacpac`**, which is the only file in that item folder. The `.sql` files under `src/Config_Database/` are the sources of the `.sqlproj` that builds it. **A pull request that changes only a `.sql` file changes nothing in a deployment until the dacpac is rebuilt.** That is worth knowing before you spend an evening on one.
+The full commit list, how `2026.07` and `main` behavior is labeled, how to find the docs for another release, and notes for contributors to FMD itself are in [Versions and sources](./15-about-this-documentation/01-versions-and-sources.md).
 
 ---
 
