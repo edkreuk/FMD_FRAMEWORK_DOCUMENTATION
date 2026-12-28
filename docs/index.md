@@ -1,6 +1,7 @@
 ---
 title: "The Fabric Metadata-Driven Framework (FMD)"
 slug: /index
+sidebar_position: 0
 description: "Introduction to the Fabric Metadata-Driven Framework for Microsoft Fabric: architecture, components, implementation and operations."
 ---
 
@@ -11,6 +12,13 @@ FMD is written and maintained by **[Erwin de Kreuk](https://github.com/edkreuk)*
 FMD is a framework for Microsoft Fabric that loads data from source systems into a lakehouse without you writing a pipeline per source. You describe each table you want in a configuration database, and a fixed set of generic pipelines and Spark notebooks reads that description and does the loading, layer by layer, logging every run.
 
 The problem it solves is duplication. A data platform that hand-builds one pipeline per source table ends up with hundreds of near-identical artefacts, each of which must be maintained, tested, and fixed separately. In FMD the number of pipelines stays constant: onboarding a new table means inserting rows, not cloning code.
+
+## Key capabilities
+
+- **Centralized metadata.** Configuration and operational metadata live in a Fabric SQL Database; Data Factory pipelines orchestrate the work and reusable Fabric Spark notebooks do the processing, on Fabric Lakehouses and OneLake.
+- **Flexible processing.** Full and incremental loads, change detection, standardization and deduplication, and historical tracking with SCD patterns.
+- **Configurable quality and cleansing.** Validation, cleansing rules and transformations are defined in metadata and reused across entities.
+- **Audit and monitoring.** Centralized audit logging, Power BI operational monitoring and Microsoft Purview lineage support.
 
 ## What it consists of
 
