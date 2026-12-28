@@ -1,0 +1,28 @@
+{
+  "id": "tutorials/tutorial",
+  "title": "Tutorial: from an empty capacity to a loaded Silver table",
+  "description": "Step-by-step walkthrough of a real FMD deployment in Microsoft Fabric, from empty capacity to a loaded Silver table, including the pitfalls found along the way.",
+  "source": "@site/docs/13-tutorials/01-tutorial.md",
+  "sourceDirName": "13-tutorials",
+  "slug": "/tutorials/tutorial",
+  "permalink": "/tutorials/tutorial",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/edkreuk/FMD_FRAMEWORK/tree/main/docs/docs/13-tutorials/01-tutorial.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "title": "Tutorial: from an empty capacity to a loaded Silver table",
+    "description": "Step-by-step walkthrough of a real FMD deployment in Microsoft Fabric, from empty capacity to a loaded Silver table, including the pitfalls found along the way."
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "FMD tutorials",
+    "permalink": "/tutorials/overview"
+  },
+  "next": {
+    "title": "Tutorial: ingest a table through FMD",
+    "permalink": "/tutorials/ingest-a-table"
+  }
+}

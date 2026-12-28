@@ -1,0 +1,28 @@
+{
+  "id": "data-observability/overview",
+  "title": "Data Observability overview",
+  "description": "The FMD logging model, audit trail, mirroring behavior and evidence available for monitoring and diagnosis.",
+  "source": "@site/docs/08-data-observability/00-overview.md",
+  "sourceDirName": "08-data-observability",
+  "slug": "/data-observability/overview",
+  "permalink": "/data-observability/overview",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/edkreuk/FMD_FRAMEWORK/tree/main/docs/docs/08-data-observability/00-overview.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 0,
+  "frontMatter": {
+    "title": "Data Observability overview",
+    "description": "The FMD logging model, audit trail, mirroring behavior and evidence available for monitoring and diagnosis."
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Operator cheat sheet",
+    "permalink": "/operations/operator-cheat-sheet"
+  },
+  "next": {
+    "title": "Logging and auditing reference",
+    "permalink": "/data-observability/logging-and-auditing"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "pipelines-and-notebooks/taskflow",
+  "title": "Import the FMD taskflow",
+  "description": "Import FMD_FABRIC_TASKFLOW.json and assign deployed Fabric items to its tasks without changing pipeline scheduling.",
+  "source": "@site/docs/05-pipelines-and-notebooks/05-taskflow.md",
+  "sourceDirName": "05-pipelines-and-notebooks",
+  "slug": "/pipelines-and-notebooks/taskflow",
+  "permalink": "/pipelines-and-notebooks/taskflow",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/edkreuk/FMD_FRAMEWORK/tree/main/docs/docs/05-pipelines-and-notebooks/05-taskflow.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 5,
+  "frontMatter": {
+    "title": "Import the FMD taskflow",
+    "description": "Import FMD_FABRIC_TASKFLOW.json and assign deployed Fabric items to its tasks without changing pipeline scheduling."
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Full and incremental loads",
+    "permalink": "/pipelines-and-notebooks/full-and-incremental-loads"
+  },
+  "next": {
+    "title": "Schedule groups overview",
+    "permalink": "/schedule-groups/overview"
+  }
+}

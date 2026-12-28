@@ -1,0 +1,28 @@
+{
+  "id": "deployment-and-configuration/deploy",
+  "title": "Deploy FMD from nothing",
+  "description": "Deploy the FMD Framework into an empty Fabric tenant: prerequisites, permissions, tenant and workspace settings, connections and the setup notebook.",
+  "source": "@site/docs/03-deployment-and-configuration/01-deploy.md",
+  "sourceDirName": "03-deployment-and-configuration",
+  "slug": "/deployment-and-configuration/deploy",
+  "permalink": "/deployment-and-configuration/deploy",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/edkreuk/FMD_FRAMEWORK/tree/main/docs/docs/03-deployment-and-configuration/01-deploy.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "title": "Deploy FMD from nothing",
+    "description": "Deploy the FMD Framework into an empty Fabric tenant: prerequisites, permissions, tenant and workspace settings, connections and the setup notebook."
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Deployment and configuration overview",
+    "permalink": "/deployment-and-configuration/overview"
+  },
+  "next": {
+    "title": "FMD variable libraries",
+    "permalink": "/deployment-and-configuration/variable-libraries"
+  }
+}

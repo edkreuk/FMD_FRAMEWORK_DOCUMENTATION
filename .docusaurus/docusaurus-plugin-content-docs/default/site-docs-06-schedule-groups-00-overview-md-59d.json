@@ -1,0 +1,28 @@
+{
+  "id": "schedule-groups/overview",
+  "title": "Schedule groups overview",
+  "description": "Configure metadata-based landing-zone extraction groups for FMD schedules and cadences.",
+  "source": "@site/docs/06-schedule-groups/00-overview.md",
+  "sourceDirName": "06-schedule-groups",
+  "slug": "/schedule-groups/overview",
+  "permalink": "/schedule-groups/overview",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/edkreuk/FMD_FRAMEWORK/tree/main/docs/docs/06-schedule-groups/00-overview.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 0,
+  "frontMatter": {
+    "title": "Schedule groups overview",
+    "description": "Configure metadata-based landing-zone extraction groups for FMD schedules and cadences."
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Import the FMD taskflow",
+    "permalink": "/pipelines-and-notebooks/taskflow"
+  },
+  "next": {
+    "title": "Schedule groups",
+    "permalink": "/schedule-groups/schedule-groups"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "pipelines-and-notebooks/load-flow",
+  "title": "How data moves through FMD",
+  "description": "A single FMD load run activity by activity: Landing Zone file, Bronze current-state Delta table and Silver SCD Type 2 table, including the watermark and merge.",
+  "source": "@site/docs/05-pipelines-and-notebooks/01-load-flow.md",
+  "sourceDirName": "05-pipelines-and-notebooks",
+  "slug": "/pipelines-and-notebooks/load-flow",
+  "permalink": "/pipelines-and-notebooks/load-flow",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/edkreuk/FMD_FRAMEWORK/tree/main/docs/docs/05-pipelines-and-notebooks/01-load-flow.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "title": "How data moves through FMD",
+    "description": "A single FMD load run activity by activity: Landing Zone file, Bronze current-state Delta table and Silver SCD Type 2 table, including the watermark and merge."
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Pipelines and notebooks overview",
+    "permalink": "/pipelines-and-notebooks/overview"
+  },
+  "next": {
+    "title": "FMD pipelines reference",
+    "permalink": "/pipelines-and-notebooks/pipelines"
+  }
+}

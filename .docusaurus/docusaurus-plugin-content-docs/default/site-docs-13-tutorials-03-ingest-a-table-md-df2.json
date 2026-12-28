@@ -1,0 +1,28 @@
+{
+  "id": "tutorials/ingest-a-table",
+  "title": "Tutorial: ingest a table through FMD",
+  "description": "Register a OneLake tutorial table, run the FMD load pipeline and verify Landing Zone, Bronze and Silver results.",
+  "source": "@site/docs/13-tutorials/03-ingest-a-table.md",
+  "sourceDirName": "13-tutorials",
+  "slug": "/tutorials/ingest-a-table",
+  "permalink": "/tutorials/ingest-a-table",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/edkreuk/FMD_FRAMEWORK/tree/main/docs/docs/13-tutorials/03-ingest-a-table.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "title": "Tutorial: ingest a table through FMD",
+    "description": "Register a OneLake tutorial table, run the FMD load pipeline and verify Landing Zone, Bronze and Silver results."
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Tutorial: from an empty capacity to a loaded Silver table",
+    "permalink": "/tutorials/tutorial"
+  },
+  "next": {
+    "title": "Tutorial: load a CSV file",
+    "permalink": "/tutorials/load-a-csv"
+  }
+}

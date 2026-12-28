@@ -1,0 +1,28 @@
+{
+  "id": "tutorials/load-a-csv",
+  "title": "Tutorial: load a CSV file",
+  "description": "Upload a synthetic CSV to OneLake, create a Delta source table and prepare it for FMD ingestion without changing the shipped demo.",
+  "source": "@site/docs/13-tutorials/04-load-a-csv.md",
+  "sourceDirName": "13-tutorials",
+  "slug": "/tutorials/load-a-csv",
+  "permalink": "/tutorials/load-a-csv",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/edkreuk/FMD_FRAMEWORK/tree/main/docs/docs/13-tutorials/04-load-a-csv.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 4,
+  "frontMatter": {
+    "title": "Tutorial: load a CSV file",
+    "description": "Upload a synthetic CSV to OneLake, create a Delta source table and prepare it for FMD ingestion without changing the shipped demo."
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Tutorial: ingest a table through FMD",
+    "permalink": "/tutorials/ingest-a-table"
+  },
+  "next": {
+    "title": "Tutorial: ingest with a custom notebook",
+    "permalink": "/tutorials/custom-extraction-notebook"
+  }
+}

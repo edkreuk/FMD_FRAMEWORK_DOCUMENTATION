@@ -1,0 +1,28 @@
+{
+  "id": "metadata-and-onboarding/custom-extraction-notebooks",
+  "title": "Integrate a custom extraction notebook",
+  "description": "Copy the FMD custom notebook template, register NOTEBOOK metadata and implement the output_dataframe and watermark contract.",
+  "source": "@site/docs/04-metadata-and-onboarding/06-custom-extraction-notebooks.md",
+  "sourceDirName": "04-metadata-and-onboarding",
+  "slug": "/metadata-and-onboarding/custom-extraction-notebooks",
+  "permalink": "/metadata-and-onboarding/custom-extraction-notebooks",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/edkreuk/FMD_FRAMEWORK/tree/main/docs/docs/04-metadata-and-onboarding/06-custom-extraction-notebooks.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 6,
+  "frontMatter": {
+    "title": "Integrate a custom extraction notebook",
+    "description": "Copy the FMD custom notebook template, register NOTEBOOK metadata and implement the output_dataframe and watermark contract."
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Ingest OneLake tables",
+    "permalink": "/metadata-and-onboarding/onelake-tables"
+  },
+  "next": {
+    "title": "Bulk onboarding and the CSV smoke test",
+    "permalink": "/metadata-and-onboarding/bulk-onboarding"
+  }
+}

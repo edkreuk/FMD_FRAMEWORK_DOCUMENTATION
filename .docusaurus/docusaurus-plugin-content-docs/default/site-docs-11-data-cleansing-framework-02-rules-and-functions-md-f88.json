@@ -1,0 +1,28 @@
+{
+  "id": "data-cleansing-framework/rules-and-functions",
+  "title": "Data cleansing rules and functions",
+  "description": "The FMD cleansing rule JSON format, built-in functions and how to register custom Python cleansing functions.",
+  "source": "@site/docs/11-data-cleansing-framework/02-rules-and-functions.md",
+  "sourceDirName": "11-data-cleansing-framework",
+  "slug": "/data-cleansing-framework/rules-and-functions",
+  "permalink": "/data-cleansing-framework/rules-and-functions",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/edkreuk/FMD_FRAMEWORK/tree/main/docs/docs/11-data-cleansing-framework/02-rules-and-functions.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "title": "Data cleansing rules and functions",
+    "description": "The FMD cleansing rule JSON format, built-in functions and how to register custom Python cleansing functions."
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Data Cleansing Framework overview",
+    "permalink": "/data-cleansing-framework/overview"
+  },
+  "next": {
+    "title": "Data cleansing audit logging and worked example",
+    "permalink": "/data-cleansing-framework/audit-and-examples"
+  }
+}

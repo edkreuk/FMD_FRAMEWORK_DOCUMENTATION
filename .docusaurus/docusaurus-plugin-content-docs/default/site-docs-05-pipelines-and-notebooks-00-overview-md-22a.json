@@ -1,0 +1,28 @@
+{
+  "id": "pipelines-and-notebooks/overview",
+  "title": "Pipelines and notebooks overview",
+  "description": "How the FMD load pipelines and Spark notebooks fit together, and which page documents the load flow, each pipeline and each notebook.",
+  "source": "@site/docs/05-pipelines-and-notebooks/00-overview.md",
+  "sourceDirName": "05-pipelines-and-notebooks",
+  "slug": "/pipelines-and-notebooks/overview",
+  "permalink": "/pipelines-and-notebooks/overview",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/edkreuk/FMD_FRAMEWORK/tree/main/docs/docs/05-pipelines-and-notebooks/00-overview.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 0,
+  "frontMatter": {
+    "title": "Pipelines and notebooks overview",
+    "description": "How the FMD load pipelines and Spark notebooks fit together, and which page documents the load flow, each pipeline and each notebook."
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Bulk onboarding and the CSV smoke test",
+    "permalink": "/metadata-and-onboarding/bulk-onboarding"
+  },
+  "next": {
+    "title": "How data moves through FMD",
+    "permalink": "/pipelines-and-notebooks/load-flow"
+  }
+}

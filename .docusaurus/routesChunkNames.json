@@ -15,124 +15,276 @@
     },
     "content": "4c678320"
   },
-  "/docs-b85": {
-    "__comp": "5e95c892",
-    "__context": {
-      "plugin": "aba21aa0"
-    }
-  },
-  "/docs-755": {
-    "__comp": "a7bd4aaa",
-    "__props": "0058b4c6"
-  },
-  "/docs-2e8": {
-    "__comp": "a94703ab"
-  },
-  "/docs/-4a8": {
-    "__comp": "17896441",
-    "content": "c377a04b"
-  },
-  "/docs/explanation/architecture-a5b": {
-    "__comp": "17896441",
-    "content": "75854c56"
-  },
-  "/docs/explanation/business-domains-60d": {
-    "__comp": "17896441",
-    "content": "f4848ebc"
-  },
-  "/docs/explanation/enterprise-integration-291": {
-    "__comp": "17896441",
-    "content": "06894937"
-  },
-  "/docs/explanation/load-flow-4f2": {
-    "__comp": "17896441",
-    "content": "9efeb73c"
-  },
-  "/docs/explanation/why-fmd-82a": {
-    "__comp": "17896441",
-    "content": "1b3db95b"
-  },
-  "/docs/how-to/add-an-entity-ce2": {
-    "__comp": "17896441",
-    "content": "41674f94"
-  },
-  "/docs/how-to/create-materialized-lake-views-148": {
-    "__comp": "17896441",
-    "content": "ff124ac9"
-  },
-  "/docs/how-to/create-onelake-shortcuts-in-gold-5eb": {
-    "__comp": "17896441",
-    "content": "5c320373"
-  },
-  "/docs/how-to/deploy-683": {
-    "__comp": "17896441",
-    "content": "9eed8787"
-  },
-  "/docs/how-to/diagnose-a-failed-load-f28": {
-    "__comp": "17896441",
-    "content": "53bae4a0"
-  },
-  "/docs/how-to/operator-cheat-sheet-4f3": {
-    "__comp": "17896441",
-    "content": "1dc59336"
-  },
-  "/docs/how-to/run-fmd-in-production-8ea": {
-    "__comp": "17896441",
-    "content": "3848e3b3"
-  },
-  "/docs/how-to/schedule-the-load-3dc": {
-    "__comp": "17896441",
-    "content": "f984b7b6"
-  },
-  "/docs/how-to/upgrade-the-framework-d45": {
-    "__comp": "17896441",
-    "content": "e0255703"
-  },
-  "/docs/intro-89a": {
-    "__comp": "17896441",
-    "content": "f8409a7e"
-  },
-  "/docs/reference/data-cleansing-626": {
-    "__comp": "17896441",
-    "content": "7991c0f9"
-  },
-  "/docs/reference/data-model-a7d": {
-    "__comp": "17896441",
-    "content": "b946e827"
-  },
-  "/docs/reference/logging-and-auditing-bc0": {
-    "__comp": "17896441",
-    "content": "bd9edb76"
-  },
-  "/docs/reference/notebooks-61d": {
-    "__comp": "17896441",
-    "content": "beea5e6a"
-  },
-  "/docs/reference/pipelines-e55": {
-    "__comp": "17896441",
-    "content": "20b22ec0"
-  },
-  "/docs/reference/supported-sources-477": {
-    "__comp": "17896441",
-    "content": "c3739d7f"
-  },
-  "/docs/reference/variable-libraries-57f": {
-    "__comp": "17896441",
-    "content": "c76df597"
-  },
-  "/docs/reference/version-differences-7cd": {
-    "__comp": "17896441",
-    "content": "3f8826a2"
-  },
-  "/docs/tutorial/getting-started-44d": {
-    "__comp": "17896441",
-    "content": "868b0ff4"
-  },
   "/-e5f": {
     "__comp": "1df93b7f",
     "__context": {
       "plugin": "a7456010"
     },
     "config": "5e9f5e1a"
+  },
+  "/-b63": {
+    "__comp": "5e95c892",
+    "__context": {
+      "plugin": "aba21aa0"
+    }
+  },
+  "/-cc0": {
+    "__comp": "a7bd4aaa",
+    "__props": "22dd74f7"
+  },
+  "/-f04": {
+    "__comp": "a94703ab"
+  },
+  "/about-this-documentation/versions-and-sources-3a4": {
+    "__comp": "17896441",
+    "content": "3dbe2098"
+  },
+  "/architecture/architecture-ad7": {
+    "__comp": "17896441",
+    "content": "6db1da6f"
+  },
+  "/architecture/enterprise-integration-ebd": {
+    "__comp": "17896441",
+    "content": "f7b41604"
+  },
+  "/architecture/overview-fba": {
+    "__comp": "17896441",
+    "content": "79bf87ed"
+  },
+  "/business-domains/deploy-business-domains-59f": {
+    "__comp": "17896441",
+    "content": "83afd1fd"
+  },
+  "/business-domains/domain-architecture-a27": {
+    "__comp": "17896441",
+    "content": "c1587b2b"
+  },
+  "/business-domains/finance-and-sales-aaa": {
+    "__comp": "17896441",
+    "content": "f72f6445"
+  },
+  "/business-domains/materialized-lake-views-863": {
+    "__comp": "17896441",
+    "content": "083608f9"
+  },
+  "/business-domains/onelake-shortcuts-09b": {
+    "__comp": "17896441",
+    "content": "df6cafb6"
+  },
+  "/business-domains/overview-f7a": {
+    "__comp": "17896441",
+    "content": "a11ab3d8"
+  },
+  "/data-cleansing-framework/audit-and-examples-194": {
+    "__comp": "17896441",
+    "content": "f8e173ca"
+  },
+  "/data-cleansing-framework/custom-column-splitting-ebb": {
+    "__comp": "17896441",
+    "content": "a8a6964e"
+  },
+  "/data-cleansing-framework/data-model-reference-d41": {
+    "__comp": "17896441",
+    "content": "d25f8488"
+  },
+  "/data-cleansing-framework/overview-4dc": {
+    "__comp": "17896441",
+    "content": "11292cdd"
+  },
+  "/data-cleansing-framework/reporting-172": {
+    "__comp": "17896441",
+    "content": "6b1183dc"
+  },
+  "/data-cleansing-framework/rules-and-functions-983": {
+    "__comp": "17896441",
+    "content": "f8857d48"
+  },
+  "/data-observability/logging-and-auditing-173": {
+    "__comp": "17896441",
+    "content": "63322876"
+  },
+  "/data-observability/overview-d6d": {
+    "__comp": "17896441",
+    "content": "40e48d2d"
+  },
+  "/data-observability/reporting-6bd": {
+    "__comp": "17896441",
+    "content": "a9d384cb"
+  },
+  "/data-quality-framework/audit-and-examples-290": {
+    "__comp": "17896441",
+    "content": "a5b2d467"
+  },
+  "/data-quality-framework/configure-rules-6d0": {
+    "__comp": "17896441",
+    "content": "4df8ff4b"
+  },
+  "/data-quality-framework/data-model-reference-80c": {
+    "__comp": "17896441",
+    "content": "6e32c3e0"
+  },
+  "/data-quality-framework/overview-1a7": {
+    "__comp": "17896441",
+    "content": "d3735543"
+  },
+  "/data-quality-framework/reporting-fbf": {
+    "__comp": "17896441",
+    "content": "44828128"
+  },
+  "/data-quality-framework/rules-and-severity-654": {
+    "__comp": "17896441",
+    "content": "08cc90b2"
+  },
+  "/deployment-and-configuration/deploy-d97": {
+    "__comp": "17896441",
+    "content": "ed12aca3"
+  },
+  "/deployment-and-configuration/overview-426": {
+    "__comp": "17896441",
+    "content": "fa1c64ad"
+  },
+  "/deployment-and-configuration/upgrade-the-framework-a2c": {
+    "__comp": "17896441",
+    "content": "2ccb622e"
+  },
+  "/deployment-and-configuration/variable-libraries-b70": {
+    "__comp": "17896441",
+    "content": "97926ec0"
+  },
+  "/faq/customizations-and-upgrades-564": {
+    "__comp": "17896441",
+    "content": "dbecaf36"
+  },
+  "/faq/overview-b63": {
+    "__comp": "17896441",
+    "content": "7dcd2a91"
+  },
+  "/faq/sources-and-loading-c14": {
+    "__comp": "17896441",
+    "content": "3326fbec"
+  },
+  "/faq/troubleshooting-dff": {
+    "__comp": "17896441",
+    "content": "a01da3e0"
+  },
+  "/getting-started/overview-ef9": {
+    "__comp": "17896441",
+    "content": "1110adc6"
+  },
+  "/getting-started/videos-d4e": {
+    "__comp": "17896441",
+    "content": "f77b9c99"
+  },
+  "/getting-started/why-fmd-288": {
+    "__comp": "17896441",
+    "content": "ea3451e4"
+  },
+  "/index-b69": {
+    "__comp": "17896441",
+    "content": "c377a04b"
+  },
+  "/metadata-and-onboarding/add-an-entity-621": {
+    "__comp": "17896441",
+    "content": "3a5bdd23"
+  },
+  "/metadata-and-onboarding/bulk-onboarding-442": {
+    "__comp": "17896441",
+    "content": "efc31f84"
+  },
+  "/metadata-and-onboarding/custom-extraction-notebooks-d86": {
+    "__comp": "17896441",
+    "content": "e033d6e5"
+  },
+  "/metadata-and-onboarding/data-model-bbd": {
+    "__comp": "17896441",
+    "content": "dba74729"
+  },
+  "/metadata-and-onboarding/onelake-tables-b28": {
+    "__comp": "17896441",
+    "content": "c124cb05"
+  },
+  "/metadata-and-onboarding/overview-b89": {
+    "__comp": "17896441",
+    "content": "d7bcb9df"
+  },
+  "/metadata-and-onboarding/schedule-the-load-883": {
+    "__comp": "17896441",
+    "content": "b3aba7da"
+  },
+  "/metadata-and-onboarding/supported-sources-01d": {
+    "__comp": "17896441",
+    "content": "d3fa837f"
+  },
+  "/operations/diagnose-a-failed-load-983": {
+    "__comp": "17896441",
+    "content": "c1962cf4"
+  },
+  "/operations/operator-cheat-sheet-f2a": {
+    "__comp": "17896441",
+    "content": "3590cc76"
+  },
+  "/operations/overview-243": {
+    "__comp": "17896441",
+    "content": "3e4e4f88"
+  },
+  "/operations/run-fmd-in-production-420": {
+    "__comp": "17896441",
+    "content": "62e648f5"
+  },
+  "/pipelines-and-notebooks/full-and-incremental-loads-327": {
+    "__comp": "17896441",
+    "content": "9fb931ce"
+  },
+  "/pipelines-and-notebooks/load-flow-eb6": {
+    "__comp": "17896441",
+    "content": "dcfda12b"
+  },
+  "/pipelines-and-notebooks/notebooks-d64": {
+    "__comp": "17896441",
+    "content": "f19f5dc6"
+  },
+  "/pipelines-and-notebooks/overview-d29": {
+    "__comp": "17896441",
+    "content": "22ab2597"
+  },
+  "/pipelines-and-notebooks/pipelines-a89": {
+    "__comp": "17896441",
+    "content": "5ead0960"
+  },
+  "/pipelines-and-notebooks/taskflow-2d9": {
+    "__comp": "17896441",
+    "content": "652b94ce"
+  },
+  "/schedule-groups/overview-d95": {
+    "__comp": "17896441",
+    "content": "59d36375"
+  },
+  "/schedule-groups/schedule-groups-7ed": {
+    "__comp": "17896441",
+    "content": "68d8fc88"
+  },
+  "/tutorials/add-a-sql-source-2f5": {
+    "__comp": "17896441",
+    "content": "a94086d8"
+  },
+  "/tutorials/custom-extraction-notebook-3ec": {
+    "__comp": "17896441",
+    "content": "9ca6ec15"
+  },
+  "/tutorials/ingest-a-table-5db": {
+    "__comp": "17896441",
+    "content": "df29bd56"
+  },
+  "/tutorials/load-a-csv-2e9": {
+    "__comp": "17896441",
+    "content": "c560492f"
+  },
+  "/tutorials/overview-fa3": {
+    "__comp": "17896441",
+    "content": "b1576ddc"
+  },
+  "/tutorials/tutorial-d9a": {
+    "__comp": "17896441",
+    "content": "9a5ba387"
   }
 }

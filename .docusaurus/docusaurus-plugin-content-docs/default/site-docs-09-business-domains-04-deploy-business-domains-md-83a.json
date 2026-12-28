@@ -1,0 +1,28 @@
+{
+  "id": "business-domains/deploy-business-domains",
+  "title": "Deploy FMD Business Domains",
+  "description": "Configure NB_SETUP_BUSINESS_DOMAINS to create Finance and Sales workspaces, Gold lakehouses, domain code and shortcut variables above shared FMD Silver.",
+  "source": "@site/docs/09-business-domains/04-deploy-business-domains.md",
+  "sourceDirName": "09-business-domains",
+  "slug": "/business-domains/deploy-business-domains",
+  "permalink": "/business-domains/deploy-business-domains",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/edkreuk/FMD_FRAMEWORK/tree/main/docs/docs/09-business-domains/04-deploy-business-domains.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 4,
+  "frontMatter": {
+    "title": "Deploy FMD Business Domains",
+    "description": "Configure NB_SETUP_BUSINESS_DOMAINS to create Finance and Sales workspaces, Gold lakehouses, domain code and shortcut variables above shared FMD Silver."
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Business Domain architecture",
+    "permalink": "/business-domains/domain-architecture"
+  },
+  "next": {
+    "title": "Example: Finance and Sales Business Domains",
+    "permalink": "/business-domains/finance-and-sales"
+  }
+}

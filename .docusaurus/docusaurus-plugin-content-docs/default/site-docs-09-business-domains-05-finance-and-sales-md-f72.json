@@ -1,0 +1,28 @@
+{
+  "id": "business-domains/finance-and-sales",
+  "title": "Example: Finance and Sales Business Domains",
+  "description": "A shared FMD integration foundation feeding separate Finance and Sales Gold, code, semantic and reporting workspaces through Silver shortcuts.",
+  "source": "@site/docs/09-business-domains/05-finance-and-sales.md",
+  "sourceDirName": "09-business-domains",
+  "slug": "/business-domains/finance-and-sales",
+  "permalink": "/business-domains/finance-and-sales",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/edkreuk/FMD_FRAMEWORK/tree/main/docs/docs/09-business-domains/05-finance-and-sales.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 5,
+  "frontMatter": {
+    "title": "Example: Finance and Sales Business Domains",
+    "description": "A shared FMD integration foundation feeding separate Finance and Sales Gold, code, semantic and reporting workspaces through Silver shortcuts."
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Deploy FMD Business Domains",
+    "permalink": "/business-domains/deploy-business-domains"
+  },
+  "next": {
+    "title": "Data Quality Framework overview",
+    "permalink": "/data-quality-framework/overview"
+  }
+}

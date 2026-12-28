@@ -4,7 +4,7 @@
  * Modify the docusaurus.config.js file at your site's root instead.
  */
 export default {
-  "title": "FMD Framework",
+  "title": "Fabric Metadata-Driven Framework",
   "tagline": "A Microsoft Fabric Framework for Metadata-Driven Data Pipelines",
   "favicon": "img/brand/fmd-logo.png",
   "future": {
@@ -29,11 +29,13 @@ export default {
       "gitEagerVcs": true
     }
   },
-  "url": "https://fmd-framework-epjf.vercel.app",
+  "url": "https://docs.erwindekreuk.com",
   "baseUrl": "/",
+  "trailingSlash": false,
   "organizationName": "edkreuk",
   "projectName": "FMD_FRAMEWORK",
   "onBrokenLinks": "throw",
+  "noIndex": false,
   "i18n": {
     "defaultLocale": "en",
     "locales": [
@@ -42,13 +44,50 @@ export default {
     "path": "i18n",
     "localeConfigs": {}
   },
+  "markdown": {
+    "mermaid": true,
+    "format": "mdx",
+    "emoji": true,
+    "mdx1Compat": {
+      "comments": false,
+      "admonitions": false,
+      "headingIds": false
+    },
+    "anchors": {
+      "maintainCase": false
+    },
+    "hooks": {
+      "onBrokenMarkdownLinks": "warn",
+      "onBrokenMarkdownImages": "throw"
+    }
+  },
+  "themes": [
+    "@docusaurus/theme-mermaid"
+  ],
+  "headTags": [
+    {
+      "tagName": "script",
+      "attributes": {
+        "type": "application/ld+json"
+      },
+      "innerHTML": "{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"Fabric Metadata-Driven Framework Documentation\",\"url\":\"https://docs.erwindekreuk.com/\",\"description\":\"Technical documentation for the Fabric Metadata-Driven Framework for Microsoft Fabric.\"}",
+      "customElement": false
+    }
+  ],
   "presets": [
     [
       "classic",
       {
         "docs": {
           "sidebarPath": "./sidebars.ts",
-          "editUrl": "https://github.com/edkreuk/FMD_FRAMEWORK/tree/main/docs/"
+          "editUrl": "https://github.com/edkreuk/FMD_FRAMEWORK/tree/main/docs/",
+          "routeBasePath": "/"
+        },
+        "sitemap": {
+          "filename": "sitemap.xml",
+          "lastmod": "date",
+          "changefreq": "weekly",
+          "priority": 0.5
         },
         "blog": {
           "showReadingTime": true,
@@ -72,6 +111,16 @@ export default {
   ],
   "themeConfig": {
     "image": "img/brand/fmd-cover-portal.png",
+    "metadata": [
+      {
+        "name": "keywords",
+        "content": "Microsoft Fabric, FMD, Fabric Metadata-Driven Framework, metadata-driven, data engineering, data pipelines, data quality, data governance"
+      },
+      {
+        "name": "twitter:card",
+        "content": "summary_large_image"
+      }
+    ],
     "colorMode": {
       "defaultMode": "dark",
       "respectPrefersColorScheme": true,
@@ -111,7 +160,7 @@ export default {
           "items": [
             {
               "label": "Getting Started",
-              "to": "/docs/intro"
+              "href": "https://docs.erwindekreuk.com/getting-started/overview"
             },
             {
               "label": "Deployment Guide",
@@ -376,10 +425,16 @@ export default {
         "groupByYear": true
       }
     },
-    "metadata": [],
     "tableOfContents": {
       "minHeadingLevel": 2,
       "maxHeadingLevel": 3
+    },
+    "mermaid": {
+      "theme": {
+        "dark": "dark",
+        "light": "default"
+      },
+      "options": {}
     }
   },
   "baseUrlIssueBanner": true,
@@ -394,28 +449,8 @@ export default {
   ],
   "customFields": {},
   "plugins": [],
-  "themes": [],
   "scripts": [],
-  "headTags": [],
   "stylesheets": [],
   "clientModules": [],
-  "titleDelimiter": "|",
-  "noIndex": false,
-  "markdown": {
-    "format": "mdx",
-    "mermaid": false,
-    "emoji": true,
-    "mdx1Compat": {
-      "comments": false,
-      "admonitions": false,
-      "headingIds": false
-    },
-    "anchors": {
-      "maintainCase": false
-    },
-    "hooks": {
-      "onBrokenMarkdownLinks": "warn",
-      "onBrokenMarkdownImages": "throw"
-    }
-  }
+  "titleDelimiter": "|"
 };

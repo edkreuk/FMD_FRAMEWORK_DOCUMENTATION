@@ -1,0 +1,28 @@
+{
+  "id": "metadata-and-onboarding/onelake-tables",
+  "title": "Ingest OneLake tables",
+  "description": "Register OneLake table metadata, verify the source lakehouse binding and run the FMD Landing Zone to Silver flow.",
+  "source": "@site/docs/04-metadata-and-onboarding/05-onelake-tables.md",
+  "sourceDirName": "04-metadata-and-onboarding",
+  "slug": "/metadata-and-onboarding/onelake-tables",
+  "permalink": "/metadata-and-onboarding/onelake-tables",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/edkreuk/FMD_FRAMEWORK/tree/main/docs/docs/04-metadata-and-onboarding/05-onelake-tables.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 5,
+  "frontMatter": {
+    "title": "Ingest OneLake tables",
+    "description": "Register OneLake table metadata, verify the source lakehouse binding and run the FMD Landing Zone to Silver flow."
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Schedule the FMD load",
+    "permalink": "/metadata-and-onboarding/schedule-the-load"
+  },
+  "next": {
+    "title": "Integrate a custom extraction notebook",
+    "permalink": "/metadata-and-onboarding/custom-extraction-notebooks"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "data-quality-framework/configure-rules",
+  "title": "Configure Silver data quality rules",
+  "description": "How-to: add data quality rules to a Silver entity through metadata and read the result in the audit trail.",
+  "source": "@site/docs/10-data-quality-framework/06-configure-rules.md",
+  "sourceDirName": "10-data-quality-framework",
+  "slug": "/data-quality-framework/configure-rules",
+  "permalink": "/data-quality-framework/configure-rules",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/edkreuk/FMD_FRAMEWORK/tree/main/docs/docs/10-data-quality-framework/06-configure-rules.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 6,
+  "frontMatter": {
+    "title": "Configure Silver data quality rules",
+    "description": "How-to: add data quality rules to a Silver entity through metadata and read the result in the audit trail."
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Data quality reference",
+    "permalink": "/data-quality-framework/data-model-reference"
+  },
+  "next": {
+    "title": "Data Cleansing Framework overview",
+    "permalink": "/data-cleansing-framework/overview"
+  }
+}

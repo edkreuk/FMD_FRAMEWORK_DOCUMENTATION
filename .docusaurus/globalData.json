@@ -1,138 +1,328 @@
 {
   "docusaurus-plugin-content-docs": {
     "default": {
-      "path": "/docs",
+      "path": "/",
       "versions": [
         {
           "name": "current",
           "label": "Next",
           "isLast": true,
-          "path": "/docs",
+          "path": "/",
           "mainDocId": "index",
           "docs": [
             {
-              "id": "explanation/architecture",
-              "path": "/docs/explanation/architecture",
+              "id": "about-this-documentation/versions-and-sources",
+              "path": "/about-this-documentation/versions-and-sources",
               "sidebar": "tutorialSidebar"
             },
             {
-              "id": "explanation/business-domains",
-              "path": "/docs/explanation/business-domains",
+              "id": "architecture/architecture",
+              "path": "/architecture/architecture",
               "sidebar": "tutorialSidebar"
             },
             {
-              "id": "explanation/enterprise-integration",
-              "path": "/docs/explanation/enterprise-integration",
+              "id": "architecture/enterprise-integration",
+              "path": "/architecture/enterprise-integration",
               "sidebar": "tutorialSidebar"
             },
             {
-              "id": "explanation/load-flow",
-              "path": "/docs/explanation/load-flow",
+              "id": "architecture/overview",
+              "path": "/architecture/overview",
               "sidebar": "tutorialSidebar"
             },
             {
-              "id": "explanation/why-fmd",
-              "path": "/docs/explanation/why-fmd",
+              "id": "business-domains/deploy-business-domains",
+              "path": "/business-domains/deploy-business-domains",
               "sidebar": "tutorialSidebar"
             },
             {
-              "id": "how-to/add-an-entity",
-              "path": "/docs/how-to/add-an-entity",
+              "id": "business-domains/domain-architecture",
+              "path": "/business-domains/domain-architecture",
               "sidebar": "tutorialSidebar"
             },
             {
-              "id": "how-to/create-materialized-lake-views",
-              "path": "/docs/how-to/create-materialized-lake-views",
+              "id": "business-domains/finance-and-sales",
+              "path": "/business-domains/finance-and-sales",
               "sidebar": "tutorialSidebar"
             },
             {
-              "id": "how-to/create-onelake-shortcuts-in-gold",
-              "path": "/docs/how-to/create-onelake-shortcuts-in-gold",
+              "id": "business-domains/materialized-lake-views",
+              "path": "/business-domains/materialized-lake-views",
               "sidebar": "tutorialSidebar"
             },
             {
-              "id": "how-to/deploy",
-              "path": "/docs/how-to/deploy",
+              "id": "business-domains/onelake-shortcuts",
+              "path": "/business-domains/onelake-shortcuts",
               "sidebar": "tutorialSidebar"
             },
             {
-              "id": "how-to/diagnose-a-failed-load",
-              "path": "/docs/how-to/diagnose-a-failed-load",
+              "id": "business-domains/overview",
+              "path": "/business-domains/overview",
               "sidebar": "tutorialSidebar"
             },
             {
-              "id": "how-to/operator-cheat-sheet",
-              "path": "/docs/how-to/operator-cheat-sheet",
+              "id": "data-cleansing-framework/audit-and-examples",
+              "path": "/data-cleansing-framework/audit-and-examples",
               "sidebar": "tutorialSidebar"
             },
             {
-              "id": "how-to/run-fmd-in-production",
-              "path": "/docs/how-to/run-fmd-in-production",
+              "id": "data-cleansing-framework/custom-column-splitting",
+              "path": "/data-cleansing-framework/custom-column-splitting",
               "sidebar": "tutorialSidebar"
             },
             {
-              "id": "how-to/schedule-the-load",
-              "path": "/docs/how-to/schedule-the-load",
+              "id": "data-cleansing-framework/data-model-reference",
+              "path": "/data-cleansing-framework/data-model-reference",
               "sidebar": "tutorialSidebar"
             },
             {
-              "id": "how-to/upgrade-the-framework",
-              "path": "/docs/how-to/upgrade-the-framework",
+              "id": "data-cleansing-framework/overview",
+              "path": "/data-cleansing-framework/overview",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "data-cleansing-framework/reporting",
+              "path": "/data-cleansing-framework/reporting",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "data-cleansing-framework/rules-and-functions",
+              "path": "/data-cleansing-framework/rules-and-functions",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "data-observability/logging-and-auditing",
+              "path": "/data-observability/logging-and-auditing",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "data-observability/overview",
+              "path": "/data-observability/overview",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "data-observability/reporting",
+              "path": "/data-observability/reporting",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "data-quality-framework/audit-and-examples",
+              "path": "/data-quality-framework/audit-and-examples",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "data-quality-framework/configure-rules",
+              "path": "/data-quality-framework/configure-rules",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "data-quality-framework/data-model-reference",
+              "path": "/data-quality-framework/data-model-reference",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "data-quality-framework/overview",
+              "path": "/data-quality-framework/overview",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "data-quality-framework/reporting",
+              "path": "/data-quality-framework/reporting",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "data-quality-framework/rules-and-severity",
+              "path": "/data-quality-framework/rules-and-severity",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "deployment-and-configuration/deploy",
+              "path": "/deployment-and-configuration/deploy",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "deployment-and-configuration/overview",
+              "path": "/deployment-and-configuration/overview",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "deployment-and-configuration/upgrade-the-framework",
+              "path": "/deployment-and-configuration/upgrade-the-framework",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "deployment-and-configuration/variable-libraries",
+              "path": "/deployment-and-configuration/variable-libraries",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "faq/customizations-and-upgrades",
+              "path": "/faq/customizations-and-upgrades",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "faq/overview",
+              "path": "/faq/overview",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "faq/sources-and-loading",
+              "path": "/faq/sources-and-loading",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "faq/troubleshooting",
+              "path": "/faq/troubleshooting",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "getting-started/overview",
+              "path": "/getting-started/overview",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "getting-started/videos",
+              "path": "/getting-started/videos",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "getting-started/why-fmd",
+              "path": "/getting-started/why-fmd",
               "sidebar": "tutorialSidebar"
             },
             {
               "id": "index",
-              "path": "/docs/",
+              "path": "/index",
               "sidebar": "tutorialSidebar"
             },
             {
-              "id": "intro",
-              "path": "/docs/intro",
+              "id": "metadata-and-onboarding/add-an-entity",
+              "path": "/metadata-and-onboarding/add-an-entity",
               "sidebar": "tutorialSidebar"
             },
             {
-              "id": "reference/data-cleansing",
-              "path": "/docs/reference/data-cleansing",
+              "id": "metadata-and-onboarding/bulk-onboarding",
+              "path": "/metadata-and-onboarding/bulk-onboarding",
               "sidebar": "tutorialSidebar"
             },
             {
-              "id": "reference/data-model",
-              "path": "/docs/reference/data-model",
+              "id": "metadata-and-onboarding/custom-extraction-notebooks",
+              "path": "/metadata-and-onboarding/custom-extraction-notebooks",
               "sidebar": "tutorialSidebar"
             },
             {
-              "id": "reference/logging-and-auditing",
-              "path": "/docs/reference/logging-and-auditing",
+              "id": "metadata-and-onboarding/data-model",
+              "path": "/metadata-and-onboarding/data-model",
               "sidebar": "tutorialSidebar"
             },
             {
-              "id": "reference/notebooks",
-              "path": "/docs/reference/notebooks",
+              "id": "metadata-and-onboarding/onelake-tables",
+              "path": "/metadata-and-onboarding/onelake-tables",
               "sidebar": "tutorialSidebar"
             },
             {
-              "id": "reference/pipelines",
-              "path": "/docs/reference/pipelines",
+              "id": "metadata-and-onboarding/overview",
+              "path": "/metadata-and-onboarding/overview",
               "sidebar": "tutorialSidebar"
             },
             {
-              "id": "reference/supported-sources",
-              "path": "/docs/reference/supported-sources",
+              "id": "metadata-and-onboarding/schedule-the-load",
+              "path": "/metadata-and-onboarding/schedule-the-load",
               "sidebar": "tutorialSidebar"
             },
             {
-              "id": "reference/variable-libraries",
-              "path": "/docs/reference/variable-libraries",
+              "id": "metadata-and-onboarding/supported-sources",
+              "path": "/metadata-and-onboarding/supported-sources",
               "sidebar": "tutorialSidebar"
             },
             {
-              "id": "reference/version-differences",
-              "path": "/docs/reference/version-differences",
+              "id": "operations/diagnose-a-failed-load",
+              "path": "/operations/diagnose-a-failed-load",
               "sidebar": "tutorialSidebar"
             },
             {
-              "id": "tutorial/getting-started",
-              "path": "/docs/tutorial/getting-started",
+              "id": "operations/operator-cheat-sheet",
+              "path": "/operations/operator-cheat-sheet",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "operations/overview",
+              "path": "/operations/overview",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "operations/run-fmd-in-production",
+              "path": "/operations/run-fmd-in-production",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "pipelines-and-notebooks/full-and-incremental-loads",
+              "path": "/pipelines-and-notebooks/full-and-incremental-loads",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "pipelines-and-notebooks/load-flow",
+              "path": "/pipelines-and-notebooks/load-flow",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "pipelines-and-notebooks/notebooks",
+              "path": "/pipelines-and-notebooks/notebooks",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "pipelines-and-notebooks/overview",
+              "path": "/pipelines-and-notebooks/overview",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "pipelines-and-notebooks/pipelines",
+              "path": "/pipelines-and-notebooks/pipelines",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "pipelines-and-notebooks/taskflow",
+              "path": "/pipelines-and-notebooks/taskflow",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "schedule-groups/overview",
+              "path": "/schedule-groups/overview",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "schedule-groups/schedule-groups",
+              "path": "/schedule-groups/schedule-groups",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "tutorials/add-a-sql-source",
+              "path": "/tutorials/add-a-sql-source",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "tutorials/custom-extraction-notebook",
+              "path": "/tutorials/custom-extraction-notebook",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "tutorials/ingest-a-table",
+              "path": "/tutorials/ingest-a-table",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "tutorials/load-a-csv",
+              "path": "/tutorials/load-a-csv",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "tutorials/overview",
+              "path": "/tutorials/overview",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "tutorials/tutorial",
+              "path": "/tutorials/tutorial",
               "sidebar": "tutorialSidebar"
             }
           ],
@@ -140,8 +330,8 @@
           "sidebars": {
             "tutorialSidebar": {
               "link": {
-                "path": "/docs/tutorial/getting-started",
-                "label": "tutorial/getting-started"
+                "path": "/index",
+                "label": "index"
               }
             }
           }

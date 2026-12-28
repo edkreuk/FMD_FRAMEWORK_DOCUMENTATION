@@ -1,0 +1,28 @@
+{
+  "id": "tutorials/add-a-sql-source",
+  "title": "Tutorial: add a new SQL source",
+  "description": "Create a SQL connection, register a database and table through FMD stored procedures and verify ingestion without rerunning setup.",
+  "source": "@site/docs/13-tutorials/06-add-a-sql-source.md",
+  "sourceDirName": "13-tutorials",
+  "slug": "/tutorials/add-a-sql-source",
+  "permalink": "/tutorials/add-a-sql-source",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/edkreuk/FMD_FRAMEWORK/tree/main/docs/docs/13-tutorials/06-add-a-sql-source.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 6,
+  "frontMatter": {
+    "title": "Tutorial: add a new SQL source",
+    "description": "Create a SQL connection, register a database and table through FMD stored procedures and verify ingestion without rerunning setup."
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Tutorial: ingest with a custom notebook",
+    "permalink": "/tutorials/custom-extraction-notebook"
+  },
+  "next": {
+    "title": "Versions and sources",
+    "permalink": "/about-this-documentation/versions-and-sources"
+  }
+}

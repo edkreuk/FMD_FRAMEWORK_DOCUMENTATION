@@ -1,0 +1,28 @@
+{
+  "id": "architecture/architecture",
+  "title": "FMD architecture: workspaces, layers and metadata",
+  "description": "How FMD splits artefacts across workspaces, how the Landing Zone, Bronze and Silver layers relate, and how a configuration row becomes a pipeline run.",
+  "source": "@site/docs/02-architecture/01-architecture.md",
+  "sourceDirName": "02-architecture",
+  "slug": "/architecture/architecture",
+  "permalink": "/architecture/architecture",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/edkreuk/FMD_FRAMEWORK/tree/main/docs/docs/02-architecture/01-architecture.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "title": "FMD architecture: workspaces, layers and metadata",
+    "description": "How FMD splits artefacts across workspaces, how the Landing Zone, Bronze and Silver layers relate, and how a configuration row becomes a pipeline run."
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Architecture overview",
+    "permalink": "/architecture/overview"
+  },
+  "next": {
+    "title": "FMD in an enterprise data landscape",
+    "permalink": "/architecture/enterprise-integration"
+  }
+}

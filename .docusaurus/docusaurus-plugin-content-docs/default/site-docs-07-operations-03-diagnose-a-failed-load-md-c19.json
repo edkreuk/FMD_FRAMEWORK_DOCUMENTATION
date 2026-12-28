@@ -1,0 +1,28 @@
+{
+  "id": "operations/diagnose-a-failed-load",
+  "title": "Diagnose a failed FMD load",
+  "description": "Runbook for an empty or stale Silver table: trace from the run to a named entity and failure reason using the FMD audit tables.",
+  "source": "@site/docs/07-operations/03-diagnose-a-failed-load.md",
+  "sourceDirName": "07-operations",
+  "slug": "/operations/diagnose-a-failed-load",
+  "permalink": "/operations/diagnose-a-failed-load",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/edkreuk/FMD_FRAMEWORK/tree/main/docs/docs/07-operations/03-diagnose-a-failed-load.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "title": "Diagnose a failed FMD load",
+    "description": "Runbook for an empty or stale Silver table: trace from the run to a named entity and failure reason using the FMD audit tables."
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Run FMD in production",
+    "permalink": "/operations/run-fmd-in-production"
+  },
+  "next": {
+    "title": "Operator cheat sheet",
+    "permalink": "/operations/operator-cheat-sheet"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "metadata-and-onboarding/schedule-the-load",
+  "title": "Schedule the FMD load",
+  "description": "FMD ships no trigger: how to schedule PL_FMD_LOAD_ALL in Fabric, which identity it runs as and the end date Fabric requires.",
+  "source": "@site/docs/04-metadata-and-onboarding/04-schedule-the-load.md",
+  "sourceDirName": "04-metadata-and-onboarding",
+  "slug": "/metadata-and-onboarding/schedule-the-load",
+  "permalink": "/metadata-and-onboarding/schedule-the-load",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/edkreuk/FMD_FRAMEWORK/tree/main/docs/docs/04-metadata-and-onboarding/04-schedule-the-load.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 4,
+  "frontMatter": {
+    "title": "Schedule the FMD load",
+    "description": "FMD ships no trigger: how to schedule PL_FMD_LOAD_ALL in Fabric, which identity it runs as and the end date Fabric requires."
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Register a new source entity",
+    "permalink": "/metadata-and-onboarding/add-an-entity"
+  },
+  "next": {
+    "title": "Ingest OneLake tables",
+    "permalink": "/metadata-and-onboarding/onelake-tables"
+  }
+}

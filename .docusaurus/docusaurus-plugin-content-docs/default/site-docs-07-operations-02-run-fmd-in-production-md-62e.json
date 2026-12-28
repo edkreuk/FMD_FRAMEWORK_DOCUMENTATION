@@ -1,0 +1,28 @@
+{
+  "id": "operations/run-fmd-in-production",
+  "title": "Run FMD in production",
+  "description": "Production readiness checklist for FMD: what to configure, what to alert on and where you must watch because the framework cannot watch itself.",
+  "source": "@site/docs/07-operations/02-run-fmd-in-production.md",
+  "sourceDirName": "07-operations",
+  "slug": "/operations/run-fmd-in-production",
+  "permalink": "/operations/run-fmd-in-production",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/edkreuk/FMD_FRAMEWORK/tree/main/docs/docs/07-operations/02-run-fmd-in-production.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "title": "Run FMD in production",
+    "description": "Production readiness checklist for FMD: what to configure, what to alert on and where you must watch because the framework cannot watch itself."
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Operations overview",
+    "permalink": "/operations/overview"
+  },
+  "next": {
+    "title": "Diagnose a failed FMD load",
+    "permalink": "/operations/diagnose-a-failed-load"
+  }
+}

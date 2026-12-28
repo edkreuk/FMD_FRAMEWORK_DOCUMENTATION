@@ -1,0 +1,28 @@
+{
+  "id": "pipelines-and-notebooks/notebooks",
+  "title": "FMD notebooks reference",
+  "description": "Reference for the 11 FMD Spark notebooks that load Landing Zone to Bronze and Bronze to Silver, run cleansing and data quality, and provide shared functions.",
+  "source": "@site/docs/05-pipelines-and-notebooks/03-notebooks.md",
+  "sourceDirName": "05-pipelines-and-notebooks",
+  "slug": "/pipelines-and-notebooks/notebooks",
+  "permalink": "/pipelines-and-notebooks/notebooks",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/edkreuk/FMD_FRAMEWORK/tree/main/docs/docs/05-pipelines-and-notebooks/03-notebooks.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "title": "FMD notebooks reference",
+    "description": "Reference for the 11 FMD Spark notebooks that load Landing Zone to Bronze and Bronze to Silver, run cleansing and data quality, and provide shared functions."
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "FMD pipelines reference",
+    "permalink": "/pipelines-and-notebooks/pipelines"
+  },
+  "next": {
+    "title": "Full and incremental loads",
+    "permalink": "/pipelines-and-notebooks/full-and-incremental-loads"
+  }
+}

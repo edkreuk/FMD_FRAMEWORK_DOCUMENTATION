@@ -1,0 +1,28 @@
+{
+  "id": "pipelines-and-notebooks/pipelines",
+  "title": "FMD pipelines reference",
+  "description": "Reference for all 25 FMD Fabric data pipelines: orchestration, layer, command, copy and tooling pipelines, with their parameters and activities.",
+  "source": "@site/docs/05-pipelines-and-notebooks/02-pipelines.md",
+  "sourceDirName": "05-pipelines-and-notebooks",
+  "slug": "/pipelines-and-notebooks/pipelines",
+  "permalink": "/pipelines-and-notebooks/pipelines",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/edkreuk/FMD_FRAMEWORK/tree/main/docs/docs/05-pipelines-and-notebooks/02-pipelines.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "title": "FMD pipelines reference",
+    "description": "Reference for all 25 FMD Fabric data pipelines: orchestration, layer, command, copy and tooling pipelines, with their parameters and activities."
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "How data moves through FMD",
+    "permalink": "/pipelines-and-notebooks/load-flow"
+  },
+  "next": {
+    "title": "FMD notebooks reference",
+    "permalink": "/pipelines-and-notebooks/notebooks"
+  }
+}

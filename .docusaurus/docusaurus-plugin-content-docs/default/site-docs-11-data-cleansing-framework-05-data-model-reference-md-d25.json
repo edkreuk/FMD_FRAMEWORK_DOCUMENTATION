@@ -1,0 +1,28 @@
+{
+  "id": "data-cleansing-framework/data-model-reference",
+  "title": "Data cleansing reference",
+  "description": "Full reference for FMD data cleansing: rules, functions, audit columns, measurement options and the Power BI report.",
+  "source": "@site/docs/11-data-cleansing-framework/05-data-model-reference.md",
+  "sourceDirName": "11-data-cleansing-framework",
+  "slug": "/data-cleansing-framework/data-model-reference",
+  "permalink": "/data-cleansing-framework/data-model-reference",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/edkreuk/FMD_FRAMEWORK/tree/main/docs/docs/11-data-cleansing-framework/05-data-model-reference.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 5,
+  "frontMatter": {
+    "title": "Data cleansing reference",
+    "description": "Full reference for FMD data cleansing: rules, functions, audit columns, measurement options and the Power BI report."
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Data cleansing reporting",
+    "permalink": "/data-cleansing-framework/reporting"
+  },
+  "next": {
+    "title": "Custom column splitting",
+    "permalink": "/data-cleansing-framework/custom-column-splitting"
+  }
+}

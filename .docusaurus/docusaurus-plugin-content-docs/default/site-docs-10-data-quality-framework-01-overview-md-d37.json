@@ -1,0 +1,28 @@
+{
+  "id": "data-quality-framework/overview",
+  "title": "Data Quality Framework overview",
+  "description": "Metadata-driven Silver data quality in FMD: where the checks run in the load, the rule table and how to register a rule.",
+  "source": "@site/docs/10-data-quality-framework/01-overview.md",
+  "sourceDirName": "10-data-quality-framework",
+  "slug": "/data-quality-framework/overview",
+  "permalink": "/data-quality-framework/overview",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/edkreuk/FMD_FRAMEWORK/tree/main/docs/docs/10-data-quality-framework/01-overview.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "title": "Data Quality Framework overview",
+    "description": "Metadata-driven Silver data quality in FMD: where the checks run in the load, the rule table and how to register a rule."
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Example: Finance and Sales Business Domains",
+    "permalink": "/business-domains/finance-and-sales"
+  },
+  "next": {
+    "title": "Data quality rule types, severity and quarantine",
+    "permalink": "/data-quality-framework/rules-and-severity"
+  }
+}

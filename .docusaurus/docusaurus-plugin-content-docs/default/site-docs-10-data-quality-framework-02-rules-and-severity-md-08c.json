@@ -1,0 +1,28 @@
+{
+  "id": "data-quality-framework/rules-and-severity",
+  "title": "Data quality rule types, severity and quarantine",
+  "description": "The eight data quality rule types, the Warn, Quarantine and Fail severities, and how the quarantine table works in FMD.",
+  "source": "@site/docs/10-data-quality-framework/02-rules-and-severity.md",
+  "sourceDirName": "10-data-quality-framework",
+  "slug": "/data-quality-framework/rules-and-severity",
+  "permalink": "/data-quality-framework/rules-and-severity",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/edkreuk/FMD_FRAMEWORK/tree/main/docs/docs/10-data-quality-framework/02-rules-and-severity.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "title": "Data quality rule types, severity and quarantine",
+    "description": "The eight data quality rule types, the Warn, Quarantine and Fail severities, and how the quarantine table works in FMD."
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Data Quality Framework overview",
+    "permalink": "/data-quality-framework/overview"
+  },
+  "next": {
+    "title": "Data quality audit logging and worked example",
+    "permalink": "/data-quality-framework/audit-and-examples"
+  }
+}

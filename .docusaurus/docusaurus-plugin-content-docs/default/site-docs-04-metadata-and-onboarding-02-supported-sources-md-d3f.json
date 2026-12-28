@@ -1,0 +1,28 @@
+{
+  "id": "metadata-and-onboarding/supported-sources",
+  "title": "Supported sources",
+  "description": "The nine source families FMD can load from, the connection types behind them and how each maps to a command and copy pipeline.",
+  "source": "@site/docs/04-metadata-and-onboarding/02-supported-sources.md",
+  "sourceDirName": "04-metadata-and-onboarding",
+  "slug": "/metadata-and-onboarding/supported-sources",
+  "permalink": "/metadata-and-onboarding/supported-sources",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/edkreuk/FMD_FRAMEWORK/tree/main/docs/docs/04-metadata-and-onboarding/02-supported-sources.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "title": "Supported sources",
+    "description": "The nine source families FMD can load from, the connection types behind them and how each maps to a command and copy pipeline."
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "FMD data model reference",
+    "permalink": "/metadata-and-onboarding/data-model"
+  },
+  "next": {
+    "title": "Register a new source entity",
+    "permalink": "/metadata-and-onboarding/add-an-entity"
+  }
+}

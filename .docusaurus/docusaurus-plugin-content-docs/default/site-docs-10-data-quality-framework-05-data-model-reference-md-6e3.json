@@ -1,0 +1,28 @@
+{
+  "id": "data-quality-framework/data-model-reference",
+  "title": "Data quality reference",
+  "description": "Reference for FMD Silver data quality: rule parameters, execution and severity behaviour, audit columns and the Power BI report.",
+  "source": "@site/docs/10-data-quality-framework/05-data-model-reference.md",
+  "sourceDirName": "10-data-quality-framework",
+  "slug": "/data-quality-framework/data-model-reference",
+  "permalink": "/data-quality-framework/data-model-reference",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/edkreuk/FMD_FRAMEWORK/tree/main/docs/docs/10-data-quality-framework/05-data-model-reference.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 5,
+  "frontMatter": {
+    "title": "Data quality reference",
+    "description": "Reference for FMD Silver data quality: rule parameters, execution and severity behaviour, audit columns and the Power BI report."
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Data quality reporting",
+    "permalink": "/data-quality-framework/reporting"
+  },
+  "next": {
+    "title": "Configure Silver data quality rules",
+    "permalink": "/data-quality-framework/configure-rules"
+  }
+}

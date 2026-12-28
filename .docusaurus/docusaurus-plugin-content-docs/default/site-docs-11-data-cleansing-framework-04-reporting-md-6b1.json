@@ -1,0 +1,28 @@
+{
+  "id": "data-cleansing-framework/reporting",
+  "title": "Data cleansing reporting",
+  "description": "The reporting views, DirectQuery semantic model and FMD Data Cleansing Power BI report built on logging.CleansingExecution.",
+  "source": "@site/docs/11-data-cleansing-framework/04-reporting.md",
+  "sourceDirName": "11-data-cleansing-framework",
+  "slug": "/data-cleansing-framework/reporting",
+  "permalink": "/data-cleansing-framework/reporting",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/edkreuk/FMD_FRAMEWORK/tree/main/docs/docs/11-data-cleansing-framework/04-reporting.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 4,
+  "frontMatter": {
+    "title": "Data cleansing reporting",
+    "description": "The reporting views, DirectQuery semantic model and FMD Data Cleansing Power BI report built on logging.CleansingExecution."
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Data cleansing audit logging and worked example",
+    "permalink": "/data-cleansing-framework/audit-and-examples"
+  },
+  "next": {
+    "title": "Data cleansing reference",
+    "permalink": "/data-cleansing-framework/data-model-reference"
+  }
+}
