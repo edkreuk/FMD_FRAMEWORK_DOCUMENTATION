@@ -1,0 +1,28 @@
+{
+  "id": "schedule-groups/schedule-groups",
+  "title": "Schedule groups",
+  "description": "How schedule groups filter landing-zone extraction by metadata so entities load on different cadences while the pipelines stay generic.",
+  "source": "@site/docs/06-schedule-groups/01-schedule-groups.md",
+  "sourceDirName": "06-schedule-groups",
+  "slug": "/schedule-groups/schedule-groups",
+  "permalink": "/schedule-groups/schedule-groups",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/edkreuk/FMD_FRAMEWORK/tree/main/docs/docs/06-schedule-groups/01-schedule-groups.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "title": "Schedule groups",
+    "description": "How schedule groups filter landing-zone extraction by metadata so entities load on different cadences while the pipelines stay generic."
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Schedule groups overview",
+    "permalink": "/schedule-groups/overview"
+  },
+  "next": {
+    "title": "Operations overview",
+    "permalink": "/operations/overview"
+  }
+}

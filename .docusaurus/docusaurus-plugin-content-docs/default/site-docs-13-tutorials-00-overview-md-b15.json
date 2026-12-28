@@ -1,0 +1,28 @@
+{
+  "id": "tutorials/overview",
+  "title": "FMD tutorials",
+  "description": "Choose a step-by-step FMD tutorial for deployment, CSV preparation, table ingestion, custom extraction notebooks or a new SQL source.",
+  "source": "@site/docs/13-tutorials/00-overview.md",
+  "sourceDirName": "13-tutorials",
+  "slug": "/tutorials/overview",
+  "permalink": "/tutorials/overview",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/edkreuk/FMD_FRAMEWORK/tree/main/docs/docs/13-tutorials/00-overview.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 0,
+  "frontMatter": {
+    "title": "FMD tutorials",
+    "description": "Choose a step-by-step FMD tutorial for deployment, CSV preparation, table ingestion, custom extraction notebooks or a new SQL source."
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "FAQ: ingestion troubleshooting",
+    "permalink": "/faq/troubleshooting"
+  },
+  "next": {
+    "title": "Tutorial: from an empty capacity to a loaded Silver table",
+    "permalink": "/tutorials/tutorial"
+  }
+}

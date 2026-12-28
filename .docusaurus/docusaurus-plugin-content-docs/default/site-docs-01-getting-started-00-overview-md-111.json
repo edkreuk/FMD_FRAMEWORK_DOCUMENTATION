@@ -1,0 +1,34 @@
+{
+  "id": "getting-started/overview",
+  "title": "Getting Started with FMD",
+  "description": "Learn how to install and configure the Fabric Metadata-Driven Framework for Microsoft Fabric.\n",
+  "source": "@site/docs/01-getting-started/00-overview.md",
+  "sourceDirName": "01-getting-started",
+  "slug": "/getting-started/overview",
+  "permalink": "/getting-started/overview",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/edkreuk/FMD_FRAMEWORK/tree/main/docs/docs/01-getting-started/00-overview.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 0,
+  "frontMatter": {
+    "title": "Getting Started with FMD",
+    "description": "Learn how to install and configure the Fabric Metadata-Driven Framework for Microsoft Fabric.\n",
+    "keywords": [
+      "Microsoft Fabric",
+      "FMD",
+      "Metadata-Driven Framework",
+      "Data Engineering"
+    ]
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "The Fabric Metadata-Driven Framework (FMD)",
+    "permalink": "/index"
+  },
+  "next": {
+    "title": "Why FMD, and when not to use it",
+    "permalink": "/getting-started/why-fmd"
+  }
+}

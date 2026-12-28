@@ -1,0 +1,28 @@
+{
+  "id": "faq/sources-and-loading",
+  "title": "FAQ: sources and loading",
+  "description": "Answers about SQL source registration, APIs, CSV and shortcuts, schedule groups, incremental watermarks and Silver history.",
+  "source": "@site/docs/14-faq/02-sources-and-loading.md",
+  "sourceDirName": "14-faq",
+  "slug": "/faq/sources-and-loading",
+  "permalink": "/faq/sources-and-loading",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/edkreuk/FMD_FRAMEWORK/tree/main/docs/docs/14-faq/02-sources-and-loading.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "title": "FAQ: sources and loading",
+    "description": "Answers about SQL source registration, APIs, CSV and shortcuts, schedule groups, incremental watermarks and Silver history."
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "FAQ: customizations and upgrades",
+    "permalink": "/faq/customizations-and-upgrades"
+  },
+  "next": {
+    "title": "FAQ: ingestion troubleshooting",
+    "permalink": "/faq/troubleshooting"
+  }
+}

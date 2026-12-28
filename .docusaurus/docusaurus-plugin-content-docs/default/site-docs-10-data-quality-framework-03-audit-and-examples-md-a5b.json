@@ -1,0 +1,28 @@
+{
+  "id": "data-quality-framework/audit-and-examples",
+  "title": "Data quality audit logging and worked example",
+  "description": "The logging.DataQualityExecution audit table and a complete worked data quality rule set for a Silver entity.",
+  "source": "@site/docs/10-data-quality-framework/03-audit-and-examples.md",
+  "sourceDirName": "10-data-quality-framework",
+  "slug": "/data-quality-framework/audit-and-examples",
+  "permalink": "/data-quality-framework/audit-and-examples",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/edkreuk/FMD_FRAMEWORK/tree/main/docs/docs/10-data-quality-framework/03-audit-and-examples.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "title": "Data quality audit logging and worked example",
+    "description": "The logging.DataQualityExecution audit table and a complete worked data quality rule set for a Silver entity."
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Data quality rule types, severity and quarantine",
+    "permalink": "/data-quality-framework/rules-and-severity"
+  },
+  "next": {
+    "title": "Data quality reporting",
+    "permalink": "/data-quality-framework/reporting"
+  }
+}

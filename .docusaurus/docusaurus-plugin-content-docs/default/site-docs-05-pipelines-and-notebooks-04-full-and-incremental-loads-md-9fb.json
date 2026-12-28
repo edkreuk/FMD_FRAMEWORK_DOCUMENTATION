@@ -1,0 +1,28 @@
+{
+  "id": "pipelines-and-notebooks/full-and-incremental-loads",
+  "title": "Full and incremental loads",
+  "description": "Understand extraction watermarks, Bronze merge and delete behavior, and Silver history before changing FMD load modes.",
+  "source": "@site/docs/05-pipelines-and-notebooks/04-full-and-incremental-loads.md",
+  "sourceDirName": "05-pipelines-and-notebooks",
+  "slug": "/pipelines-and-notebooks/full-and-incremental-loads",
+  "permalink": "/pipelines-and-notebooks/full-and-incremental-loads",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/edkreuk/FMD_FRAMEWORK/tree/main/docs/docs/05-pipelines-and-notebooks/04-full-and-incremental-loads.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 4,
+  "frontMatter": {
+    "title": "Full and incremental loads",
+    "description": "Understand extraction watermarks, Bronze merge and delete behavior, and Silver history before changing FMD load modes."
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "FMD notebooks reference",
+    "permalink": "/pipelines-and-notebooks/notebooks"
+  },
+  "next": {
+    "title": "Import the FMD taskflow",
+    "permalink": "/pipelines-and-notebooks/taskflow"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "about-this-documentation/versions-and-sources",
+  "title": "Versions and sources",
+  "description": "Which FMD_FRAMEWORK commits and releases these docs are checked against, how version-specific behavior is labeled, and notes for contributors.",
+  "source": "@site/docs/15-about-this-documentation/01-versions-and-sources.md",
+  "sourceDirName": "15-about-this-documentation",
+  "slug": "/about-this-documentation/versions-and-sources",
+  "permalink": "/about-this-documentation/versions-and-sources",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/edkreuk/FMD_FRAMEWORK/tree/main/docs/docs/15-about-this-documentation/01-versions-and-sources.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "title": "Versions and sources",
+    "description": "Which FMD_FRAMEWORK commits and releases these docs are checked against, how version-specific behavior is labeled, and notes for contributors."
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Tutorial: add a new SQL source",
+    "permalink": "/tutorials/add-a-sql-source"
+  }
+}

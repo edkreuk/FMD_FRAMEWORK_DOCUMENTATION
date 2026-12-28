@@ -1,0 +1,28 @@
+{
+  "id": "architecture/overview",
+  "title": "Architecture overview",
+  "description": "Design principles of the FMD integration core: metadata-driven loading, workspace boundaries, Landing Zone, Bronze, Silver and logging.",
+  "source": "@site/docs/02-architecture/00-overview.md",
+  "sourceDirName": "02-architecture",
+  "slug": "/architecture/overview",
+  "permalink": "/architecture/overview",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/edkreuk/FMD_FRAMEWORK/tree/main/docs/docs/02-architecture/00-overview.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 0,
+  "frontMatter": {
+    "title": "Architecture overview",
+    "description": "Design principles of the FMD integration core: metadata-driven loading, workspace boundaries, Landing Zone, Bronze, Silver and logging."
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "FMD videos",
+    "permalink": "/getting-started/videos"
+  },
+  "next": {
+    "title": "FMD architecture: workspaces, layers and metadata",
+    "permalink": "/architecture/architecture"
+  }
+}

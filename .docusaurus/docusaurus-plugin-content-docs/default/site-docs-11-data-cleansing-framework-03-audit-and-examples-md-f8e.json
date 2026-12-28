@@ -1,0 +1,28 @@
+{
+  "id": "data-cleansing-framework/audit-and-examples",
+  "title": "Data cleansing audit logging and worked example",
+  "description": "The logging.CleansingExecution audit records, optional record-level measurement and the Sales Orders worked example.",
+  "source": "@site/docs/11-data-cleansing-framework/03-audit-and-examples.md",
+  "sourceDirName": "11-data-cleansing-framework",
+  "slug": "/data-cleansing-framework/audit-and-examples",
+  "permalink": "/data-cleansing-framework/audit-and-examples",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/edkreuk/FMD_FRAMEWORK/tree/main/docs/docs/11-data-cleansing-framework/03-audit-and-examples.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "title": "Data cleansing audit logging and worked example",
+    "description": "The logging.CleansingExecution audit records, optional record-level measurement and the Sales Orders worked example."
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Data cleansing rules and functions",
+    "permalink": "/data-cleansing-framework/rules-and-functions"
+  },
+  "next": {
+    "title": "Data cleansing reporting",
+    "permalink": "/data-cleansing-framework/reporting"
+  }
+}

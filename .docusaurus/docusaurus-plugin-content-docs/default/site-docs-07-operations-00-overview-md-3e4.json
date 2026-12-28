@@ -1,0 +1,28 @@
+{
+  "id": "operations/overview",
+  "title": "Operations overview",
+  "description": "Run FMD in production, diagnose failed loads and use the operator cheat sheet.",
+  "source": "@site/docs/07-operations/00-overview.md",
+  "sourceDirName": "07-operations",
+  "slug": "/operations/overview",
+  "permalink": "/operations/overview",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/edkreuk/FMD_FRAMEWORK/tree/main/docs/docs/07-operations/00-overview.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 0,
+  "frontMatter": {
+    "title": "Operations overview",
+    "description": "Run FMD in production, diagnose failed loads and use the operator cheat sheet."
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Schedule groups",
+    "permalink": "/schedule-groups/schedule-groups"
+  },
+  "next": {
+    "title": "Run FMD in production",
+    "permalink": "/operations/run-fmd-in-production"
+  }
+}

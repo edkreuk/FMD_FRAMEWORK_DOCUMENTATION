@@ -1,0 +1,28 @@
+{
+  "id": "business-domains/onelake-shortcuts",
+  "title": "Create OneLake shortcuts in Gold",
+  "description": "How-to: expose FMD Silver tables to a Business Domain Gold lakehouse through OneLake shortcuts without copying data.",
+  "source": "@site/docs/09-business-domains/01-onelake-shortcuts.md",
+  "sourceDirName": "09-business-domains",
+  "slug": "/business-domains/onelake-shortcuts",
+  "permalink": "/business-domains/onelake-shortcuts",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/edkreuk/FMD_FRAMEWORK/tree/main/docs/docs/09-business-domains/01-onelake-shortcuts.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "title": "Create OneLake shortcuts in Gold",
+    "description": "How-to: expose FMD Silver tables to a Business Domain Gold lakehouse through OneLake shortcuts without copying data."
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Business Domains overview",
+    "permalink": "/business-domains/overview"
+  },
+  "next": {
+    "title": "Create Materialized Lake Views in Gold",
+    "permalink": "/business-domains/materialized-lake-views"
+  }
+}

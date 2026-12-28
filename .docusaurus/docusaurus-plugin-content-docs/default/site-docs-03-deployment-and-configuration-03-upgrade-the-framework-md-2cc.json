@@ -1,0 +1,28 @@
+{
+  "id": "deployment-and-configuration/upgrade-the-framework",
+  "title": "Upgrade the FMD framework",
+  "description": "Upgrade FMD by re-running the setup notebook: what it replaces, what it leaves alone and the one notebook it does not overwrite.",
+  "source": "@site/docs/03-deployment-and-configuration/03-upgrade-the-framework.md",
+  "sourceDirName": "03-deployment-and-configuration",
+  "slug": "/deployment-and-configuration/upgrade-the-framework",
+  "permalink": "/deployment-and-configuration/upgrade-the-framework",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/edkreuk/FMD_FRAMEWORK/tree/main/docs/docs/03-deployment-and-configuration/03-upgrade-the-framework.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "title": "Upgrade the FMD framework",
+    "description": "Upgrade FMD by re-running the setup notebook: what it replaces, what it leaves alone and the one notebook it does not overwrite."
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "FMD variable libraries",
+    "permalink": "/deployment-and-configuration/variable-libraries"
+  },
+  "next": {
+    "title": "Metadata and onboarding overview",
+    "permalink": "/metadata-and-onboarding/overview"
+  }
+}

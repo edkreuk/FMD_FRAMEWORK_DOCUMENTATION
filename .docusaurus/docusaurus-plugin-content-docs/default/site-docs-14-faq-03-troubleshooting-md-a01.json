@@ -1,0 +1,28 @@
+{
+  "id": "faq/troubleshooting",
+  "title": "FAQ: ingestion troubleshooting",
+  "description": "Diagnose empty successful loads, SQL discovery failures, private-source connectivity, duplicate executions and deployment errors.",
+  "source": "@site/docs/14-faq/03-troubleshooting.md",
+  "sourceDirName": "14-faq",
+  "slug": "/faq/troubleshooting",
+  "permalink": "/faq/troubleshooting",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/edkreuk/FMD_FRAMEWORK/tree/main/docs/docs/14-faq/03-troubleshooting.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "title": "FAQ: ingestion troubleshooting",
+    "description": "Diagnose empty successful loads, SQL discovery failures, private-source connectivity, duplicate executions and deployment errors."
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "FAQ: sources and loading",
+    "permalink": "/faq/sources-and-loading"
+  },
+  "next": {
+    "title": "FMD tutorials",
+    "permalink": "/tutorials/overview"
+  }
+}

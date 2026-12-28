@@ -1,0 +1,28 @@
+{
+  "id": "operations/operator-cheat-sheet",
+  "title": "Operator cheat sheet",
+  "description": "One-page set of queries and rules for operators to check when an FMD load looks wrong.",
+  "source": "@site/docs/07-operations/04-operator-cheat-sheet.md",
+  "sourceDirName": "07-operations",
+  "slug": "/operations/operator-cheat-sheet",
+  "permalink": "/operations/operator-cheat-sheet",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/edkreuk/FMD_FRAMEWORK/tree/main/docs/docs/07-operations/04-operator-cheat-sheet.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 4,
+  "frontMatter": {
+    "title": "Operator cheat sheet",
+    "description": "One-page set of queries and rules for operators to check when an FMD load looks wrong."
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Diagnose a failed FMD load",
+    "permalink": "/operations/diagnose-a-failed-load"
+  },
+  "next": {
+    "title": "Data Observability overview",
+    "permalink": "/data-observability/overview"
+  }
+}

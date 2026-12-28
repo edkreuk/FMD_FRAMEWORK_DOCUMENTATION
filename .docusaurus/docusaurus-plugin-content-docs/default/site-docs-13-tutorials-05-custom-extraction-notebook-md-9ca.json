@@ -1,0 +1,28 @@
+{
+  "id": "tutorials/custom-extraction-notebook",
+  "title": "Tutorial: ingest with a custom notebook",
+  "description": "Create a user-owned FMD extractor, register one NOTEBOOK entity and verify its output through Landing Zone, Bronze and Silver.",
+  "source": "@site/docs/13-tutorials/05-custom-extraction-notebook.md",
+  "sourceDirName": "13-tutorials",
+  "slug": "/tutorials/custom-extraction-notebook",
+  "permalink": "/tutorials/custom-extraction-notebook",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/edkreuk/FMD_FRAMEWORK/tree/main/docs/docs/13-tutorials/05-custom-extraction-notebook.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 5,
+  "frontMatter": {
+    "title": "Tutorial: ingest with a custom notebook",
+    "description": "Create a user-owned FMD extractor, register one NOTEBOOK entity and verify its output through Landing Zone, Bronze and Silver."
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Tutorial: load a CSV file",
+    "permalink": "/tutorials/load-a-csv"
+  },
+  "next": {
+    "title": "Tutorial: add a new SQL source",
+    "permalink": "/tutorials/add-a-sql-source"
+  }
+}

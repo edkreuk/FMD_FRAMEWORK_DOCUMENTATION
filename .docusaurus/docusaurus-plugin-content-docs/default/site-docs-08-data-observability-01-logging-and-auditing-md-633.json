@@ -1,0 +1,28 @@
+{
+  "id": "data-observability/logging-and-auditing",
+  "title": "Logging and auditing reference",
+  "description": "Reference for FMD Data Observability: the pipeline, copy-activity and notebook logging tables, correlation keys and failure diagnosis.",
+  "source": "@site/docs/08-data-observability/01-logging-and-auditing.md",
+  "sourceDirName": "08-data-observability",
+  "slug": "/data-observability/logging-and-auditing",
+  "permalink": "/data-observability/logging-and-auditing",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/edkreuk/FMD_FRAMEWORK/tree/main/docs/docs/08-data-observability/01-logging-and-auditing.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "title": "Logging and auditing reference",
+    "description": "Reference for FMD Data Observability: the pipeline, copy-activity and notebook logging tables, correlation keys and failure diagnosis."
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Data Observability overview",
+    "permalink": "/data-observability/overview"
+  },
+  "next": {
+    "title": "Data Observability reporting",
+    "permalink": "/data-observability/reporting"
+  }
+}

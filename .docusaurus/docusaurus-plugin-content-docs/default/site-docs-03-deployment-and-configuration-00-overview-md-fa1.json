@@ -1,0 +1,28 @@
+{
+  "id": "deployment-and-configuration/overview",
+  "title": "Deployment and configuration overview",
+  "description": "The FMD integration deployment model: prerequisites, setup notebook, variable libraries and safe upgrades.",
+  "source": "@site/docs/03-deployment-and-configuration/00-overview.md",
+  "sourceDirName": "03-deployment-and-configuration",
+  "slug": "/deployment-and-configuration/overview",
+  "permalink": "/deployment-and-configuration/overview",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/edkreuk/FMD_FRAMEWORK/tree/main/docs/docs/03-deployment-and-configuration/00-overview.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 0,
+  "frontMatter": {
+    "title": "Deployment and configuration overview",
+    "description": "The FMD integration deployment model: prerequisites, setup notebook, variable libraries and safe upgrades."
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "FMD in an enterprise data landscape",
+    "permalink": "/architecture/enterprise-integration"
+  },
+  "next": {
+    "title": "Deploy FMD from nothing",
+    "permalink": "/deployment-and-configuration/deploy"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "data-observability/reporting",
+  "title": "Data Observability reporting",
+  "description": "The planned FMD Data Observability semantic model and Power BI report.",
+  "source": "@site/docs/08-data-observability/02-reporting.md",
+  "sourceDirName": "08-data-observability",
+  "slug": "/data-observability/reporting",
+  "permalink": "/data-observability/reporting",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/edkreuk/FMD_FRAMEWORK/tree/main/docs/docs/08-data-observability/02-reporting.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "title": "Data Observability reporting",
+    "description": "The planned FMD Data Observability semantic model and Power BI report."
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Logging and auditing reference",
+    "permalink": "/data-observability/logging-and-auditing"
+  },
+  "next": {
+    "title": "Business Domains overview",
+    "permalink": "/business-domains/overview"
+  }
+}

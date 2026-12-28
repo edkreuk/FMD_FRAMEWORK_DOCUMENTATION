@@ -1,0 +1,28 @@
+{
+  "id": "metadata-and-onboarding/overview",
+  "title": "Metadata and onboarding overview",
+  "description": "The three FMD configuration schemas (integration, execution, logging) and the flow to onboard, cleanse, validate and schedule a source entity.",
+  "source": "@site/docs/04-metadata-and-onboarding/00-overview.md",
+  "sourceDirName": "04-metadata-and-onboarding",
+  "slug": "/metadata-and-onboarding/overview",
+  "permalink": "/metadata-and-onboarding/overview",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/edkreuk/FMD_FRAMEWORK/tree/main/docs/docs/04-metadata-and-onboarding/00-overview.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 0,
+  "frontMatter": {
+    "title": "Metadata and onboarding overview",
+    "description": "The three FMD configuration schemas (integration, execution, logging) and the flow to onboard, cleanse, validate and schedule a source entity."
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Upgrade the FMD framework",
+    "permalink": "/deployment-and-configuration/upgrade-the-framework"
+  },
+  "next": {
+    "title": "FMD data model reference",
+    "permalink": "/metadata-and-onboarding/data-model"
+  }
+}

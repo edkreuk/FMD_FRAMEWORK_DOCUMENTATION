@@ -1,0 +1,28 @@
+{
+  "id": "data-cleansing-framework/custom-column-splitting",
+  "title": "Custom column splitting",
+  "description": "Implement and register a Spark column-splitting cleansing rule with named outputs, literal or regex delimiters and null-safe indexing.",
+  "source": "@site/docs/11-data-cleansing-framework/06-custom-column-splitting.md",
+  "sourceDirName": "11-data-cleansing-framework",
+  "slug": "/data-cleansing-framework/custom-column-splitting",
+  "permalink": "/data-cleansing-framework/custom-column-splitting",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/edkreuk/FMD_FRAMEWORK/tree/main/docs/docs/11-data-cleansing-framework/06-custom-column-splitting.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 6,
+  "frontMatter": {
+    "title": "Custom column splitting",
+    "description": "Implement and register a Spark column-splitting cleansing rule with named outputs, literal or regex delimiters and null-safe indexing."
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Data cleansing reference",
+    "permalink": "/data-cleansing-framework/data-model-reference"
+  },
+  "next": {
+    "title": "FMD frequently asked questions",
+    "permalink": "/faq/overview"
+  }
+}

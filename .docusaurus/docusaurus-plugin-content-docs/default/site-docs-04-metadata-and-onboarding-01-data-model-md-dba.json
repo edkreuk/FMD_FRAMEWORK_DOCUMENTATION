@@ -1,0 +1,28 @@
+{
+  "id": "metadata-and-onboarding/data-model",
+  "title": "FMD data model reference",
+  "description": "Reference for every table and column in the FMD configuration database across the integration, execution and logging schemas.",
+  "source": "@site/docs/04-metadata-and-onboarding/01-data-model.md",
+  "sourceDirName": "04-metadata-and-onboarding",
+  "slug": "/metadata-and-onboarding/data-model",
+  "permalink": "/metadata-and-onboarding/data-model",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/edkreuk/FMD_FRAMEWORK/tree/main/docs/docs/04-metadata-and-onboarding/01-data-model.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "title": "FMD data model reference",
+    "description": "Reference for every table and column in the FMD configuration database across the integration, execution and logging schemas."
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Metadata and onboarding overview",
+    "permalink": "/metadata-and-onboarding/overview"
+  },
+  "next": {
+    "title": "Supported sources",
+    "permalink": "/metadata-and-onboarding/supported-sources"
+  }
+}

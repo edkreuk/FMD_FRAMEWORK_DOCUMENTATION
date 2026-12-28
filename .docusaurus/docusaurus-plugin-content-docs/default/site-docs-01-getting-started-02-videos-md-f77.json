@@ -1,0 +1,28 @@
+{
+  "id": "getting-started/videos",
+  "title": "FMD videos",
+  "description": "Videos introducing the Fabric Metadata-Driven Framework and metadata-driven architecture in Microsoft Fabric.",
+  "source": "@site/docs/01-getting-started/02-videos.md",
+  "sourceDirName": "01-getting-started",
+  "slug": "/getting-started/videos",
+  "permalink": "/getting-started/videos",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/edkreuk/FMD_FRAMEWORK/tree/main/docs/docs/01-getting-started/02-videos.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "title": "FMD videos",
+    "description": "Videos introducing the Fabric Metadata-Driven Framework and metadata-driven architecture in Microsoft Fabric."
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Why FMD, and when not to use it",
+    "permalink": "/getting-started/why-fmd"
+  },
+  "next": {
+    "title": "Architecture overview",
+    "permalink": "/architecture/overview"
+  }
+}

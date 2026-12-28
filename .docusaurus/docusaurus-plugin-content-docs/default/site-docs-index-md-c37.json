@@ -1,22 +1,26 @@
 {
   "id": "index",
   "title": "The Fabric Metadata-Driven Framework (FMD)",
-  "description": "FMD is written and maintained by Erwin de Kreuk and published under the MIT licence at github.com/edkreuk/FMD_FRAMEWORK. This documentation is not his: we read his code and wrote down what it does. Where we found a defect we say so on the page, and we say which pull request fixes it. Where we were wrong, he was right.",
+  "description": "Introduction to the Fabric Metadata-Driven Framework for Microsoft Fabric: architecture, components, implementation and operations.",
   "source": "@site/docs/index.md",
   "sourceDirName": ".",
-  "slug": "/",
-  "permalink": "/docs/",
+  "slug": "/index",
+  "permalink": "/index",
   "draft": false,
   "unlisted": false,
   "editUrl": "https://github.com/edkreuk/FMD_FRAMEWORK/tree/main/docs/docs/index.md",
   "tags": [],
   "version": "current",
+  "sidebarPosition": 0,
   "frontMatter": {
-    "title": "The Fabric Metadata-Driven Framework (FMD)"
+    "title": "The Fabric Metadata-Driven Framework (FMD)",
+    "slug": "/index",
+    "sidebar_position": 0,
+    "description": "Introduction to the Fabric Metadata-Driven Framework for Microsoft Fabric: architecture, components, implementation and operations."
   },
   "sidebar": "tutorialSidebar",
-  "previous": {
-    "title": "Business Domains and the Gold layer",
-    "permalink": "/docs/explanation/business-domains"
+  "next": {
+    "title": "Getting Started with FMD",
+    "permalink": "/getting-started/overview"
   }
 }

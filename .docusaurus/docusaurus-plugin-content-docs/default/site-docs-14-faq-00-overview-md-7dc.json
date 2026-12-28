@@ -1,0 +1,28 @@
+{
+  "id": "faq/overview",
+  "title": "FMD frequently asked questions",
+  "description": "Practical answers about custom notebooks, existing pipelines, setup overwrites, new sources, scheduling and common ingestion failures.",
+  "source": "@site/docs/14-faq/00-overview.md",
+  "sourceDirName": "14-faq",
+  "slug": "/faq/overview",
+  "permalink": "/faq/overview",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/edkreuk/FMD_FRAMEWORK/tree/main/docs/docs/14-faq/00-overview.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 0,
+  "frontMatter": {
+    "title": "FMD frequently asked questions",
+    "description": "Practical answers about custom notebooks, existing pipelines, setup overwrites, new sources, scheduling and common ingestion failures."
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Custom column splitting",
+    "permalink": "/data-cleansing-framework/custom-column-splitting"
+  },
+  "next": {
+    "title": "FAQ: customizations and upgrades",
+    "permalink": "/faq/customizations-and-upgrades"
+  }
+}

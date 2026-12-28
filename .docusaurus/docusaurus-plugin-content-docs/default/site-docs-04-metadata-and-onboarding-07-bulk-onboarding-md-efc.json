@@ -1,0 +1,28 @@
+{
+  "id": "metadata-and-onboarding/bulk-onboarding",
+  "title": "Bulk onboarding and the CSV smoke test",
+  "description": "Use PL_TOOLING_POST_ASQL_TO_FMD to register SQL tables and views, and load customer.csv to verify the deployment.",
+  "source": "@site/docs/04-metadata-and-onboarding/07-bulk-onboarding.md",
+  "sourceDirName": "04-metadata-and-onboarding",
+  "slug": "/metadata-and-onboarding/bulk-onboarding",
+  "permalink": "/metadata-and-onboarding/bulk-onboarding",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/edkreuk/FMD_FRAMEWORK/tree/main/docs/docs/04-metadata-and-onboarding/07-bulk-onboarding.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 7,
+  "frontMatter": {
+    "title": "Bulk onboarding and the CSV smoke test",
+    "description": "Use PL_TOOLING_POST_ASQL_TO_FMD to register SQL tables and views, and load customer.csv to verify the deployment."
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Integrate a custom extraction notebook",
+    "permalink": "/metadata-and-onboarding/custom-extraction-notebooks"
+  },
+  "next": {
+    "title": "Pipelines and notebooks overview",
+    "permalink": "/pipelines-and-notebooks/overview"
+  }
+}

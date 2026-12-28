@@ -1,0 +1,28 @@
+{
+  "id": "metadata-and-onboarding/add-an-entity",
+  "title": "Register a new source entity",
+  "description": "How-to: onboard a table or file in FMD by inserting metadata for the source system, landing-zone, Bronze and Silver entities, with no pipeline changes.",
+  "source": "@site/docs/04-metadata-and-onboarding/03-add-an-entity.md",
+  "sourceDirName": "04-metadata-and-onboarding",
+  "slug": "/metadata-and-onboarding/add-an-entity",
+  "permalink": "/metadata-and-onboarding/add-an-entity",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/edkreuk/FMD_FRAMEWORK/tree/main/docs/docs/04-metadata-and-onboarding/03-add-an-entity.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "title": "Register a new source entity",
+    "description": "How-to: onboard a table or file in FMD by inserting metadata for the source system, landing-zone, Bronze and Silver entities, with no pipeline changes."
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Supported sources",
+    "permalink": "/metadata-and-onboarding/supported-sources"
+  },
+  "next": {
+    "title": "Schedule the FMD load",
+    "permalink": "/metadata-and-onboarding/schedule-the-load"
+  }
+}

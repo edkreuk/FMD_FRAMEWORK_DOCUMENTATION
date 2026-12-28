@@ -1,0 +1,28 @@
+{
+  "id": "architecture/enterprise-integration",
+  "title": "FMD in an enterprise data landscape",
+  "description": "Where FMD fits in an enterprise platform: upstream and downstream systems, capacity and cost, governance, security, environment promotion and operations.",
+  "source": "@site/docs/02-architecture/04-enterprise-integration.md",
+  "sourceDirName": "02-architecture",
+  "slug": "/architecture/enterprise-integration",
+  "permalink": "/architecture/enterprise-integration",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/edkreuk/FMD_FRAMEWORK/tree/main/docs/docs/02-architecture/04-enterprise-integration.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 4,
+  "frontMatter": {
+    "title": "FMD in an enterprise data landscape",
+    "description": "Where FMD fits in an enterprise platform: upstream and downstream systems, capacity and cost, governance, security, environment promotion and operations."
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "FMD architecture: workspaces, layers and metadata",
+    "permalink": "/architecture/architecture"
+  },
+  "next": {
+    "title": "Deployment and configuration overview",
+    "permalink": "/deployment-and-configuration/overview"
+  }
+}

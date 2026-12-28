@@ -1,0 +1,28 @@
+{
+  "id": "deployment-and-configuration/variable-libraries",
+  "title": "FMD variable libraries",
+  "description": "Reference for VAR_FMD and VAR_CONFIG_FMD, the two Fabric variable libraries that hold FMD environment-specific values for Test, Acceptance and Production.",
+  "source": "@site/docs/03-deployment-and-configuration/02-variable-libraries.md",
+  "sourceDirName": "03-deployment-and-configuration",
+  "slug": "/deployment-and-configuration/variable-libraries",
+  "permalink": "/deployment-and-configuration/variable-libraries",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/edkreuk/FMD_FRAMEWORK/tree/main/docs/docs/03-deployment-and-configuration/02-variable-libraries.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "title": "FMD variable libraries",
+    "description": "Reference for VAR_FMD and VAR_CONFIG_FMD, the two Fabric variable libraries that hold FMD environment-specific values for Test, Acceptance and Production."
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Deploy FMD from nothing",
+    "permalink": "/deployment-and-configuration/deploy"
+  },
+  "next": {
+    "title": "Upgrade the FMD framework",
+    "permalink": "/deployment-and-configuration/upgrade-the-framework"
+  }
+}

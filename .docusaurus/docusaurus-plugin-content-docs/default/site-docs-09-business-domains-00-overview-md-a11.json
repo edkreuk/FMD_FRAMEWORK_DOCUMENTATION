@@ -1,0 +1,28 @@
+{
+  "id": "business-domains/overview",
+  "title": "Business Domains overview",
+  "description": "Separate domain-owned Gold, code, semantic models and reporting from the shared FMD integration core, with Finance and Sales examples.",
+  "source": "@site/docs/09-business-domains/00-overview.md",
+  "sourceDirName": "09-business-domains",
+  "slug": "/business-domains/overview",
+  "permalink": "/business-domains/overview",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/edkreuk/FMD_FRAMEWORK/tree/main/docs/docs/09-business-domains/00-overview.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 0,
+  "frontMatter": {
+    "title": "Business Domains overview",
+    "description": "Separate domain-owned Gold, code, semantic models and reporting from the shared FMD integration core, with Finance and Sales examples."
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Data Observability reporting",
+    "permalink": "/data-observability/reporting"
+  },
+  "next": {
+    "title": "Create OneLake shortcuts in Gold",
+    "permalink": "/business-domains/onelake-shortcuts"
+  }
+}

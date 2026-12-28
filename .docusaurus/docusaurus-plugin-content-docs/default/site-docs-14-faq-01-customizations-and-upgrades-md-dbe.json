@@ -1,0 +1,28 @@
+{
+  "id": "faq/customizations-and-upgrades",
+  "title": "FAQ: customizations and upgrades",
+  "description": "How to use custom notebooks and existing pipelines without losing changes when FMD setup replaces framework-managed artifacts.",
+  "source": "@site/docs/14-faq/01-customizations-and-upgrades.md",
+  "sourceDirName": "14-faq",
+  "slug": "/faq/customizations-and-upgrades",
+  "permalink": "/faq/customizations-and-upgrades",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/edkreuk/FMD_FRAMEWORK/tree/main/docs/docs/14-faq/01-customizations-and-upgrades.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "title": "FAQ: customizations and upgrades",
+    "description": "How to use custom notebooks and existing pipelines without losing changes when FMD setup replaces framework-managed artifacts."
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "FMD frequently asked questions",
+    "permalink": "/faq/overview"
+  },
+  "next": {
+    "title": "FAQ: sources and loading",
+    "permalink": "/faq/sources-and-loading"
+  }
+}
