@@ -152,7 +152,7 @@ const config: Config = {
           items: [
             {
               label: 'Getting Started',
-              to: '/index',
+              href: 'https://docs.erwindekreuk.com/getting-started/overview',
             },
             {
               label: 'Deployment Guide',
