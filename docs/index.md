@@ -17,7 +17,9 @@ The problem it solves is duplication. A data platform that hand-builds one pipel
 
 - **Centralized metadata.** Configuration and operational metadata live in a Fabric SQL Database; Data Factory pipelines orchestrate the work and reusable Fabric Spark notebooks do the processing, on Fabric Lakehouses and OneLake.
 - **Flexible processing.** Full and incremental loads, change detection, standardization and deduplication, and historical tracking with SCD patterns.
-- **Configurable quality and cleansing.** Validation, cleansing rules and transformations are defined in metadata and reused across entities.
+- **Data Cleansing.** Trim, fill nulls, parse dates or register custom functions as metadata rules on Bronze and Silver entities; every execution is audited. See the [Data Cleansing Framework](./11-data-cleansing-framework/01-overview.md).
+- **Data Quality.** Silver validation rules with Warn, Quarantine and Fail severities, an audit trail and a Power BI report. See the [Data Quality Framework](./10-data-quality-framework/01-overview.md).
+- **Business Domains.** Domain-owned Gold, code, semantic and reporting workspaces above shared Silver. See [Business Domains](./09-business-domains/00-overview.md).
 - **Audit and monitoring.** Centralized audit logging, Power BI operational monitoring and Microsoft Purview lineage support.
 
 ### Capability map for engineers

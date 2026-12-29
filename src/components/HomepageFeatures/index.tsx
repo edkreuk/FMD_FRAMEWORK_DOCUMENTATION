@@ -1,11 +1,13 @@
 import type {ReactNode} from 'react';
 import clsx from 'clsx';
+import Link from '@docusaurus/Link';
 import Heading from '@theme/Heading';
 import styles from './styles.module.css';
 
 type FeatureItem = {
   title: string;
   icon: string;
+  to: string;
   description: ReactNode;
 };
 
@@ -13,6 +15,7 @@ const FeatureList: FeatureItem[] = [
   {
     title: 'Dynamic Pipelines',
     icon: '⚡',
+    to: '/architecture/architecture',
     description: (
       <>
         Automatically adjusts pipeline execution based on metadata — ideal for
@@ -23,6 +26,7 @@ const FeatureList: FeatureItem[] = [
   {
     title: 'Scalable & Extensible',
     icon: '🧩',
+    to: '/architecture/architecture',
     description: (
       <>
         A modular architecture that separates data, code, and orchestration,
@@ -34,6 +38,7 @@ const FeatureList: FeatureItem[] = [
   {
     title: 'Governance & Observability',
     icon: '📊',
+    to: '/data-observability/overview',
     description: (
       <>
         Track rows processed, load statuses, timestamps, and operational
@@ -42,9 +47,43 @@ const FeatureList: FeatureItem[] = [
       </>
     ),
   },
+  {
+    title: 'Data Cleansing',
+    icon: '🧹',
+    to: '/data-cleansing-framework/overview',
+    description: (
+      <>
+        Metadata-defined cleansing rules on Bronze and Silver entities — trim,
+        fill nulls, parse dates or register your own functions — with every
+        execution audited.
+      </>
+    ),
+  },
+  {
+    title: 'Data Quality',
+    icon: '✅',
+    to: '/data-quality-framework/overview',
+    description: (
+      <>
+        Validate Silver data with configurable rules. Warn, quarantine failing
+        rows or stop the load, backed by an audit trail and a Power BI report.
+      </>
+    ),
+  },
+  {
+    title: 'Business Domains',
+    icon: '🏢',
+    to: '/business-domains/overview',
+    description: (
+      <>
+        Domain-owned Gold, code, semantic and reporting workspaces on top of
+        shared Silver, so teams such as Finance and Sales build independently.
+      </>
+    ),
+  },
 ];
 
-function Feature({title, icon, description}: FeatureItem) {
+function Feature({title, icon, to, description}: FeatureItem) {
   return (
     <div className={clsx('col col--4')}>
       <div className="text--center">
@@ -53,7 +92,9 @@ function Feature({title, icon, description}: FeatureItem) {
         </span>
       </div>
       <div className="text--center padding-horiz--md">
-        <Heading as="h3">{title}</Heading>
+        <Heading as="h3">
+          <Link to={to}>{title}</Link>
+        </Heading>
         <p>{description}</p>
       </div>
     </div>
