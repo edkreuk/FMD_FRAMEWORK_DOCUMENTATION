@@ -59,7 +59,7 @@ const config: Config = {
         docs: {
           sidebarPath: './sidebars.ts',
           editUrl:
-            'https://github.com/edkreuk/FMD_FRAMEWORK/tree/main/docs/',
+            'https://github.com/edkreuk/FMD_FRAMEWORK_DOCUMENTATION/tree/main/docs/',
           routeBasePath: '/',
         },
 
@@ -79,7 +79,7 @@ const config: Config = {
           },
 
           editUrl:
-            'https://github.com/edkreuk/FMD_FRAMEWORK/tree/main/docs/',
+            'https://github.com/edkreuk/FMD_FRAMEWORK_DOCUMENTATION/tree/main/docs',
 
           onInlineTags: 'warn',
           onInlineAuthors: 'warn',
